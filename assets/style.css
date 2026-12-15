@@ -407,39 +407,54 @@ form.claim button { margin-top: 22px; }
   .footer-bottom { justify-content: center; text-align: center; }
 }
 
-/* County maps (state map on the homepage, county map page) */
+/* County maps (state map on the homepage, county map page).
+   Owner direction 2026-12-15: navy panel, white text, counties in
+   steel blue, Wilson resting white with a navy label, and hover
+   turns Wilson red with a white label. No UT orange here; it is
+   reserved for the Owner verified badge. */
+.county-search { background: var(--navy); color: #ffffff; }
+.county-search .section-title { color: #ffffff; }
+.county-search .section-title::after { background: var(--red); }
 .tn-map { width: 100%; height: auto; display: block; }
-.county { fill: #dde5ef; stroke: #ffffff; stroke-width: .8; }
-.county-soon { fill: #a9c0da; }
-.county-live { fill: var(--navy); cursor: pointer; transition: fill .15s ease; }
-.county-link:hover .county-live, .county-link:focus .county-live { fill: var(--navy-mid); }
+.county { fill: #2e63a0; stroke: #8fb3dd; stroke-width: .7; }
+.county-soon { fill: #6f96bd; }
+.county-live { fill: #ffffff; cursor: pointer; transition: fill .15s ease; }
+.cty-live:hover .county-live, .county-link:focus .county-live { fill: var(--red); }
 .map-label { font-weight: 700; text-anchor: middle; pointer-events: none; }
-.map-label.live { fill: #ffffff; font-size: 13px; }
-.map-label.soon { fill: var(--navy-dark); font-size: 10.5px; font-weight: 600; }
+.map-label.live { fill: var(--navy); font-size: 13px; transition: fill .15s ease; }
+.cty-live:hover .map-label.live, .county-link:focus .map-label.live { fill: #ffffff; }
+.map-label.soon { fill: #ffffff; font-size: 10.5px; font-weight: 600; }
 .map-intro { color: var(--muted); max-width: 680px; margin: 0 0 18px; }
+.county-search .map-intro { color: rgba(255, 255, 255, .88); }
 .map-legend {
   display: flex; flex-wrap: wrap; gap: 8px 26px; margin-top: 16px;
   font-size: .92rem; font-weight: 600;
 }
+.county-search .map-legend { color: #ffffff; }
 .legend-item { display: inline-flex; align-items: center; gap: 8px; }
 .swatch {
   width: 16px; height: 16px; border-radius: 4px; flex: none;
-  border: 1px solid rgba(0, 45, 98, .25); display: inline-block;
+  border: 1px solid rgba(255, 255, 255, .55); display: inline-block;
 }
-.swatch.live { background: var(--navy); }
-.swatch.soon { background: #a9c0da; }
+.swatch.live { background: #ffffff; }
+.swatch.soon { background: #6f96bd; }
 .map-towns { margin: 14px 0 0; color: var(--muted); font-size: .95rem; }
 .map-towns a { font-weight: 600; }
+.county-search .map-towns { color: rgba(255, 255, 255, .85); }
+.county-search .map-towns a { color: #ffffff; }
+.county-search .map-towns a:hover { color: #ffffff; text-decoration: underline; }
 .county-map-card {
-  background: var(--paper); border: 1px solid var(--line);
-  border-radius: var(--radius); box-shadow: var(--shadow-sm);
+  background: var(--navy); border: 1px solid var(--navy-dark);
+  border-radius: var(--radius); box-shadow: var(--shadow-md);
   padding: 18px; margin-bottom: 34px;
 }
 .county-map { width: 100%; height: auto; display: block; }
-.county-outline { fill: var(--navy-tint); stroke: var(--navy); stroke-width: .18; }
-.pin-dot { fill: var(--red); stroke: #ffffff; stroke-width: .1; }
-.pin-core { fill: #ffffff; }
-.pin-name { font-size: 1.3px; font-weight: 700; fill: var(--navy); }
-.pin-count { font-size: 1px; fill: var(--muted); }
-.pin-link:hover .pin-dot, .pin-link:focus .pin-dot { fill: var(--red-dark); }
-.pin-link:hover .pin-name, .pin-link:focus .pin-name { fill: var(--red); }
+.county-outline { fill: #2e63a0; stroke: #8fb3dd; stroke-width: .18; }
+.pin-dot { fill: #ffffff; stroke: var(--navy); stroke-width: .09; transition: fill .15s ease; }
+.pin-num { font-size: .88px; font-weight: 700; fill: var(--navy); pointer-events: none; }
+.pin-name { font-size: 1.3px; font-weight: 700; fill: #ffffff; }
+.pin-count { font-size: 1px; font-weight: 600; fill: #ffffff; }
+.pin-link:hover .pin-dot, .pin-link:focus .pin-dot { fill: var(--red); stroke: #ffffff; }
+.pin-link:hover .pin-num, .pin-link:focus .pin-num { fill: #ffffff; }
+.pin-link:hover .pin-name, .pin-link:focus .pin-name { fill: #ffffff; }
+.pin-link:hover .pin-count, .pin-link:focus .pin-count { fill: #ffffff; }

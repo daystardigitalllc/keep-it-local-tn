@@ -321,14 +321,22 @@ def state_map_svg():
         f'<svg class="tn-map" viewBox="{meta["viewBox"]}" role="img" '
         'aria-label="Map of Tennessee counties">'
     ]
+    live_parts = []
     for name in sorted(counties):
         d = counties[name]["path"]
         if name in LIVE_COUNTIES:
-            parts.append(
+            b = counties[name]["bbox"]
+            cx = (b[0] + b[2]) / 2
+            cy = (b[1] + b[3]) / 2
+            live_parts.append(
                 f'<a href="county/{slugify(name)}/" class="county-link">'
+                f'<g class="cty-live">'
                 f'<path class="county county-live" d="{d}">'
                 f"<title>{esc(name)} County: live now, browse listings</title>"
-                "</path></a>"
+                "</path>"
+                f'<text class="map-label live" x="{cx:.1f}" y="{cy:.1f}">'
+                f"{esc(name)}</text>"
+                "</g></a>"
             )
         elif name in COMING_SOON_COUNTIES:
             parts.append(
@@ -340,13 +348,16 @@ def state_map_svg():
                 f'<path class="county" d="{d}">'
                 f"<title>{esc(name)} County</title></path>"
             )
-    for name in LIVE_COUNTIES + COMING_SOON_COUNTIES:
+    # Live counties (path + label grouped) paint last so the label is
+    # never covered by a neighbouring county.
+    parts.extend(live_parts)
+    for name in COMING_SOON_COUNTIES:
         b = counties[name]["bbox"]
         cx = (b[0] + b[2]) / 2
         cy = (b[1] + b[3]) / 2
-        cls = "map-label live" if name in LIVE_COUNTIES else "map-label soon"
         parts.append(
-            f'<text class="{cls}" x="{cx:.1f}" y="{cy:.1f}">{esc(name)}</text>'
+            f'<text class="map-label soon" x="{cx:.1f}" y="{cy:.1f}">'
+            f"{esc(name)}</text>"
         )
     parts.append("</svg>")
     return "".join(parts)
@@ -378,12 +389,14 @@ def county_page(county, businesses):
                f"{(x1 - x0) + 2 * pad_x:.1f} {(y1 - y0) + 2 * pad_y:.1f}")
     mid_x = (x0 + x1) / 2
     pins = []
+    pin_no = 0
     for city in CITIES:
         if city not in TOWN_COORDS:
             continue
         n = sum(1 for b in businesses if b["city"] == city)
         if n == 0 and city not in MAIN_TOWNS:
             continue
+        pin_no += 1
         lat, lng = TOWN_COORDS[city]
         x, y = project(lat, lng)
         label = (f"{n} listing" + ("s" if n != 1 else "")) if n else "Coming soon"
@@ -395,7 +408,8 @@ def county_page(county, businesses):
             f'<a href="{prefix}city/{slugify(city)}/" class="pin-link">'
             f'<g class="pin">'
             f'<circle class="pin-dot" cx="{x:.1f}" cy="{y:.1f}" r="0.62"/>'
-            f'<circle class="pin-core" cx="{x:.1f}" cy="{y:.1f}" r="0.24"/>'
+            f'<text class="pin-num" text-anchor="middle" x="{x:.1f}" '
+            f'y="{y + 0.32:.1f}">{pin_no}</text>'
             f'<text class="pin-name" text-anchor="{anchor}" x="{tx:.1f}" '
             f'y="{y + 0.1:.1f}">{esc(city)}</text>'
             f'<text class="pin-count" text-anchor="{anchor}" x="{tx:.1f}" '
@@ -526,7 +540,7 @@ def home_page(businesses):
       </div>
     </div>
   </section>
-  <section class="section">
+  <section class="section county-search">
     <div class="wrap">
       <h2 class="section-title">Search by county</h2>
       <p class="map-intro">We are rolling out county by county across Middle Tennessee. Wilson County is live now. Click it to open the county map and pick a town, or jump straight to a town below.</p>

@@ -1,10 +1,9 @@
 /* Keep It Local TN - plain JS, no dependencies.
-   Two jobs: home page search, and the claim form.
-   CLAIM FORM BACKEND: there is no backend yet. When a form endpoint
-   exists, set FORM_ENDPOINT below to its URL and the form will POST
-   JSON to it instead of opening the visitor's email app. */
-var FORM_ENDPOINT = "";
-var CLAIMS_EMAIL = "claims@keepitlocaltn.com"; /* claims inbox on the site domain (purchase pending) */
+   Jobs: home page search, the claim form, and the add-your-business form.
+   Both forms POST JSON to FORM_ENDPOINT (FormSubmit AJAX), which emails
+   the submission to the Daystar inbox for processing. No email app. */
+var FORM_ENDPOINT = "https://formsubmit.co/ajax/daystardigitalllc@gmail.com";
+var CLAIMS_EMAIL = "claims@keepitlocaltn.com"; /* claims inbox on the site domain */
 
 (function () {
   "use strict";
@@ -131,7 +130,32 @@ var CLAIMS_EMAIL = "claims@keepitlocaltn.com"; /* claims inbox on the site domai
     });
   }
 
-  /* ---------- Claim form ---------- */
+  /* ---------- Forms (claim + add your business) ---------- */
+  function val(id) {
+    var el = document.getElementById(id);
+    return el ? el.value.trim() : "";
+  }
+  function sendForm(payload, thanksPath) {
+    payload._template = "table";
+    payload._captcha = "false";
+    payload._honey = "";
+    fetch(FORM_ENDPOINT, {
+      method: "POST",
+      headers: { "Content-Type": "application/json", "Accept": "application/json" },
+      body: JSON.stringify(payload)
+    }).then(function (r) {
+      return r.json().catch(function () { return {}; }).then(function (j) {
+        if (r.ok && j.success !== "false" && j.success !== false) {
+          window.location.href = thanksPath;
+        } else {
+          alert("Something went wrong sending that. Please email " + CLAIMS_EMAIL + " instead and we will take care of it.");
+        }
+      });
+    }).catch(function () {
+      alert("Something went wrong sending that. Please email " + CLAIMS_EMAIL + " instead and we will take care of it.");
+    });
+  }
+
   var claimForm = document.getElementById("claim-form");
   if (claimForm) {
     /* Prefill the business name when arriving from a listing page. */
@@ -143,41 +167,38 @@ var CLAIMS_EMAIL = "claims@keepitlocaltn.com"; /* claims inbox on the site domai
     }
     claimForm.addEventListener("submit", function (e) {
       e.preventDefault();
-      var data = {
-        business_name: document.getElementById("claim-business").value.trim(),
-        owner_name: document.getElementById("claim-owner").value.trim(),
-        email: document.getElementById("claim-email").value.trim(),
-        phone: document.getElementById("claim-phone").value.trim(),
-        corrections: document.getElementById("claim-corrections").value.trim()
-      };
-      if (FORM_ENDPOINT) {
-        fetch(FORM_ENDPOINT, {
-          method: "POST",
-          headers: { "Content-Type": "application/json" },
-          body: JSON.stringify(data)
-        }).then(function () {
-          window.location.href = "thanks/";
-        }).catch(function () {
-          alert("Something went wrong sending the claim. Please email " + CLAIMS_EMAIL + " instead.");
-        });
-        return;
-      }
-      /* No backend yet: open the visitor's email app with the claim prefilled. */
-      var subject = "Listing claim: " + data.business_name;
-      var body = [
-        "Business name: " + data.business_name,
-        "Owner name: " + data.owner_name,
-        "Email: " + data.email,
-        "Phone: " + data.phone,
-        "",
-        "Corrections or website address:",
-        data.corrections
-      ].join("\n");
-      window.location.href = "mailto:" + CLAIMS_EMAIL +
-        "?subject=" + encodeURIComponent(subject) +
-        "&body=" + encodeURIComponent(body);
-      var note = document.getElementById("claim-sent-note");
-      if (note) note.hidden = false;
+      var email = val("claim-email");
+      sendForm({
+        _subject: "KILT claim: " + val("claim-business"),
+        _replyto: email,
+        business_name: val("claim-business"),
+        owner_name: val("claim-owner"),
+        email: email,
+        phone: val("claim-phone"),
+        corrections: val("claim-corrections")
+      }, "thanks/");
+    });
+  }
+
+  var addForm = document.getElementById("add-form");
+  if (addForm) {
+    addForm.addEventListener("submit", function (e) {
+      e.preventDefault();
+      var email = val("add-email");
+      sendForm({
+        _subject: "KILT new business: " + val("add-business"),
+        _replyto: email,
+        business_name: val("add-business"),
+        owner_name: val("add-owner"),
+        email: email,
+        phone: val("add-phone"),
+        address: val("add-address"),
+        city: val("add-city"),
+        category: val("add-category"),
+        website: val("add-website"),
+        hours: val("add-hours"),
+        description: val("add-description")
+      }, "thanks/");
     });
   }
 })();

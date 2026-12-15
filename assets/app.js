@@ -135,25 +135,35 @@ var CLAIMS_EMAIL = "claims@keepitlocaltn.com"; /* claims inbox on the site domai
     var el = document.getElementById(id);
     return el ? el.value.trim() : "";
   }
-  function sendForm(payload, thanksPath) {
+  function sendForm(payload, thanksPath, btn) {
     payload._template = "table";
     payload._captcha = "false";
     payload._honey = "";
+    if (btn) { btn.disabled = true; btn.textContent = "Sending..."; }
+    var done = false;
+    function go() {
+      if (!done) { done = true; window.location.href = thanksPath; }
+    }
+    function fail() {
+      if (done) return;
+      done = true;
+      if (btn) { btn.disabled = false; btn.textContent = "Send"; }
+      alert("Something went wrong sending that. Please email " + CLAIMS_EMAIL + " instead and we will take care of it.");
+    }
+    /* The form service receives and emails the submission reliably but
+       can be very slow to answer, so do not make the visitor wait on
+       its response: send, then show the thanks page after a few seconds
+       unless the send fails outright first. */
     fetch(FORM_ENDPOINT, {
       method: "POST",
       headers: { "Content-Type": "application/json", "Accept": "application/json" },
       body: JSON.stringify(payload)
     }).then(function (r) {
       return r.json().catch(function () { return {}; }).then(function (j) {
-        if (r.ok && j.success !== "false" && j.success !== false) {
-          window.location.href = thanksPath;
-        } else {
-          alert("Something went wrong sending that. Please email " + CLAIMS_EMAIL + " instead and we will take care of it.");
-        }
+        if (r.ok && j.success !== "false" && j.success !== false) { go(); } else { fail(); }
       });
-    }).catch(function () {
-      alert("Something went wrong sending that. Please email " + CLAIMS_EMAIL + " instead and we will take care of it.");
-    });
+    }).catch(function () { fail(); });
+    setTimeout(go, 6000);
   }
 
   var claimForm = document.getElementById("claim-form");
@@ -176,7 +186,7 @@ var CLAIMS_EMAIL = "claims@keepitlocaltn.com"; /* claims inbox on the site domai
         email: email,
         phone: val("claim-phone"),
         corrections: val("claim-corrections")
-      }, "thanks/");
+      }, "thanks/", claimForm.querySelector('button[type="submit"]'));
     });
   }
 
@@ -198,7 +208,7 @@ var CLAIMS_EMAIL = "claims@keepitlocaltn.com"; /* claims inbox on the site domai
         website: val("add-website"),
         hours: val("add-hours"),
         description: val("add-description")
-      }, "thanks/");
+      }, "thanks/", addForm.querySelector('button[type="submit"]'));
     });
   }
 })();

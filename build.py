@@ -9,6 +9,7 @@ import html
 import json
 import re
 import shutil
+from collections import Counter
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent
@@ -84,6 +85,8 @@ ICON_PATHS = {
     "heart": '<path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/>',
     "users": '<path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/>',
     "pin": '<path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/>',
+    "search": '<circle cx="11" cy="11" r="7"/><path d="m21 21-4.35-4.35"/>',
+    "tag": '<path d="M12.6 2.6 21.4 11.4a2 2 0 0 1 0 2.8l-7.2 7.2a2 2 0 0 1-2.8 0L2.6 12.6A2 2 0 0 1 2 11.2V4a2 2 0 0 1 2-2h7.2a2 2 0 0 1 1.4.6z"/><circle cx="7.5" cy="7.5" r="1.4"/>',
 }
 CATEGORY_ICONS = {
     "Home Services": "home",
@@ -224,8 +227,18 @@ def business_card(b, prefix):
         phone = f'<a class="biz-phone" href="tel:{tel}">{esc(b["phone"])}</a>'
     else:
         phone = '<span class="biz-phone"></span>'
+    if b.get("photo"):
+        visual = (
+            f'<div class="biz-visual biz-photo"><img src="{prefix}{esc(b["photo"])}" '
+            f'alt="{esc(b["name"])}" loading="lazy"></div>'
+        )
+    else:
+        visual = (
+            f'<div class="biz-visual" style="--panel:{bg};--panel-ink:{ink}">'
+            f'<span class="biz-initials">{esc(initials(b["name"]))}</span></div>'
+        )
     return f"""<article class="biz-card">
-  <div class="biz-visual" style="--panel:{bg};--panel-ink:{ink}"><span class="biz-initials">{esc(initials(b['name']))}</span></div>
+  {visual}
   <div class="biz-body">
     <h3>{esc(b['name'])}</h3>
     <p class="biz-meta">{esc(b['category'])} · {esc(b['city'])}</p>
@@ -267,6 +280,17 @@ def home_page(businesses):
         )
     showcase = businesses[:12]
     showcase_html = "\n".join(business_card(b, prefix) for b in showcase)
+    short_labels = {"Landscaping and Lawn Care": "Lawn Care", "Cleaning Services": "Cleaning"}
+    top_cats = [c for c, _ in Counter(b["category"] for b in businesses).most_common(6)]
+    chips_html = "\n        ".join(
+        f'<button type="button" class="pop-chip" data-q="{esc(c)}">{esc(short_labels.get(c, c))}</button>'
+        for c in top_cats
+    )
+    search_icon = icon("search")
+    pin_icon = icon("pin")
+    home_icon = icon("home")
+    users_icon = icon("users")
+    tag_icon = icon("tag")
     featured = businesses[:6]
     featured_html = "\n".join(business_card(b, prefix) for b in featured)
     return (
@@ -281,12 +305,30 @@ def home_page(businesses):
     <img class="hero-logo" src="assets/kilt-badge.png" alt="Keep It Local TN">
     <h1>Find your next favorite local business.</h1>
     <p>Every listing is a real, locally owned Middle Tennessee business, not a national chain. Owners can claim their listing for free.</p>
-    <form class="search-box" id="search-form" role="search">
-      <input type="search" id="site-search" data-prefix="" placeholder="What service do you need?" aria-label="Service">
-      <input type="text" id="site-town" placeholder="City" aria-label="City">
-      <button type="submit">Search</button>
+    <form class="search-card" id="search-form" role="search" autocomplete="off">
+      <div class="field field-service">
+        <span class="field-icon">{search_icon}</span>
+        <input type="search" id="site-search" data-prefix="" placeholder="What service do you need?" aria-label="Service or business" role="combobox" aria-expanded="false" aria-controls="ac-list">
+        <div class="ac-list" id="ac-list" role="listbox" hidden></div>
+      </div>
+      <div class="field field-city">
+        <span class="field-icon">{pin_icon}</span>
+        <input type="text" id="site-town" placeholder="City or ZIP" aria-label="City or ZIP code" inputmode="text">
+      </div>
+      <button class="find-btn" type="submit">Find local</button>
     </form>
+    <div class="popular">
+      <span class="pop-label">Popular:</span>
+        {chips_html}
+    </div>
     <div class="search-results" id="search-results" aria-live="polite"></div>
+  </div>
+</section>
+<section class="trust-strip">
+  <div class="wrap trust-inner">
+    <span class="trust-item">{home_icon} 100% locally owned businesses</span>
+    <span class="trust-item">{users_icon} Rooted in Middle Tennessee communities</span>
+    <span class="trust-item">{tag_icon} Free listings for business owners</span>
   </div>
 </section>
 <main class="home">
@@ -400,10 +442,16 @@ def business_page(b):
     prefix = rel_prefix(2)
     badge = badge_html(b)
     bg, ink = panel_colors(b["category"])
-    panel = (
-        f'<div class="biz-hero" style="--panel:{bg};--panel-ink:{ink}">'
-        f'<span class="biz-initials">{esc(initials(b["name"]))}</span></div>'
-    )
+    if b.get("photo"):
+        panel = (
+            f'<div class="biz-hero biz-photo"><img src="{prefix}{esc(b["photo"])}" '
+            f'alt="{esc(b["name"])}"></div>'
+        )
+    else:
+        panel = (
+            f'<div class="biz-hero" style="--panel:{bg};--panel-ink:{ink}">'
+            f'<span class="biz-initials">{esc(initials(b["name"]))}</span></div>'
+        )
     rows = []
     rows.append(f'<p><span class="label">Category</span> <a href="{prefix}category/{slugify(b["category"])}/">{esc(b["category"])}</a></p>')
     rows.append(f'<p><span class="label">Town</span> <a href="{prefix}city/{slugify(b["city"])}/">{esc(b["city"])}</a></p>')
@@ -597,6 +645,7 @@ def main():
             "name": b["name"],
             "category": b["category"],
             "city": b["city"],
+            "zip": (re.search(r"\b(\d{5})\b", b.get("address") or "") or [None, None])[1],
             "description": b["description"],
             "slug": b["slug"],
         }

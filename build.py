@@ -273,6 +273,10 @@ def home_page(businesses):
         header(prefix, f"{SITE_NAME} - {TAGLINE}")
         + f"""
 <section class="hero">
+  <video class="hero-video" autoplay muted loop playsinline preload="metadata" poster="assets/hero-poster.jpg" aria-hidden="true">
+    <source src="assets/hero.mp4" type="video/mp4">
+  </video>
+  <div class="hero-shade"></div>
   <div class="wrap">
     <p class="eyebrow">MIDDLE TENNESSEE'S LOCAL BUSINESS GUIDE</p>
     <h1>Find your next favorite local business.</h1>

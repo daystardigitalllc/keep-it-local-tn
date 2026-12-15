@@ -34,7 +34,8 @@
       "hours": "",
       "description": "Bradley Heating and Air provides hvac services in Lebanon, Tennessee.",
       "claimed": false,
-      "source": "Wilson County Pros listing page"
+      "source": "Wilson County Pros listing page",
+      "logo": "assets/logos/bradley-heating-and-air.webp"
     },
     {
       "name": "Cumberland Service Techs",
@@ -46,7 +47,8 @@
       "hours": "",
       "description": "Cumberland Service Techs provides hvac services in Lebanon, Tennessee.",
       "claimed": false,
-      "source": "Wilson County Pros listing page"
+      "source": "Wilson County Pros listing page",
+      "logo": "assets/logos/cumberland-service-techs.png"
     },
     {
       "name": "Four Leaf Heating & Cooling",
@@ -58,7 +60,8 @@
       "hours": "",
       "description": "Four Leaf Heating & Cooling provides hvac services in Lebanon, Tennessee.",
       "claimed": false,
-      "source": "Wilson County Pros listing page"
+      "source": "Wilson County Pros listing page",
+      "logo": "assets/logos/four-leaf-heating-cooling.png"
     },
     {
       "name": "Heavenly Air",
@@ -70,7 +73,8 @@
       "hours": "",
       "description": "Heavenly Air provides hvac services in Lebanon, Tennessee.",
       "claimed": false,
-      "source": "Wilson County Pros listing page"
+      "source": "Wilson County Pros listing page",
+      "logo": "assets/logos/heavenly-air.png"
     },
     {
       "name": "Lebanon Heating and Air Conditioning Inc.",
@@ -82,7 +86,8 @@
       "hours": "",
       "description": "Lebanon Heating and Air Conditioning Inc. provides hvac services in Lebanon, Tennessee.",
       "claimed": false,
-      "source": "Wilson County Pros listing page"
+      "source": "Wilson County Pros listing page",
+      "logo": "assets/logos/lebanon-heating-and-air-conditioning-inc.webp"
     },
     {
       "name": "Mayhem Mechanical LLC",
@@ -130,7 +135,8 @@
       "hours": "",
       "description": "Elza's House Cleaning LLC provides cleaning services services in Lebanon, Tennessee.",
       "claimed": false,
-      "source": "Wilson County Pros listing page"
+      "source": "Wilson County Pros listing page",
+      "logo": "assets/logos/elza-s-house-cleaning-llc.png"
     },
     {
       "name": "Highmark Janitorial & Floorcare",
@@ -142,7 +148,8 @@
       "hours": "",
       "description": "Highmark Janitorial & Floorcare provides cleaning services services in Lebanon, Tennessee.",
       "claimed": false,
-      "source": "Wilson County Pros listing page"
+      "source": "Wilson County Pros listing page",
+      "logo": "assets/logos/highmark-janitorial-floorcare.png"
     },
     {
       "name": "Little Debbie 2 Rescue",
@@ -166,7 +173,8 @@
       "hours": "",
       "description": "Rivera's Cleaning LLC provides cleaning services services in Lebanon, Tennessee.",
       "claimed": false,
-      "source": "Wilson County Pros listing page"
+      "source": "Wilson County Pros listing page",
+      "logo": "assets/logos/rivera-s-cleaning-llc.png"
     },
     {
       "name": "Stella's Cleaning Crew",
@@ -190,7 +198,8 @@
       "hours": "",
       "description": "AMI Construction provides concrete services in Lebanon, Tennessee.",
       "claimed": false,
-      "source": "Google business listing (via web search)"
+      "source": "Google business listing (via web search)",
+      "logo": "assets/logos/ami-construction.png"
     },
     {
       "name": "AR Concrete LLC",
@@ -250,7 +259,8 @@
       "hours": "",
       "description": "Disciple Electric LLC provides electrical services in Lebanon, Tennessee.",
       "claimed": false,
-      "source": "Wilson County Pros listing page"
+      "source": "Wilson County Pros listing page",
+      "logo": "assets/logos/disciple-electric-llc.webp"
     },
     {
       "name": "Flannery Electric",
@@ -262,7 +272,8 @@
       "hours": "",
       "description": "Flannery Electric provides electrical services in Lebanon, Tennessee.",
       "claimed": false,
-      "source": "Wilson County Pros listing page"
+      "source": "Wilson County Pros listing page",
+      "logo": "assets/logos/flannery-electric.svg"
     },
     {
       "name": "Phase B Electric LLC",
@@ -274,7 +285,8 @@
       "hours": "",
       "description": "Phase B Electric LLC provides electrical services in Lebanon, Tennessee.",
       "claimed": false,
-      "source": "Wilson County Pros listing page"
+      "source": "Wilson County Pros listing page",
+      "logo": "assets/logos/phase-b-electric-llc.webp"
     },
     {
       "name": "Shannon Speck's Electric",
@@ -286,7 +298,8 @@
       "hours": "",
       "description": "Shannon Speck's Electric provides electrical services in Lebanon, Tennessee.",
       "claimed": false,
-      "source": "Wilson County Pros listing page"
+      "source": "Wilson County Pros listing page",
+      "logo": "assets/logos/shannon-speck-s-electric.png"
     },
     {
       "name": "Stutts Electric, LLC",
@@ -298,7 +311,8 @@
       "hours": "",
       "description": "Stutts Electric, LLC provides electrical services in Lebanon, Tennessee.",
       "claimed": false,
-      "source": "Wilson County Pros listing page"
+      "source": "Wilson County Pros listing page",
+      "logo": "assets/logos/stutts-electric-llc.png"
     },
     {
       "name": "Thompson Electric",
@@ -310,7 +324,8 @@
       "hours": "",
       "description": "Thompson Electric provides electrical services in Lebanon, Tennessee.",
       "claimed": false,
-      "source": "Wilson County Pros listing page"
+      "source": "Wilson County Pros listing page",
+      "logo": "assets/logos/thompson-electric.svg"
     },
     {
       "name": "TriStar Electric, LLC",
@@ -334,7 +349,8 @@
       "hours": "",
       "description": "Vigilant Voltage Electric provides electrical services in Lebanon, Tennessee.",
       "claimed": false,
-      "source": "Wilson County Pros listing page"
+      "source": "Wilson County Pros listing page",
+      "logo": "assets/logos/vigilant-voltage-electric.webp"
     },
     {
       "name": "Bradshaw Fence Company, LLC",
@@ -358,7 +374,8 @@
       "hours": "",
       "description": "Wilson County Fence Co provides fencing services in Lebanon, Tennessee.",
       "claimed": false,
-      "source": "Wilson County Pros listing page"
+      "source": "Wilson County Pros listing page",
+      "logo": "assets/logos/wilson-county-fence-co.webp"
     },
     {
       "name": "Adam Akins Overhead Doors",
@@ -370,7 +387,8 @@
       "hours": "",
       "description": "Adam Akins Overhead Doors provides garage doors services in Lebanon, Tennessee.",
       "claimed": false,
-      "source": "Wilson County Pros listing page"
+      "source": "Wilson County Pros listing page",
+      "logo": "assets/logos/adam-akins-overhead-doors.webp"
     },
     {
       "name": "All In One Handyman",
@@ -418,7 +436,8 @@
       "hours": "",
       "description": "Guardsmen Home Services provides handyman services in Lebanon, Tennessee.",
       "claimed": false,
-      "source": "Google business listing (via web search)"
+      "source": "Google business listing (via web search)",
+      "logo": "assets/logos/guardsmen-home-services.webp"
     },
     {
       "name": "Holy Toledo Handyman Services",
@@ -466,7 +485,8 @@
       "hours": "",
       "description": "C&C Professional Lawncare provides landscaping and lawn care services in Lebanon, Tennessee.",
       "claimed": false,
-      "source": "Wilson County Pros listing page"
+      "source": "Wilson County Pros listing page",
+      "logo": "assets/logos/c-c-professional-lawncare.jpg"
     },
     {
       "name": "Fall River Landscape LLC",
@@ -478,7 +498,8 @@
       "hours": "",
       "description": "Fall River Landscape LLC provides landscaping and lawn care services in Lebanon, Tennessee.",
       "claimed": false,
-      "source": "Wilson County Pros listing page"
+      "source": "Wilson County Pros listing page",
+      "logo": "assets/logos/fall-river-landscape-llc.webp"
     },
     {
       "name": "Fletcher Lawn & Landscape",
@@ -514,7 +535,8 @@
       "hours": "",
       "description": "GreenHand Landscaping provides landscaping and lawn care services in Lebanon, Tennessee.",
       "claimed": false,
-      "source": "Wilson County Pros listing page"
+      "source": "Wilson County Pros listing page",
+      "logo": "assets/logos/greenhand-landscaping.webp"
     },
     {
       "name": "Heavenly Landscape and Tree Service",
@@ -526,7 +548,8 @@
       "hours": "",
       "description": "Heavenly Landscape and Tree Service provides landscaping and lawn care services in Lebanon, Tennessee.",
       "claimed": false,
-      "source": "Wilson County Pros listing page"
+      "source": "Wilson County Pros listing page",
+      "logo": "assets/logos/heavenly-landscape-and-tree-service.webp"
     },
     {
       "name": "Hunter Scapes",
@@ -538,7 +561,8 @@
       "hours": "",
       "description": "Hunter Scapes provides landscaping and lawn care services in Lebanon, Tennessee.",
       "claimed": false,
-      "source": "Wilson County Pros listing page"
+      "source": "Wilson County Pros listing page",
+      "logo": "assets/logos/hunter-scapes.webp"
     },
     {
       "name": "Lebanon Scapes & Construction",
@@ -550,7 +574,8 @@
       "hours": "",
       "description": "Lebanon Scapes & Construction provides landscaping and lawn care services in Lebanon, Tennessee.",
       "claimed": false,
-      "source": "Wilson County Pros listing page"
+      "source": "Wilson County Pros listing page",
+      "logo": "assets/logos/lebanon-scapes-construction.png"
     },
     {
       "name": "Main Street Landscape Company",
@@ -562,7 +587,8 @@
       "hours": "",
       "description": "Main Street Landscape Company provides landscaping and lawn care services in Lebanon, Tennessee.",
       "claimed": false,
-      "source": "Wilson County Pros listing page"
+      "source": "Wilson County Pros listing page",
+      "logo": "assets/logos/main-street-landscape-company.jpg"
     },
     {
       "name": "Martin Lawnscapes",
@@ -598,7 +624,8 @@
       "hours": "",
       "description": "Jewell Painting provides painting services in Lebanon, Tennessee.",
       "claimed": false,
-      "source": "Wilson County Pros listing page"
+      "source": "Wilson County Pros listing page",
+      "logo": "assets/logos/jewell-painting.webp"
     },
     {
       "name": "K Creative Painting",
@@ -610,7 +637,8 @@
       "hours": "",
       "description": "K Creative Painting provides painting services in Lebanon, Tennessee.",
       "claimed": false,
-      "source": "Wilson County Pros listing page"
+      "source": "Wilson County Pros listing page",
+      "logo": "assets/logos/k-creative-painting.webp"
     },
     {
       "name": "Painters Tennessee",
@@ -622,7 +650,8 @@
       "hours": "",
       "description": "Painters Tennessee provides painting services in Lebanon, Tennessee.",
       "claimed": false,
-      "source": "Wilson County Pros listing page"
+      "source": "Wilson County Pros listing page",
+      "logo": "assets/logos/painters-tennessee.png"
     },
     {
       "name": "Straight Line Painting LLC",
@@ -646,7 +675,8 @@
       "hours": "",
       "description": "Apple's Environmental Pest Management Solutions provides pest control services in Lebanon, Tennessee.",
       "claimed": false,
-      "source": "Wilson County Pros listing page"
+      "source": "Wilson County Pros listing page",
+      "logo": "assets/logos/apple-s-environmental-pest-management-solutions.webp"
     },
     {
       "name": "Cima Pest Solutions",
@@ -658,7 +688,8 @@
       "hours": "",
       "description": "Cima Pest Solutions provides pest control services in Lebanon, Tennessee.",
       "claimed": false,
-      "source": "Wilson County Pros listing page"
+      "source": "Wilson County Pros listing page",
+      "logo": "assets/logos/cima-pest-solutions.png"
     },
     {
       "name": "Red's Pest Control",
@@ -670,7 +701,8 @@
       "hours": "",
       "description": "Red's Pest Control provides pest control services in Lebanon, Tennessee.",
       "claimed": false,
-      "source": "Wilson County Pros listing page"
+      "source": "Wilson County Pros listing page",
+      "logo": "assets/logos/red-s-pest-control.png"
     },
     {
       "name": "True Pest Solutions",
@@ -730,7 +762,8 @@
       "hours": "",
       "description": "Hiller Plumbing, Heating, Cooling & Electrical provides plumbing services in Lebanon, Tennessee.",
       "claimed": false,
-      "source": "Wilson County Pros listing page"
+      "source": "Wilson County Pros listing page",
+      "logo": "assets/logos/hiller-plumbing-heating-cooling-electrical.png"
     },
     {
       "name": "Patterson Plumbing, LLC",
@@ -790,7 +823,8 @@
       "hours": "",
       "description": "The Wash Guy Windows provides pressure washing services in Lebanon, Tennessee.",
       "claimed": false,
-      "source": "Wilson County Pros listing page"
+      "source": "Wilson County Pros listing page",
+      "logo": "assets/logos/the-wash-guy-windows.webp"
     },
     {
       "name": "Tri Star Service Co",
@@ -826,7 +860,8 @@
       "hours": "",
       "description": "Advantage Roofing Contractors provides roofing services in Lebanon, Tennessee.",
       "claimed": false,
-      "source": "Wilson County Pros listing page"
+      "source": "Wilson County Pros listing page",
+      "logo": "assets/logos/advantage-roofing-contractors.webp"
     },
     {
       "name": "C|F Roofing, LLC",
@@ -838,7 +873,8 @@
       "hours": "",
       "description": "C|F Roofing, LLC provides roofing services in Lebanon, Tennessee.",
       "claimed": false,
-      "source": "Wilson County Pros listing page"
+      "source": "Wilson County Pros listing page",
+      "logo": "assets/logos/c-f-roofing-llc.webp"
     },
     {
       "name": "Hi-Tech Roofing and Gutters",
@@ -862,7 +898,8 @@
       "hours": "",
       "description": "Mama's Metal Roofing provides roofing services in Lebanon, Tennessee.",
       "claimed": false,
-      "source": "Wilson County Pros listing page"
+      "source": "Wilson County Pros listing page",
+      "logo": "assets/logos/mama-s-metal-roofing.png"
     },
     {
       "name": "Mobley Brothers Roofing & Renovation",
@@ -874,7 +911,8 @@
       "hours": "",
       "description": "Mobley Brothers Roofing & Renovation provides roofing services in Lebanon, Tennessee.",
       "claimed": false,
-      "source": "Wilson County Pros listing page"
+      "source": "Wilson County Pros listing page",
+      "logo": "assets/logos/mobley-brothers-roofing-renovation.svg"
     },
     {
       "name": "Rackley Roofing",
@@ -886,7 +924,8 @@
       "hours": "",
       "description": "Rackley Roofing provides roofing services in Lebanon, Tennessee.",
       "claimed": false,
-      "source": "Wilson County Pros listing page"
+      "source": "Wilson County Pros listing page",
+      "logo": "assets/logos/rackley-roofing.png"
     },
     {
       "name": "Ryan Roofing",
@@ -898,7 +937,8 @@
       "hours": "",
       "description": "Ryan Roofing provides roofing services in Lebanon, Tennessee.",
       "claimed": false,
-      "source": "Wilson County Pros listing page"
+      "source": "Wilson County Pros listing page",
+      "logo": "assets/logos/ryan-roofing.webp"
     },
     {
       "name": "TN Recon Roofing",
@@ -922,7 +962,8 @@
       "hours": "",
       "description": "Lebanon Tree Service provides tree service services in Lebanon, Tennessee.",
       "claimed": false,
-      "source": "Wilson County Pros listing page"
+      "source": "Wilson County Pros listing page",
+      "logo": "assets/logos/lebanon-tree-service.webp"
     },
     {
       "name": "Ruben's Tree Service",
@@ -934,7 +975,8 @@
       "hours": "",
       "description": "Ruben's Tree Service provides tree service services in Lebanon, Tennessee.",
       "claimed": false,
-      "source": "Wilson County Pros listing page"
+      "source": "Wilson County Pros listing page",
+      "logo": "assets/logos/ruben-s-tree-service.png"
     },
     {
       "name": "West Tree Service",

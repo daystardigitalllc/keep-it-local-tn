@@ -213,7 +213,7 @@ def footer(prefix):
     </div>
   </div>
 </footer>
-<script src="{prefix}assets/app.js?v=20261215-3"></script>
+<script src="{prefix}assets/app.js?v=20261215-4"></script>
 </body>
 </html>
 """

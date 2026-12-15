@@ -51,6 +51,11 @@ CITIES = [
 PAGE_CATS = list(CATEGORIES)
 PAGE_CITIES = list(CITIES)
 
+# Specific trade categories offered as suggestions on the add form.
+# Filled in by main() from the data; Web Design is excluded on purpose
+# (directory rule, 2026-12-15: no other web designers are listed).
+FORM_CATS = []
+
 # Panel tones for the photo-free card visual area, keyed by category.
 # Tennessee tristar family: deep navy, steel blue, muted red, slate, warm
 # gray. Pairs are (panel background, initials ink); initials are always
@@ -518,7 +523,7 @@ def claim_page():
     </div>
     <ol class="steps">
       <li>Fill in the short form below and press Send claim.</li>
-      <li>Your email app opens with the claim already written. Just press send there.</li>
+      <li>It comes straight to us through the site, no email app needed.</li>
       <li>We check it against the listing, mark it claimed, and fix anything you flagged, usually the same day.</li>
     </ol>
     <form class="claim" id="claim-form">
@@ -534,8 +539,7 @@ def claim_page():
       <textarea id="claim-corrections" name="corrections" placeholder="Example: our website is yoursite.com, and Saturday hours are 9 to 2."></textarea>
       <button class="btn" type="submit">Send claim</button>
     </form>
-    <p class="form-note" id="claim-sent-note" hidden>Your email app should have opened with the claim addressed to {CLAIMS_EMAIL}. If it did not, email that address directly with your business name and corrections.</p>
-    <p class="form-note">Why email? This directory has no account system and collects nothing in the background. The form simply writes the email for you. If you would rather skip the form, email <a href="mailto:{CLAIMS_EMAIL}">{CLAIMS_EMAIL}</a> with your business name.</p>
+    <p class="form-note">The form sends straight to the directory team through this site. If it ever gives you trouble, email <a href="mailto:{CLAIMS_EMAIL}">{CLAIMS_EMAIL}</a> with your business name and corrections instead.</p>
   </div>
 </main>
 """
@@ -564,6 +568,10 @@ def claim_thanks_page():
 
 def add_page():
     prefix = rel_prefix(1)
+    city_options = "\n".join(
+        f'        <option value="{esc(c)}">{esc(c)}</option>' for c in CITIES)
+    cat_options = "\n".join(
+        f'        <option value="{esc(c)}">' for c in FORM_CATS)
     return (
         header(prefix, f"Add Your Business - {SITE_NAME}",
                "Add a locally owned Wilson County business to the directory, free.")
@@ -576,12 +584,58 @@ def add_page():
       <p>Listings are free for locally owned businesses in Wilson County, Tennessee. National chains and franchise locations are not listed.</p>
     </div>
     <ol class="steps">
-      <li>Use the claim form and put your business name, phone, town, and category in the corrections box.</li>
-      <li>Add your website address if you have one, and your hours if you want them shown.</li>
-      <li>We review it, add the listing, and mark it claimed by you from day one.</li>
+      <li>Fill in the form below and press Send. It comes straight to us through the site, no email app needed.</li>
+      <li>We check that the business is locally owned, add the listing, and mark it claimed by you from day one.</li>
+      <li>Your listing goes live with the Owner Verified badge, usually the same day.</li>
     </ol>
-    <p><a class="btn" href="{prefix}claim/">Go to the form</a></p>
+    <form class="claim" id="add-form">
+      <label for="add-business">Business name</label>
+      <input id="add-business" name="business_name" type="text" required>
+      <label for="add-owner">Your name</label>
+      <input id="add-owner" name="owner_name" type="text" required>
+      <label for="add-email">Your email</label>
+      <input id="add-email" name="email" type="email" required>
+      <label for="add-phone">Business phone</label>
+      <input id="add-phone" name="phone" type="tel" required>
+      <label for="add-address">Street address</label>
+      <input id="add-address" name="address" type="text">
+      <label for="add-city">Town</label>
+      <select id="add-city" name="city" required>
+{city_options}
+      </select>
+      <label for="add-category">Category</label>
+      <input id="add-category" name="category" type="text" list="add-cat-list" placeholder="Example: Bakery, Barber Shop, Roofing" required>
+      <datalist id="add-cat-list">
+{cat_options}
+      </datalist>
+      <label for="add-website">Website address, if you have one</label>
+      <input id="add-website" name="website" type="text" placeholder="Example: yoursite.com">
+      <label for="add-hours">Hours, if you want them shown</label>
+      <input id="add-hours" name="hours" type="text" placeholder="Example: Mon-Fri 8 to 5, Sat 9 to 2">
+      <label for="add-description">Anything else we should know</label>
+      <textarea id="add-description" name="description" placeholder="A sentence about what your business does."></textarea>
+      <button class="btn" type="submit">Send</button>
+    </form>
     <p class="form-note">Prefer plain email? Send the same details to <a href="mailto:{CLAIMS_EMAIL}">{CLAIMS_EMAIL}</a>.</p>
+  </div>
+</main>
+"""
+        + footer(prefix)
+    )
+
+
+def add_thanks_page():
+    prefix = rel_prefix(2)
+    return (
+        header(prefix, f"Business Received - {SITE_NAME}")
+        + f"""
+<main>
+  <div class="wrap">
+    <div class="page-head">
+      <h1>Thanks, your business is on its way in.</h1>
+      <p>We will check that it is locally owned, add the listing, and mark it claimed by you, usually the same day.</p>
+    </div>
+    <p><a class="btn secondary" href="{prefix}">Back to the directory</a></p>
   </div>
 </main>
 """
@@ -628,9 +682,10 @@ def main():
     for b in businesses:
         if b["city"] not in cities:
             cities.append(b["city"])
-    global PAGE_CATS, PAGE_CITIES
+    global PAGE_CATS, PAGE_CITIES, FORM_CATS
     PAGE_CATS = cats
     PAGE_CITIES = cities
+    FORM_CATS = sorted({b["category"] for b in businesses} - {"Web Design"})
 
     # Home.
     write_page(DIST / "index.html", home_page(businesses))
@@ -653,6 +708,7 @@ def main():
     write_page(DIST / "claim" / "index.html", claim_page())
     write_page(DIST / "claim" / "thanks" / "index.html", claim_thanks_page())
     write_page(DIST / "add-your-business" / "index.html", add_page())
+    write_page(DIST / "add-your-business" / "thanks" / "index.html", add_thanks_page())
 
     # Client side search index.
     index = [

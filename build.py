@@ -55,23 +55,70 @@ PAGE_CITIES = list(CITIES)
 # County map rollout. Boundary paths live in data/tn_counties.json
 # (US Census Bureau TIGER/Line boundaries via us-atlas counties-10m;
 # public domain. Simplified and projected by a one-off converter, the
-# build only reads the JSON.) Live counties get a county page and a
-# working state-map link; coming-soon counties render muted.
-LIVE_COUNTIES = ["Wilson"]
+# build only reads the JSON.) Any county with at least one business in
+# the data is live: it gets a county page and a working state-map link.
+# The coming-soon counties render muted until their first listing
+# lands, then they turn live automatically. Both lists are filled in
+# by main() before any page is written.
+LIVE_COUNTIES = []
 COMING_SOON_COUNTIES = ["Sumner", "Rutherford", "Davidson"]
 MAIN_TOWNS = ["Lebanon", "Mt. Juliet", "Watertown"]
 
-# Town center coordinates (lat, lng), geocoded 2026-12-15 and verified
-# to fall inside the Wilson County boundary. Used for county page pins.
-TOWN_COORDS = {
-    "Lebanon": (36.20786, -86.28952),
-    "Mt. Juliet": (36.19937, -86.51900),
-    "Watertown": (36.09921, -86.12333),
-    "Norene": (36.06678, -86.24465),
-    "Statesville": (36.01997, -86.12478),
-    "Gladeville": (36.12143, -86.41633),
-    "Laguardo": (36.29311, -86.44377),
-}
+# City name -> county name, filled in by main() from the data (launch
+# towns default to Wilson). Used for city page copy.
+CITY_COUNTY = {}
+
+# Towns seeded per county beyond what the data shows. Wilson keeps its
+# full launch town list so its county page is unchanged; other counties
+# list only the towns their listings are in.
+COUNTY_TOWN_SEED = {"Wilson": list(CITIES)}
+
+COORDS_FILE = ROOT / "data" / "city_coords.json"
+_COORDS_CACHE = None
+
+
+def city_coords():
+    """{city: (lat, lng)} from data/city_coords.json, keyed by city
+    name. Seeded with the Wilson towns (geocoded 2026-12-15, verified
+    inside the county boundary); add an entry when a new town needs a
+    county page pin. Towns without an entry get tiles but no pin;
+    coordinates are never guessed."""
+    global _COORDS_CACHE
+    if _COORDS_CACHE is None:
+        try:
+            raw = json.loads(COORDS_FILE.read_text(encoding="utf-8"))
+            _COORDS_CACHE = {
+                k: (v["lat"], v["lng"])
+                for k, v in raw.items()
+                if not k.startswith("_")
+            }
+        except (OSError, ValueError):
+            _COORDS_CACHE = {}
+    return _COORDS_CACHE
+
+
+def soon_county_names():
+    """Coming-soon counties that have no listings yet."""
+    return [c for c in COMING_SOON_COUNTIES if c not in LIVE_COUNTIES]
+
+
+def county_towns(county, businesses):
+    """Towns to show for a county: the seeded launch towns (Wilson),
+    then every city the county's listings are in, in data order."""
+    towns = list(COUNTY_TOWN_SEED.get(county, []))
+    for b in businesses:
+        if (b.get("county") or "Wilson") == county and b["city"] not in towns:
+            towns.append(b["city"])
+    return towns
+
+
+def join_names(names):
+    """"A", "A and B", or "A, B and C" (no Oxford comma)."""
+    if len(names) <= 1:
+        return "".join(names)
+    if len(names) == 2:
+        return f"{names[0]} and {names[1]}"
+    return ", ".join(names[:-1]) + " and " + names[-1]
 
 _MAP_CACHE = None
 
@@ -200,7 +247,7 @@ def header(prefix, title, description=""):
 <link rel="icon" type="image/png" sizes="512x512" href="{prefix}assets/kilt-icon-512.png">
 <link rel="icon" type="image/png" sizes="32x32" href="{prefix}assets/favicon-32.png">
 <link rel="apple-touch-icon" sizes="180x180" href="{prefix}assets/apple-touch-icon.png">
-<link rel="stylesheet" href="{prefix}assets/style.css?v=20261215-2">
+<link rel="stylesheet" href="{prefix}assets/style.css?v=20261215-3">
 </head>
 <body>
 <header class="site-header">
@@ -236,7 +283,7 @@ def footer(prefix):
         <h3>Explore</h3>
         <ul>
 {explore}
-          <li><a href="{prefix}county/wilson/">Browse by county</a></li>
+          <li><a href="{prefix}#search-by-county">Browse by county</a></li>
         </ul>
       </nav>
       <nav class="footer-col" aria-label="Browse towns">
@@ -259,7 +306,7 @@ def footer(prefix):
     </div>
   </div>
 </footer>
-<script src="{prefix}assets/app.js?v=20261215-5"></script>
+<script src="{prefix}assets/app.js?v=20261215-6"></script>
 </body>
 </html>
 """
@@ -317,6 +364,7 @@ def state_map_svg():
     Live counties link to their county page, coming-soon counties are
     muted with a tooltip, the rest are quiet background."""
     meta, counties = map_data()
+    soon = soon_county_names()
     parts = [
         f'<svg class="tn-map" viewBox="{meta["viewBox"]}" role="img" '
         'aria-label="Map of Tennessee counties">'
@@ -338,7 +386,7 @@ def state_map_svg():
                 f"{esc(name)}</text>"
                 "</g></a>"
             )
-        elif name in COMING_SOON_COUNTIES:
+        elif name in soon:
             parts.append(
                 f'<path class="county county-soon" d="{d}">'
                 f"<title>{esc(name)} County - coming soon</title></path>"
@@ -351,7 +399,7 @@ def state_map_svg():
     # Live counties (path + label grouped) paint last so the label is
     # never covered by a neighbouring county.
     parts.extend(live_parts)
-    for name in COMING_SOON_COUNTIES:
+    for name in soon:
         b = counties[name]["bbox"]
         cx = (b[0] + b[2]) / 2
         cy = (b[1] + b[3]) / 2
@@ -363,10 +411,11 @@ def state_map_svg():
     return "".join(parts)
 
 
-def town_tiles(businesses, prefix):
-    """Tile links for every launch town, with listing counts."""
+def town_tiles(towns, businesses, prefix):
+    """Tile links for the given towns, with listing counts counted
+    within the given businesses (already filtered to one county)."""
     tiles = []
-    for city in CITIES:
+    for city in towns:
         n = sum(1 for b in businesses if b["city"] == city)
         label = (f"{n} listing" + ("s" if n != 1 else "")) if n else "Coming soon"
         tiles.append(
@@ -388,16 +437,20 @@ def county_page(county, businesses):
     viewbox = (f"{x0 - pad_x:.1f} {y0 - pad_y:.1f} "
                f"{(x1 - x0) + 2 * pad_x:.1f} {(y1 - y0) + 2 * pad_y:.1f}")
     mid_x = (x0 + x1) / 2
+    in_county = [b for b in businesses
+                 if (b.get("county") or "Wilson") == county]
+    towns = county_towns(county, businesses)
+    coords = city_coords()
     pins = []
     pin_no = 0
-    for city in CITIES:
-        if city not in TOWN_COORDS:
+    for city in towns:
+        if city not in coords:
             continue
-        n = sum(1 for b in businesses if b["city"] == city)
+        n = sum(1 for b in in_county if b["city"] == city)
         if n == 0 and city not in MAIN_TOWNS:
             continue
         pin_no += 1
-        lat, lng = TOWN_COORDS[city]
+        lat, lng = coords[city]
         x, y = project(lat, lng)
         label = (f"{n} listing" + ("s" if n != 1 else "")) if n else "Coming soon"
         if x > mid_x + (x1 - x0) * 0.18:
@@ -416,8 +469,8 @@ def county_page(county, businesses):
             f'y="{y + 1.5:.1f}">{label}</text>'
             "</g></a>"
         )
-    total = sum(1 for b in businesses if b["city"] in CITIES)
-    tiles_html = "\n".join(town_tiles(businesses, prefix))
+    total = len(in_county)
+    tiles_html = "\n".join(town_tiles(towns, in_county, prefix))
     return (
         header(prefix, f"{county} County, TN - {SITE_NAME}",
                f"Locally owned businesses in {county} County, Tennessee, by town.")
@@ -462,13 +515,53 @@ def home_page(businesses):
             f'<span class="tile-text"><span class="tile-name">{esc(cat)}</span>'
             f'<span class="count">{label}</span></span></a>'
         )
-    town_links = []
-    for city in CITIES:
-        n = sum(1 for b in businesses if b["city"] == city)
-        suffix = f" ({n})" if n else ""
-        town_links.append(
-            f'<a href="city/{slugify(city)}/">{esc(city)}{suffix}</a>'
+    # County section copy is generated from the data: whichever
+    # counties have listings are live, the rest of the rollout is
+    # coming soon.
+    if len(LIVE_COUNTIES) == 1:
+        live_sentence = (
+            f"{esc(LIVE_COUNTIES[0])} County is live now. Click it to "
+            "open the county map and pick a town, or jump straight to "
+            "a town below."
         )
+    else:
+        live_sentence = (
+            f"{esc(join_names(LIVE_COUNTIES))} Counties are live now. "
+            "Click a live county to open its county map and pick a "
+            "town, or jump straight to a town below."
+        )
+    legend_items = [
+        '<span class="legend-item"><span class="swatch live"></span> '
+        "Live now: "
+        + ", ".join(f"{esc(c)} County" for c in LIVE_COUNTIES)
+        + "</span>"
+    ]
+    soon = soon_county_names()
+    if soon:
+        legend_items.append(
+            '<span class="legend-item"><span class="swatch soon"></span> '
+            f"Coming soon: {esc(join_names(soon))}</span>"
+        )
+    legend_html = "\n        ".join(legend_items)
+    town_lines = []
+    for county in LIVE_COUNTIES:
+        links = []
+        for city in county_towns(county, businesses):
+            n = sum(
+                1 for b in businesses
+                if b["city"] == city
+                and (b.get("county") or "Wilson") == county
+            )
+            suffix = f" ({n})" if n else ""
+            links.append(
+                f'<a href="city/{slugify(city)}/">{esc(city)}{suffix}</a>'
+            )
+        town_lines.append(
+            f'<p class="map-towns">Towns in {esc(county)} County: '
+            + " &middot; ".join(links)
+            + "</p>"
+        )
+    town_lines_html = "\n      ".join(town_lines)
     county_map = state_map_svg()
     showcase = businesses[:12]
     showcase_html = "\n".join(business_card(b, prefix) for b in showcase)
@@ -540,16 +633,15 @@ def home_page(businesses):
       </div>
     </div>
   </section>
-  <section class="section county-search">
+  <section class="section county-search" id="search-by-county">
     <div class="wrap">
       <h2 class="section-title">Search by county</h2>
-      <p class="map-intro">We are rolling out county by county across Middle Tennessee. Wilson County is live now. Click it to open the county map and pick a town, or jump straight to a town below.</p>
+      <p class="map-intro">We are rolling out county by county across Middle Tennessee. {live_sentence}</p>
       {county_map}
       <div class="map-legend">
-        <span class="legend-item"><span class="swatch live"></span> Live now: Wilson County</span>
-        <span class="legend-item"><span class="swatch soon"></span> Coming soon: Sumner, Rutherford and Davidson</span>
+        {legend_html}
       </div>
-      <p class="map-towns">Towns in Wilson County: {' &middot; '.join(town_links)}</p>
+      {town_lines_html}
     </div>
   </section>
   <section class="section white">
@@ -615,16 +707,17 @@ def city_page(city, businesses):
             'If you own a business in ' + esc(city) + ', '
             '<a href="' + prefix + 'add-your-business/">add it free</a>.</p></div>'
         )
+    county = CITY_COUNTY.get(city, "Wilson")
     return (
         header(prefix, f"Businesses in {city}, TN - {SITE_NAME}",
-               f"Locally owned businesses in {city}, Wilson County, Tennessee.")
+               f"Locally owned businesses in {city}, {county} County, Tennessee.")
         + f"""
 <main>
   <div class="wrap">
     <p class="crumb"><a href="{prefix}">Home</a> / Towns / {esc(city)}</p>
     <div class="page-head">
       <h1>Businesses in {esc(city)}</h1>
-      <p>Locally owned businesses in {esc(city)}, Wilson County, Tennessee.</p>
+      <p>Locally owned businesses in {esc(city)}, {esc(county)} County, Tennessee.</p>
     </div>
 {listing}
   </div>
@@ -754,20 +847,22 @@ def claim_thanks_page():
 
 def add_page():
     prefix = rel_prefix(1)
-    city_options = "\n".join(
-        f'        <option value="{esc(c)}">{esc(c)}</option>' for c in CITIES)
+    _, all_counties = map_data()
+    county_options = "\n".join(
+        f'        <option value="{esc(c)}">{esc(c)} County</option>'
+        for c in sorted(all_counties))
     cat_options = "\n".join(
         f'        <option value="{esc(c)}">' for c in FORM_CATS)
     return (
         header(prefix, f"Add Your Business - {SITE_NAME}",
-               "Add a locally owned Wilson County business to the directory, free.")
+               "Add a locally owned Tennessee business to the directory, free.")
         + f"""
 <main>
   <div class="wrap">
     <p class="crumb"><a href="{prefix}">Home</a> / Add Your Business</p>
     <div class="page-head">
       <h1>Add your business</h1>
-      <p>Listings are free for locally owned businesses in Wilson County, Tennessee. National chains and franchise locations are not listed.</p>
+      <p>Listings are free for locally owned businesses anywhere in Tennessee. National chains and franchise locations are not listed.</p>
     </div>
     <ol class="steps">
       <li>Fill in the form below and press Send. It comes straight to us through the site, no email app needed.</li>
@@ -785,9 +880,12 @@ def add_page():
       <input id="add-phone" name="phone" type="tel" required>
       <label for="add-address">Street address</label>
       <input id="add-address" name="address" type="text">
-      <label for="add-city">Town</label>
-      <select id="add-city" name="city" required>
-{city_options}
+      <label for="add-city">City</label>
+      <input id="add-city" name="city" type="text" required>
+      <label for="add-county">County</label>
+      <select id="add-county" name="county" required>
+        <option value="" disabled selected>Choose your county</option>
+{county_options}
       </select>
       <label for="add-category">Category</label>
       <input id="add-category" name="category" type="text" list="add-cat-list" placeholder="Example: Bakery, Barber Shop, Roofing" required>
@@ -873,10 +971,26 @@ def main():
     for b in businesses:
         if b["city"] not in cities:
             cities.append(b["city"])
-    global PAGE_CATS, PAGE_CITIES, FORM_CATS
+    global PAGE_CATS, PAGE_CITIES, FORM_CATS, LIVE_COUNTIES, CITY_COUNTY
     PAGE_CATS = cats
     PAGE_CITIES = cities
     FORM_CATS = sorted({b["category"] for b in businesses} - {"Web Design"})
+
+    # Live counties: every county with at least one business (and a
+    # boundary on the map). They get county pages, state-map links,
+    # and sitemap entries; a coming-soon county turns live the moment
+    # its first listing is added.
+    _, map_counties = map_data()
+    LIVE_COUNTIES = sorted(
+        {(b.get("county") or "Wilson") for b in businesses}
+        & set(map_counties)
+    )
+    cc = {}
+    for b in businesses:
+        cc.setdefault(b["city"], b.get("county") or "Wilson")
+    for c in CITIES:
+        cc.setdefault(c, "Wilson")
+    CITY_COUNTY = cc
 
     # Home.
     write_page(DIST / "index.html", home_page(businesses))

@@ -231,6 +231,10 @@ h2.section-title::after {
 }
 .biz-visual img, .biz-hero img { width: 100%; height: 100%; object-fit: cover; display: block; }
 .biz-hero:has(img) { height: 320px; }
+.biz-visual.biz-logo, .biz-hero.biz-logo { background: #fff; }
+.biz-hero.biz-logo { height: 210px; }
+.biz-visual .biz-logo-img { width: auto; height: auto; max-width: 80%; max-height: 104px; object-fit: contain; }
+.biz-hero .biz-logo-img { width: auto; height: auto; max-width: 62%; max-height: 140px; object-fit: contain; }
 .biz-initials {
   width: 82px; height: 82px; border-radius: 50%;
   background: rgba(255, 255, 255, .16); color: var(--panel-ink, #ffffff);

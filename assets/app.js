@@ -2,7 +2,7 @@
    Jobs: home page search, the claim form, and the add-your-business form.
    Both forms POST JSON to FORM_ENDPOINT (FormSubmit AJAX), which emails
    the submission to the Daystar inbox for processing. No email app. */
-var FORM_ENDPOINT = "https://formsubmit.co/ajax/daystardigitalllc@gmail.com";
+var FORM_ENDPOINT = "https://formsubmit.co/ajax/90df45047a91d36dbfa6c5d3b06aecf1";
 var CLAIMS_EMAIL = "claims@keepitlocaltn.com"; /* claims inbox on the site domain */
 
 (function () {

@@ -277,13 +277,13 @@ def home_page(businesses):
     <source src="assets/hero.mp4" type="video/mp4">
   </video>
   <div class="hero-shade"></div>
-  <div class="wrap">
-    <p class="eyebrow">MIDDLE TENNESSEE'S LOCAL BUSINESS GUIDE</p>
+  <div class="wrap hero-inner">
+    <img class="hero-logo" src="assets/kilt-badge.png" alt="Keep It Local TN">
     <h1>Find your next favorite local business.</h1>
     <p>Every listing is a real, locally owned Middle Tennessee business, not a national chain. Owners can claim their listing for free.</p>
     <form class="search-box" id="search-form" role="search">
-      <input type="search" id="site-search" data-prefix="" placeholder="What are you looking for?" aria-label="Search businesses">
-      <input type="text" id="site-town" placeholder="Town" aria-label="Town">
+      <input type="search" id="site-search" data-prefix="" placeholder="What service do you need?" aria-label="Service">
+      <input type="text" id="site-town" placeholder="City" aria-label="City">
       <button type="submit">Search</button>
     </form>
     <div class="search-results" id="search-results" aria-live="polite"></div>

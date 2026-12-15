@@ -14,6 +14,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent
 DATA_FILE = ROOT / "data" / "businesses.json"
+COUNTIES_FILE = ROOT / "data" / "tn_counties.json"
 ASSETS_DIR = ROOT / "assets"
 DIST = ROOT / "dist"
 
@@ -50,6 +51,50 @@ CITIES = [
 # them for its Explore and Towns link columns.
 PAGE_CATS = list(CATEGORIES)
 PAGE_CITIES = list(CITIES)
+
+# County map rollout. Boundary paths live in data/tn_counties.json
+# (US Census Bureau TIGER/Line boundaries via us-atlas counties-10m;
+# public domain. Simplified and projected by a one-off converter, the
+# build only reads the JSON.) Live counties get a county page and a
+# working state-map link; coming-soon counties render muted.
+LIVE_COUNTIES = ["Wilson"]
+COMING_SOON_COUNTIES = ["Sumner", "Rutherford", "Davidson"]
+MAIN_TOWNS = ["Lebanon", "Mt. Juliet", "Watertown"]
+
+# Town center coordinates (lat, lng), geocoded 2026-12-15 and verified
+# to fall inside the Wilson County boundary. Used for county page pins.
+TOWN_COORDS = {
+    "Lebanon": (36.20786, -86.28952),
+    "Mt. Juliet": (36.19937, -86.51900),
+    "Watertown": (36.09921, -86.12333),
+    "Norene": (36.06678, -86.24465),
+    "Statesville": (36.01997, -86.12478),
+    "Gladeville": (36.12143, -86.41633),
+    "Laguardo": (36.29311, -86.44377),
+}
+
+_MAP_CACHE = None
+
+
+def map_data():
+    """(meta, {county_name: {path, bbox}}) from data/tn_counties.json."""
+    global _MAP_CACHE
+    if _MAP_CACHE is None:
+        raw = json.loads(COUNTIES_FILE.read_text(encoding="utf-8"))
+        meta = raw.get("_meta", {})
+        counties = {k: v for k, v in raw.items() if not k.startswith("_")}
+        _MAP_CACHE = (meta, counties)
+    return _MAP_CACHE
+
+
+def project(lat, lng):
+    """Project lat/lng into state-map SVG coordinates (same transform
+    the boundary converter used, parameters stored in the JSON meta)."""
+    meta, _ = map_data()
+    p = meta["proj"]
+    return ((lng - p["lng_min"]) * p["kx"] * p["scale"],
+            (p["lat_max"] - lat) * p["scale"])
+
 
 # Specific trade categories offered as suggestions on the add form.
 # Filled in by main() from the data; Web Design is excluded on purpose
@@ -191,6 +236,7 @@ def footer(prefix):
         <h3>Explore</h3>
         <ul>
 {explore}
+          <li><a href="{prefix}county/wilson/">Browse by county</a></li>
         </ul>
       </nav>
       <nav class="footer-col" aria-label="Browse towns">
@@ -266,6 +312,130 @@ def write_page(path, content):
     path.write_text(content, encoding="utf-8")
 
 
+def state_map_svg():
+    """Inline SVG of all 95 Tennessee counties for the homepage.
+    Live counties link to their county page, coming-soon counties are
+    muted with a tooltip, the rest are quiet background."""
+    meta, counties = map_data()
+    parts = [
+        f'<svg class="tn-map" viewBox="{meta["viewBox"]}" role="img" '
+        'aria-label="Map of Tennessee counties">'
+    ]
+    for name in sorted(counties):
+        d = counties[name]["path"]
+        if name in LIVE_COUNTIES:
+            parts.append(
+                f'<a href="county/{slugify(name)}/" class="county-link">'
+                f'<path class="county county-live" d="{d}">'
+                f"<title>{esc(name)} County: live now, browse listings</title>"
+                "</path></a>"
+            )
+        elif name in COMING_SOON_COUNTIES:
+            parts.append(
+                f'<path class="county county-soon" d="{d}">'
+                f"<title>{esc(name)} County - coming soon</title></path>"
+            )
+        else:
+            parts.append(
+                f'<path class="county" d="{d}">'
+                f"<title>{esc(name)} County</title></path>"
+            )
+    for name in LIVE_COUNTIES + COMING_SOON_COUNTIES:
+        b = counties[name]["bbox"]
+        cx = (b[0] + b[2]) / 2
+        cy = (b[1] + b[3]) / 2
+        cls = "map-label live" if name in LIVE_COUNTIES else "map-label soon"
+        parts.append(
+            f'<text class="{cls}" x="{cx:.1f}" y="{cy:.1f}">{esc(name)}</text>'
+        )
+    parts.append("</svg>")
+    return "".join(parts)
+
+
+def town_tiles(businesses, prefix):
+    """Tile links for every launch town, with listing counts."""
+    tiles = []
+    for city in CITIES:
+        n = sum(1 for b in businesses if b["city"] == city)
+        label = (f"{n} listing" + ("s" if n != 1 else "")) if n else "Coming soon"
+        tiles.append(
+            f'<a class="tile" href="{prefix}city/{slugify(city)}/">'
+            f'<span class="tile-icon">{icon("pin")}</span>'
+            f'<span class="tile-text"><span class="tile-name">{esc(city)}</span>'
+            f'<span class="count">{label}</span></span></a>'
+        )
+    return tiles
+
+
+def county_page(county, businesses):
+    prefix = rel_prefix(2)
+    _, counties = map_data()
+    info = counties[county]
+    x0, y0, x1, y1 = info["bbox"]
+    pad_x = (x1 - x0) * 0.18
+    pad_y = (y1 - y0) * 0.18
+    viewbox = (f"{x0 - pad_x:.1f} {y0 - pad_y:.1f} "
+               f"{(x1 - x0) + 2 * pad_x:.1f} {(y1 - y0) + 2 * pad_y:.1f}")
+    mid_x = (x0 + x1) / 2
+    pins = []
+    for city in CITIES:
+        if city not in TOWN_COORDS:
+            continue
+        n = sum(1 for b in businesses if b["city"] == city)
+        if n == 0 and city not in MAIN_TOWNS:
+            continue
+        lat, lng = TOWN_COORDS[city]
+        x, y = project(lat, lng)
+        label = (f"{n} listing" + ("s" if n != 1 else "")) if n else "Coming soon"
+        if x > mid_x + (x1 - x0) * 0.18:
+            anchor, tx = "end", x - 1.2
+        else:
+            anchor, tx = "start", x + 1.2
+        pins.append(
+            f'<a href="{prefix}city/{slugify(city)}/" class="pin-link">'
+            f'<g class="pin">'
+            f'<circle class="pin-dot" cx="{x:.1f}" cy="{y:.1f}" r="0.62"/>'
+            f'<circle class="pin-core" cx="{x:.1f}" cy="{y:.1f}" r="0.24"/>'
+            f'<text class="pin-name" text-anchor="{anchor}" x="{tx:.1f}" '
+            f'y="{y + 0.1:.1f}">{esc(city)}</text>'
+            f'<text class="pin-count" text-anchor="{anchor}" x="{tx:.1f}" '
+            f'y="{y + 1.5:.1f}">{label}</text>'
+            "</g></a>"
+        )
+    total = sum(1 for b in businesses if b["city"] in CITIES)
+    tiles_html = "\n".join(town_tiles(businesses, prefix))
+    return (
+        header(prefix, f"{county} County, TN - {SITE_NAME}",
+               f"Locally owned businesses in {county} County, Tennessee, by town.")
+        + f"""
+<main>
+  <div class="wrap">
+    <p class="crumb"><a href="{prefix}">Home</a> / Counties / {esc(county)} County</p>
+    <div class="page-head">
+      <h1>{esc(county)} County</h1>
+      <p>{total} locally owned businesses listed so far, all in {esc(county)} County. Pick a town on the map to browse its listings.</p>
+    </div>
+    <div class="county-map-card">
+      <svg class="county-map" viewBox="{viewbox}" role="img" aria-label="Map of {esc(county)} County with town pins">
+        <path class="county-outline" d="{info['path']}"/>
+{chr(10).join(pins)}
+      </svg>
+    </div>
+    <h2 class="section-title">Towns in {esc(county)} County</h2>
+    <div class="grid tiles">
+{tiles_html}
+    </div>
+    <div class="callout">
+      <p><strong>Own a business in {esc(county)} County?</strong> Your listing is free. Claim it to fix your details and add your website address, or add a business we have missed.</p>
+      <p><a class="btn secondary" href="{prefix}claim/">Claim your listing</a> <a class="btn light" href="{prefix}add-your-business/">Add your business</a></p>
+    </div>
+  </div>
+</main>
+"""
+        + footer(prefix)
+    )
+
+
 def home_page(businesses):
     prefix = rel_prefix(0)
     cat_cards = []
@@ -278,16 +448,14 @@ def home_page(businesses):
             f'<span class="tile-text"><span class="tile-name">{esc(cat)}</span>'
             f'<span class="count">{label}</span></span></a>'
         )
-    city_cards = []
-    for city in ["Lebanon", "Mt. Juliet", "Watertown"]:
+    town_links = []
+    for city in CITIES:
         n = sum(1 for b in businesses if b["city"] == city)
-        label = (f"{n} listing" + ("s" if n != 1 else "")) if n else "Coming soon"
-        city_cards.append(
-            f'<a class="tile" href="city/{slugify(city)}/">'
-            f'<span class="tile-icon">{icon("pin")}</span>'
-            f'<span class="tile-text"><span class="tile-name">{esc(city)}</span>'
-            f'<span class="count">{label}</span></span></a>'
+        suffix = f" ({n})" if n else ""
+        town_links.append(
+            f'<a href="city/{slugify(city)}/">{esc(city)}{suffix}</a>'
         )
+    county_map = state_map_svg()
     showcase = businesses[:12]
     showcase_html = "\n".join(business_card(b, prefix) for b in showcase)
     short_labels = {"Landscaping and Lawn Care": "Lawn Care", "Cleaning Services": "Cleaning"}
@@ -360,10 +528,14 @@ def home_page(businesses):
   </section>
   <section class="section">
     <div class="wrap">
-      <h2 class="section-title">Browse by town</h2>
-      <div class="grid tiles">
-{chr(10).join(city_cards)}
+      <h2 class="section-title">Search by county</h2>
+      <p class="map-intro">We are rolling out county by county across Middle Tennessee. Wilson County is live now. Click it to open the county map and pick a town, or jump straight to a town below.</p>
+      {county_map}
+      <div class="map-legend">
+        <span class="legend-item"><span class="swatch live"></span> Live now: Wilson County</span>
+        <span class="legend-item"><span class="swatch soon"></span> Coming soon: Sumner, Rutherford and Davidson</span>
       </div>
+      <p class="map-towns">Towns in Wilson County: {' &middot; '.join(town_links)}</p>
     </div>
   </section>
   <section class="section white">
@@ -705,6 +877,11 @@ def main():
         write_page(DIST / "city" / slugify(city) / "index.html",
                    city_page(city, businesses))
 
+    # County pages (live counties only).
+    for county in LIVE_COUNTIES:
+        write_page(DIST / "county" / slugify(county) / "index.html",
+                   county_page(county, businesses))
+
     # Business pages.
     for b in businesses:
         write_page(DIST / "business" / b["slug"] / "index.html", business_page(b))
@@ -739,6 +916,7 @@ def main():
     urls = ["/", "/claim/", "/add-your-business/"]
     urls += [f"/category/{slugify(c)}/" for c in cats]
     urls += [f"/city/{slugify(c)}/" for c in cities]
+    urls += [f"/county/{slugify(c)}/" for c in LIVE_COUNTIES]
     urls += [f"/business/{b['slug']}/" for b in businesses]
     sitemap = ['<?xml version="1.0" encoding="UTF-8"?>',
                '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">']

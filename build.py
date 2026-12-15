@@ -44,25 +44,27 @@ CITIES = [
     "Laguardo",
 ]
 
-# Muted panel tones for the photo-free card visual area, keyed by category.
-# Pairs are (panel background, initials ink).
+# Panel tones for the photo-free card visual area, keyed by category.
+# Tennessee tristar family: deep navy, steel blue, muted red, slate, warm
+# gray. Pairs are (panel background, initials ink); initials are always
+# white letters on the colored panel.
 CAT_COLORS = {
-    "HVAC": ("#b8cadb", "#2f4d68"),
-    "Plumbing": ("#a9ccc4", "#23544a"),
-    "Electrical": ("#e6cf9b", "#6d5518"),
-    "Roofing": ("#d3a58c", "#6e3f27"),
-    "Landscaping and Lawn Care": ("#b3c69c", "#3c5a26"),
-    "Cleaning Services": ("#bcd9d6", "#2c5a56"),
-    "Handyman": ("#dbc49c", "#66512a"),
-    "Pest Control": ("#c0c491", "#4d5522"),
-    "Painting": ("#dbb3ab", "#703d35"),
-    "Pressure Washing": ("#b4c7dc", "#33506e"),
-    "Concrete": ("#ccc7bb", "#55504a"),
-    "Tree Service": ("#9db98f", "#33512a"),
-    "Fencing": ("#d2c491", "#5f5522"),
-    "Garage Doors": ("#c9b6bc", "#5d4149"),
+    "HVAC": ("#3d5a80", "#ffffff"),
+    "Plumbing": ("#002d62", "#ffffff"),
+    "Electrical": ("#54687f", "#ffffff"),
+    "Roofing": ("#a6192e", "#ffffff"),
+    "Landscaping and Lawn Care": ("#51606f", "#ffffff"),
+    "Cleaning Services": ("#6e7f96", "#ffffff"),
+    "Handyman": ("#6b6259", "#ffffff"),
+    "Pest Control": ("#59636e", "#ffffff"),
+    "Painting": ("#8a5560", "#ffffff"),
+    "Pressure Washing": ("#2f4d76", "#ffffff"),
+    "Concrete": ("#5f6368", "#ffffff"),
+    "Tree Service": ("#4a5560", "#ffffff"),
+    "Fencing": ("#71624f", "#ffffff"),
+    "Garage Doors": ("#63454e", "#ffffff"),
 }
-DEFAULT_PANEL = ("#c6cfc6", "#3d4a3d")
+DEFAULT_PANEL = ("#33475b", "#ffffff")
 
 # Simple stroke icons (24x24) for the browse tiles.
 ICON_PATHS = {
@@ -134,12 +136,13 @@ def header(prefix, title, description=""):
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>{esc(title)}</title>
 <meta name="description" content="{desc}">
+<link rel="icon" type="image/png" href="{prefix}assets/tristar.png">
 <link rel="stylesheet" href="{prefix}assets/style.css">
 </head>
 <body>
 <header class="site-header">
   <div class="wrap">
-    <a class="brand" href="{prefix}">{esc(SITE_NAME.upper())}</a>
+    <a class="brand" href="{prefix}"><img class="brand-logo" src="{prefix}assets/tristar.png" alt="">{esc(SITE_NAME.upper())}</a>
     <nav class="main-nav">
       <a href="{prefix}">Explore</a>
       <a href="{prefix}add-your-business/">Join free</a>

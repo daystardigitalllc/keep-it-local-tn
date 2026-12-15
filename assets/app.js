@@ -204,6 +204,7 @@ var CLAIMS_EMAIL = "claims@keepitlocaltn.com"; /* claims inbox on the site domai
         phone: val("add-phone"),
         address: val("add-address"),
         city: val("add-city"),
+        county: val("add-county"),
         category: val("add-category"),
         website: val("add-website"),
         hours: val("add-hours"),

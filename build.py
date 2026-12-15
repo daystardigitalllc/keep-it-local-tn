@@ -232,6 +232,11 @@ def business_card(b, prefix):
             f'<div class="biz-visual biz-photo"><img src="{prefix}{esc(b["photo"])}" '
             f'alt="{esc(b["name"])}" loading="lazy"></div>'
         )
+    elif b.get("logo"):
+        visual = (
+            f'<div class="biz-visual biz-logo"><img class="biz-logo-img" src="{prefix}{esc(b["logo"])}" '
+            f'alt="{esc(b["name"])} logo" loading="lazy"></div>'
+        )
     else:
         visual = (
             f'<div class="biz-visual" style="--panel:{bg};--panel-ink:{ink}">'
@@ -446,6 +451,11 @@ def business_page(b):
         panel = (
             f'<div class="biz-hero biz-photo"><img src="{prefix}{esc(b["photo"])}" '
             f'alt="{esc(b["name"])}"></div>'
+        )
+    elif b.get("logo"):
+        panel = (
+            f'<div class="biz-hero biz-logo"><img class="biz-logo-img" src="{prefix}{esc(b["logo"])}" '
+            f'alt="{esc(b["name"])} logo"></div>'
         )
     else:
         panel = (

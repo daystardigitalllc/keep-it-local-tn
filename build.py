@@ -602,6 +602,11 @@ def main():
     # Static assets.
     shutil.copytree(ASSETS_DIR, DIST / "assets")
 
+    # Admin panel (Decap CMS) ships as static files under /admin/.
+    admin_dir = ROOT / "admin"
+    if admin_dir.exists():
+        shutil.copytree(admin_dir, DIST / "admin")
+
     # Full category and city lists: every launch entry, plus any found in
     # the data. Computed before pages are written because the footer
     # links to them.

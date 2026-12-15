@@ -44,6 +44,73 @@ CITIES = [
     "Laguardo",
 ]
 
+# Muted panel tones for the photo-free card visual area, keyed by category.
+# Pairs are (panel background, initials ink).
+CAT_COLORS = {
+    "HVAC": ("#b8cadb", "#2f4d68"),
+    "Plumbing": ("#a9ccc4", "#23544a"),
+    "Electrical": ("#e6cf9b", "#6d5518"),
+    "Roofing": ("#d3a58c", "#6e3f27"),
+    "Landscaping and Lawn Care": ("#b3c69c", "#3c5a26"),
+    "Cleaning Services": ("#bcd9d6", "#2c5a56"),
+    "Handyman": ("#dbc49c", "#66512a"),
+    "Pest Control": ("#c0c491", "#4d5522"),
+    "Painting": ("#dbb3ab", "#703d35"),
+    "Pressure Washing": ("#b4c7dc", "#33506e"),
+    "Concrete": ("#ccc7bb", "#55504a"),
+    "Tree Service": ("#9db98f", "#33512a"),
+    "Fencing": ("#d2c491", "#5f5522"),
+    "Garage Doors": ("#c9b6bc", "#5d4149"),
+}
+DEFAULT_PANEL = ("#c6cfc6", "#3d4a3d")
+
+# Simple stroke icons (24x24) for the browse tiles.
+ICON_PATHS = {
+    "home": '<path d="M3 9.5 12 3l9 6.5V20a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><path d="M9 22v-8h6v8"/>',
+    "coffee": '<path d="M18 8h1a4 4 0 0 1 0 8h-1"/><path d="M2 8h16v9a4 4 0 0 1-4 4H6a4 4 0 0 1-4-4z"/><path d="M6 1v3M10 1v3M14 1v3"/>',
+    "bag": '<path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"/><path d="M3 6h18"/><path d="M16 10a4 4 0 0 1-8 0"/>',
+    "medical": '<rect x="3.5" y="3.5" width="17" height="17" rx="4"/><path d="M12 8v8M8 12h8"/>',
+    "scissors": '<circle cx="6" cy="6" r="3"/><circle cx="6" cy="18" r="3"/><path d="M20 4 8.12 15.88"/><path d="M14.47 14.48 20 20"/><path d="M8.12 8.12 12 12"/>',
+    "tool": '<path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/>',
+    "briefcase": '<rect x="2" y="7" width="20" height="14" rx="2"/><path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"/>',
+    "heart": '<path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/>',
+    "users": '<path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/>',
+    "pin": '<path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/>',
+}
+CATEGORY_ICONS = {
+    "Home Services": "home",
+    "Restaurants and Food": "coffee",
+    "Retail and Shops": "bag",
+    "Health and Medical": "medical",
+    "Beauty and Personal Care": "scissors",
+    "Auto": "tool",
+    "Professional Services": "briefcase",
+    "Churches and Nonprofits": "heart",
+    "Community Resources": "users",
+}
+
+
+def icon(name):
+    return (
+        '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" '
+        'stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">'
+        + ICON_PATHS.get(name, ICON_PATHS["pin"])
+        + "</svg>"
+    )
+
+
+def panel_colors(category):
+    return CAT_COLORS.get(category, DEFAULT_PANEL)
+
+
+def initials(name):
+    words = [w for w in re.split(r"[^A-Za-z0-9]+", str(name or "")) if w]
+    if not words:
+        return "?"
+    if len(words) == 1:
+        return words[0][:2].upper()
+    return (words[0][0] + words[1][0]).upper()
+
 
 def slugify(text):
     slug = re.sub(r"[^a-z0-9]+", "-", text.lower()).strip("-")
@@ -97,17 +164,31 @@ def footer(prefix):
 """
 
 
+def badge_html(b):
+    if b.get("claimed"):
+        return '<span class="badge claimed"><span class="dot"></span>Owner verified</span>'
+    return '<span class="badge unclaimed"><span class="dot"></span>Unclaimed</span>'
+
+
 def business_card(b, prefix):
-    badge = (
-        '<span class="badge claimed">Claimed</span>'
-        if b.get("claimed")
-        else '<span class="badge unclaimed">Unclaimed</span>'
-    )
-    return f"""<a class="card" href="{prefix}business/{b['slug']}/">
-  <h3>{esc(b['name'])} {badge}</h3>
-  <p>{esc(b['category'])} - {esc(b['city'])}</p>
-  <p>{esc(b['description'])}</p>
-</a>"""
+    bg, ink = panel_colors(b["category"])
+    if b.get("phone"):
+        tel = re.sub(r"[^0-9+]", "", b["phone"])
+        phone = f'<a class="biz-phone" href="tel:{tel}">{esc(b["phone"])}</a>'
+    else:
+        phone = '<span class="biz-phone"></span>'
+    return f"""<article class="biz-card">
+  <div class="biz-visual" style="--panel:{bg};--panel-ink:{ink}"><span class="biz-initials">{esc(initials(b['name']))}</span></div>
+  <div class="biz-body">
+    <h3>{esc(b['name'])}</h3>
+    <p class="biz-meta">{esc(b['category'])} · {esc(b['city'])}</p>
+    {badge_html(b)}
+  </div>
+  <div class="biz-foot">
+    {phone}
+    <a class="biz-view" href="{prefix}business/{b['slug']}/">View</a>
+  </div>
+</article>"""
 
 
 def write_page(path, content):
@@ -122,17 +203,23 @@ def home_page(businesses):
         n = sum(1 for b in businesses if b["category"] == cat)
         label = f"{n} listing" + ("s" if n != 1 else "")
         cat_cards.append(
-            f'<a class="card" href="category/{slugify(cat)}/"><h3>{esc(cat)}</h3>'
-            f'<p class="count">{label}</p></a>'
+            f'<a class="tile" href="category/{slugify(cat)}/">'
+            f'<span class="tile-icon">{icon(CATEGORY_ICONS.get(cat, "pin"))}</span>'
+            f'<span class="tile-text"><span class="tile-name">{esc(cat)}</span>'
+            f'<span class="count">{label}</span></span></a>'
         )
     city_cards = []
     for city in ["Lebanon", "Mt. Juliet", "Watertown"]:
         n = sum(1 for b in businesses if b["city"] == city)
         label = f"{n} listing" + ("s" if n != 1 else "")
         city_cards.append(
-            f'<a class="card" href="city/{slugify(city)}/"><h3>{esc(city)}</h3>'
-            f'<p class="count">{label}</p></a>'
+            f'<a class="tile" href="city/{slugify(city)}/">'
+            f'<span class="tile-icon">{icon("pin")}</span>'
+            f'<span class="tile-text"><span class="tile-name">{esc(city)}</span>'
+            f'<span class="count">{label}</span></span></a>'
         )
+    showcase = businesses[:12]
+    showcase_html = "\n".join(business_card(b, prefix) for b in showcase)
     featured = businesses[:6]
     featured_html = "\n".join(business_card(b, prefix) for b in featured)
     return (
@@ -151,25 +238,43 @@ def home_page(businesses):
     <div class="search-results" id="search-results" aria-live="polite"></div>
   </div>
 </section>
-<main>
-  <div class="wrap">
-    <h2 class="section-title">Browse by category</h2>
-    <div class="grid">
+<main class="home">
+  <section class="section">
+    <div class="wrap">
+      <h2 class="section-title">Lebanon home services</h2>
+      <div class="scroller">
+{showcase_html}
+      </div>
+    </div>
+  </section>
+  <section class="section white">
+    <div class="wrap">
+      <h2 class="section-title">Browse by category</h2>
+      <div class="grid tiles">
 {chr(10).join(cat_cards)}
+      </div>
     </div>
-    <h2 class="section-title">Browse by town</h2>
-    <div class="grid">
+  </section>
+  <section class="section">
+    <div class="wrap">
+      <h2 class="section-title">Browse by town</h2>
+      <div class="grid tiles">
 {chr(10).join(city_cards)}
+      </div>
     </div>
-    <h2 class="section-title">Latest listings</h2>
-    <div class="grid">
+  </section>
+  <section class="section white">
+    <div class="wrap">
+      <h2 class="section-title">Latest listings</h2>
+      <div class="grid cards">
 {featured_html}
+      </div>
+      <div class="callout">
+        <p><strong>Own a business in Wilson County?</strong> Your listing is free. Claim it to fix your details and add your website address, or add a business we have missed.</p>
+        <p><a class="btn secondary" href="claim/">Claim your listing</a> <a class="btn light" href="add-your-business/">Add your business</a></p>
+      </div>
     </div>
-    <div class="callout">
-      <p><strong>Own a business in Wilson County?</strong> Your listing is free. Claim it to fix your details and add your website address, or add a business we have missed.</p>
-      <p><a class="btn secondary" href="claim/">Claim your listing</a> <a class="btn light" href="add-your-business/">Add your business</a></p>
-    </div>
-  </div>
+  </section>
 </main>
 """
         + footer(prefix)
@@ -242,10 +347,11 @@ def city_page(city, businesses):
 
 def business_page(b):
     prefix = rel_prefix(2)
-    badge = (
-        '<span class="badge claimed">Claimed by the owner</span>'
-        if b.get("claimed")
-        else '<span class="badge unclaimed">Unclaimed listing</span>'
+    badge = badge_html(b)
+    bg, ink = panel_colors(b["category"])
+    panel = (
+        f'<div class="biz-hero" style="--panel:{bg};--panel-ink:{ink}">'
+        f'<span class="biz-initials">{esc(initials(b["name"]))}</span></div>'
     )
     rows = []
     rows.append(f'<p><span class="label">Category</span> <a href="{prefix}category/{slugify(b["category"])}/">{esc(b["category"])}</a></p>')
@@ -272,6 +378,7 @@ def business_page(b):
 <main>
   <div class="wrap">
     <p class="crumb"><a href="{prefix}">Home</a> / <a href="{prefix}category/{slugify(b['category'])}/">{esc(b['category'])}</a> / {esc(b['name'])}</p>
+{panel}
     <div class="page-head">
       <h1>{esc(b['name'])} {badge}</h1>
       <p>{esc(b['description'])}</p>

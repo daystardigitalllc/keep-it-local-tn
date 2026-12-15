@@ -44,6 +44,12 @@ CITIES = [
     "Laguardo",
 ]
 
+# Full category and city lists (launch lists plus anything found in the
+# data). Filled in by main() before any page is written; the footer uses
+# them for its Explore and Towns link columns.
+PAGE_CATS = list(CATEGORIES)
+PAGE_CITIES = list(CITIES)
+
 # Panel tones for the photo-free card visual area, keyed by category.
 # Tennessee tristar family: deep navy, steel blue, muted red, slate, warm
 # gray. Pairs are (panel background, initials ink); initials are always
@@ -136,13 +142,15 @@ def header(prefix, title, description=""):
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>{esc(title)}</title>
 <meta name="description" content="{desc}">
+<meta property="og:image" content="/assets/logo-full.png">
+<meta name="twitter:image" content="/assets/logo-full.png">
 <link rel="icon" type="image/png" href="{prefix}assets/tristar.png">
 <link rel="stylesheet" href="{prefix}assets/style.css">
 </head>
 <body>
 <header class="site-header">
   <div class="wrap">
-    <a class="brand" href="{prefix}"><img class="brand-logo" src="{prefix}assets/tristar.png" alt="">{esc(SITE_NAME.upper())}</a>
+    <a class="brand" href="{prefix}"><img class="brand-logo-img" src="{prefix}assets/logo.png" alt="{esc(SITE_NAME)}"></a>
     <nav class="main-nav">
       <a href="{prefix}">Explore</a>
       <a href="{prefix}add-your-business/">Join free</a>
@@ -153,12 +161,46 @@ def header(prefix, title, description=""):
 
 
 def footer(prefix):
+    explore = "\n".join(
+        f'          <li><a href="{prefix}category/{slugify(c)}/">{esc(c)}</a></li>'
+        for c in PAGE_CATS[:5]
+    )
+    towns = "\n".join(
+        f'          <li><a href="{prefix}city/{slugify(c)}/">{esc(c)}</a></li>'
+        for c in PAGE_CITIES
+    )
     return f"""
 <footer class="site-footer">
   <div class="wrap">
-    <p>{SITE_NAME} is a free directory of locally owned businesses across Middle Tennessee.</p>
-    <p>Run by <a href="https://daystardigital.co">Daystar Digital</a> in Lebanon, Tennessee. Listings are free, and business owners can <a href="{prefix}claim/">claim their listing</a> to fix details or add a website address at any time.</p>
-    <p class="fine">National chains and franchise locations are not listed. If you spot a mistake, claim the listing and we will fix it the same day.</p>
+    <div class="footer-main">
+      <div class="footer-intro">
+        <a class="footer-brand" href="{prefix}"><img class="footer-logo" src="{prefix}assets/logo.png" alt="{esc(SITE_NAME)}"></a>
+        <p class="footer-tag">Middle Tennessee's local business guide. Every listing is a locally owned business, and owners can claim and correct their listing free.</p>
+      </div>
+      <nav class="footer-col" aria-label="Explore categories">
+        <h3>Explore</h3>
+        <ul>
+{explore}
+        </ul>
+      </nav>
+      <nav class="footer-col" aria-label="Browse towns">
+        <h3>Towns</h3>
+        <ul>
+{towns}
+        </ul>
+      </nav>
+      <nav class="footer-col" aria-label="For businesses">
+        <h3>For Businesses</h3>
+        <ul>
+          <li><a href="{prefix}claim/">Claim your listing</a></li>
+          <li><a href="{prefix}add-your-business/">Add your business</a></li>
+        </ul>
+      </nav>
+    </div>
+    <div class="footer-bottom">
+      <span>&copy; 2026 {SITE_NAME}</span>
+      <span>Run by <a href="https://daystardigital.co">Daystar Digital</a> in Lebanon, Tennessee</span>
+    </div>
   </div>
 </footer>
 <script src="{prefix}assets/app.js"></script>
@@ -506,23 +548,30 @@ def main():
     # Static assets.
     shutil.copytree(ASSETS_DIR, DIST / "assets")
 
-    # Home.
-    write_page(DIST / "index.html", home_page(businesses))
-
-    # Category pages: every launch category, plus any category in the data.
+    # Full category and city lists: every launch entry, plus any found in
+    # the data. Computed before pages are written because the footer
+    # links to them.
     cats = list(CATEGORIES)
     for b in businesses:
         if b["category"] not in cats:
             cats.append(b["category"])
-    for cat in cats:
-        write_page(DIST / "category" / slugify(cat) / "index.html",
-                   category_page(cat, businesses))
-
-    # City pages: every launch city, plus any city in the data.
     cities = list(CITIES)
     for b in businesses:
         if b["city"] not in cities:
             cities.append(b["city"])
+    global PAGE_CATS, PAGE_CITIES
+    PAGE_CATS = cats
+    PAGE_CITIES = cities
+
+    # Home.
+    write_page(DIST / "index.html", home_page(businesses))
+
+    # Category pages.
+    for cat in cats:
+        write_page(DIST / "category" / slugify(cat) / "index.html",
+                   category_page(cat, businesses))
+
+    # City pages.
     for city in cities:
         write_page(DIST / "city" / slugify(city) / "index.html",
                    city_page(city, businesses))

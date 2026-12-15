@@ -264,8 +264,8 @@ def write_page(path, content):
 def home_page(businesses):
     prefix = rel_prefix(0)
     cat_cards = []
-    for cat in CATEGORIES:
-        n = sum(1 for b in businesses if b["category"] == cat)
+    present = Counter(b["category"] for b in businesses)
+    for cat, n in sorted(present.items(), key=lambda kv: (-kv[1], kv[0])):
         label = f"{n} listing" + ("s" if n != 1 else "")
         cat_cards.append(
             f'<a class="tile" href="category/{slugify(cat)}/">'
@@ -276,7 +276,7 @@ def home_page(businesses):
     city_cards = []
     for city in ["Lebanon", "Mt. Juliet", "Watertown"]:
         n = sum(1 for b in businesses if b["city"] == city)
-        label = f"{n} listing" + ("s" if n != 1 else "")
+        label = (f"{n} listing" + ("s" if n != 1 else "")) if n else "Coming soon"
         city_cards.append(
             f'<a class="tile" href="city/{slugify(city)}/">'
             f'<span class="tile-icon">{icon("pin")}</span>'
@@ -296,7 +296,7 @@ def home_page(businesses):
     home_icon = icon("home")
     users_icon = icon("users")
     tag_icon = icon("tag")
-    featured = businesses[:6]
+    featured = businesses[12:18]
     featured_html = "\n".join(business_card(b, prefix) for b in featured)
     return (
         header(prefix, f"{SITE_NAME} - {TAGLINE}")

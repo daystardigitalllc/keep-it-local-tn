@@ -671,6 +671,11 @@ def main():
     if admin_dir.exists():
         shutil.copytree(admin_dir, DIST / "admin")
 
+    # One-time form-endpoint activation page (removed after use).
+    act = ROOT / "activate.html"
+    if act.exists():
+        shutil.copy(act, DIST / "activate.html")
+
     # Full category and city lists: every launch entry, plus any found in
     # the data. Computed before pages are written because the footer
     # links to them.

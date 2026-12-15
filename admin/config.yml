@@ -1,0 +1,39 @@
+# Keep It Local TN - Decap CMS config
+# Login: GitHub OAuth through the cms-auth Cloudflare Worker.
+# After the worker is deployed, set base_url below to its URL
+# (for example https://kilt-cms-auth.your-subdomain.workers.dev)
+# and push. See ADMIN.md for the full setup steps.
+backend:
+  name: github
+  repo: daystardigitalllc/keep-it-local-tn
+  branch: main
+  base_url: https://kilt-cms-auth.workers.dev
+  auth_endpoint: auth
+
+media_folder: "assets/photos"
+public_folder: "assets/photos"
+
+collections:
+  - name: businesses
+    label: Business Listings
+    files:
+      - name: businesses
+        label: All listings
+        file: data/businesses.json
+        fields:
+          - label: Businesses
+            name: businesses
+            widget: list
+            summary: "{{fields.name}} - {{fields.city}}"
+            fields:
+              - { label: Name, name: name, widget: string }
+              - { label: Category, name: category, widget: string }
+              - { label: City, name: city, widget: string }
+              - { label: Address, name: address, widget: string, required: false }
+              - { label: Phone, name: phone, widget: string, required: false }
+              - { label: Website, name: website, widget: string, required: false }
+              - { label: Hours, name: hours, widget: string, required: false }
+              - { label: Description, name: description, widget: text }
+              - { label: Photo, name: photo, widget: image, required: false }
+              - { label: Owner verified (claimed), name: claimed, widget: boolean, default: false, required: false }
+              - { label: Source, name: source, widget: string, required: false }

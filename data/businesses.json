@@ -5311,6 +5311,19 @@
    "description": "This woman-owned LaFollette restaurant serves comfort food and rotating specials.",
    "claimed": false,
    "source": "Business website and Great Escape visitor guide (https://thelocallafollete.com/)"
+  },
+  {
+   "name": "Frostee Freeze Drive-In",
+   "category": "Restaurant",
+   "city": "Tazewell",
+   "county": "Claiborne",
+   "address": "1617 N Broad St, Tazewell, TN 37879",
+   "phone": "(423) 626-3521",
+   "website": "",
+   "hours": "",
+   "description": "This longtime independent Tazewell drive-in serves burgers, fries and frozen treats.",
+   "claimed": false,
+   "source": "Claiborne County, Lincoln Memorial University and Tennessee General Assembly (https://claibornecountytn.gov/restaurant-list-to-supportlocal/)"
   }
  ]
 }

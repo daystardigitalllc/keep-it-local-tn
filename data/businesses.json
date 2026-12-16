@@ -5819,6 +5819,19 @@
       "claimed": false,
       "source": "Business website and Clement Railroad Hotel Museum visitor guide (https://littlebiteofeverything.com/)",
       "logo": "assets/logos/little-bite-of-everything.png"
+    },
+    {
+      "name": "Nosh Sports",
+      "category": "Restaurant",
+      "city": "Lawrenceburg",
+      "county": "Lawrence",
+      "address": "2 Public Sq, Lawrenceburg, TN 38464",
+      "phone": "(931) 244-7070",
+      "website": "https://www.societynosherie.com/",
+      "hours": "",
+      "description": "This independently owned restaurant on the Lawrenceburg square serves food and drinks and hosts live entertainment.",
+      "claimed": false,
+      "source": "Business website, Lawrence County Chamber of Commerce and City of Lawrenceburg (https://members.lawcotn.com/directory/Details/nosh-sports-1859804)"
     }
   ]
 }

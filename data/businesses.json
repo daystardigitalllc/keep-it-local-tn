@@ -5460,6 +5460,19 @@
       "description": "This independently operated Savannah restaurant serves Southern home cooking.",
       "claimed": false,
       "source": "Hardin County Chamber of Commerce and Restaurantji (https://www.hardincochamber.com/business-directory/489/mollie-mondays-restaurant/)"
+    },
+    {
+      "name": "Biscuitry",
+      "category": "Restaurant",
+      "city": "Bolivar",
+      "county": "Hardeman",
+      "address": "215 N Main St, Bolivar, TN 38008",
+      "phone": "(731) 212-3214",
+      "website": "",
+      "hours": "",
+      "description": "This independent Bolivar cafe serves scratch-made biscuits, breakfast, lunch and Southern sides.",
+      "claimed": false,
+      "source": "Local business registration and restaurant directory (https://www.restaurantji.com/tn/bolivar/biscuitry-/)"
     }
   ]
 }

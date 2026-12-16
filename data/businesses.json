@@ -6088,6 +6088,20 @@
       "claimed": false,
       "source": "Business website and Blount County tourism directory (https://www.cycologybicycles.com/contact-us)",
       "logo": "assets/logos/cycology-bicycles.png"
+    },
+    {
+      "name": "Knighthood Games",
+      "category": "Game Store",
+      "city": "Cookeville",
+      "county": "Putnam",
+      "address": "880 W Jackson St Ste A, Cookeville, TN 38501",
+      "phone": "(931) 526-2311",
+      "website": "https://knighthoodgames.com/about-us/",
+      "hours": "Wed-Fri noon-9 pm, Sat-Sun noon-7 pm",
+      "description": "This family-run Cookeville game store sells trading cards and tabletop games and hosts in-store play.",
+      "claimed": false,
+      "source": "Business website, Quiet Speculation and Local Card Shops (https://knighthoodgames.com/about-us/)",
+      "logo": "assets/logos/knighthood-games.png"
     }
   ]
 }

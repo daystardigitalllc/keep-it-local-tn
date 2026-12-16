@@ -5777,6 +5777,20 @@
       "claimed": false,
       "source": "Business website and Chattanooga-Hamilton County Regional Planning Agency (https://www.eastridgebicycles.net/contact-us)",
       "logo": "assets/logos/east-ridge-bicycles.png"
+    },
+    {
+      "name": "Kitchen 218",
+      "category": "Restaurant",
+      "city": "Pulaski",
+      "county": "Giles",
+      "address": "218 N 1st St, Pulaski, TN 38478",
+      "phone": "(931) 347-9218",
+      "website": "https://kitchen218.com/",
+      "hours": "Sun-Wed 11 am-9 pm, Thu 11 am-10 pm, Fri-Sat 11 am-midnight",
+      "description": "This locally owned downtown Pulaski restaurant serves burgers, wings and drinks and hosts live music.",
+      "claimed": false,
+      "source": "Business website, local owner biography and Yellow Pages (https://kitchen218.com/)",
+      "logo": "assets/logos/kitchen-218.png"
     }
   ]
 }

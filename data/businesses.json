@@ -4847,6 +4847,20 @@
    "description": "This independent Memphis bookstore sells books for all ages and hosts readings, story times and other events.",
    "claimed": false,
    "source": "Business website and Laurelwood Shopping Center directory (https://novelmemphis.com/store-phone-address-and-hours)"
+  },
+  {
+   "name": "Union Ave Books",
+   "category": "Bookstore",
+   "city": "Knoxville",
+   "county": "Knox",
+   "address": "517 Union Ave, Knoxville, TN 37902",
+   "phone": "(865) 951-2180",
+   "website": "https://unionavebooks.com/",
+   "hours": "Mon-Fri 10 am-8 pm, Sat 10 am-7 pm, Sun 11 am-6 pm",
+   "description": "This independent downtown Knoxville bookstore stocks books for kids and adults and hosts author events.",
+   "claimed": false,
+   "source": "Business website and Downtown Knoxville directory (https://unionavebooks.com/)",
+   "logo": "assets/logos/union-ave-books.png"
   }
  ]
 }

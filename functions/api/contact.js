@@ -1,0 +1,66 @@
+// Cloudflare Pages Function: POST /api/contact sends the website form through the DayStar mail service
+// (api-mail.daystardigital.co): saved first, then emailed with Amazon SES from forms@mail.daystardigital.co,
+// with Reply-To set to the visitor's email so the business can just press Reply.
+// Made by scripts/forms-starter.mjs in daystar-site. Connect it on the DayStar dashboard: SEO Dashboard > Forms > Save and connect.
+// GET /api/contact tells the dashboard which sender this deploy uses, and a short fingerprint of its key (never the key).
+
+import { sendForm } from "../_shared/dsform.js";
+
+const SITE = "keepitlocaltn";
+const FORM = "Keep It Local TN form";
+const PHONE = "(615) 549-8813";
+
+const EMAIL = /^[^\s@<>",;]+@[^\s@<>",;]+\.[^\s@<>",;]+$/;
+const TRAPS = ["website", "company_website", "_gotcha", "botcheck", "honeypot"];
+const SKIP = /^(cf-turnstile-response|g-recaptcha-response|redirect|_next|_subject|access_key|form|site)$/;
+const line = (s, max) => String(s ?? "").replace(/[\r\n]+/g, " ").trim().slice(0, max);
+// 500 on failure, never 502/504/520-527: Cloudflare swaps those for its own error page.
+const json = (obj, status = 200) => Response.json(obj, { status, headers: { "Cache-Control": "no-store" } });
+
+async function keyid(secret) {
+  const d = await crypto.subtle.digest("SHA-256", new TextEncoder().encode("dsform-keyid|" + secret));
+  return [...new Uint8Array(d)].map((b) => b.toString(16).padStart(2, "0")).join("").slice(0, 12);
+}
+
+export async function onRequestGet({ env }) {
+  const secret = env.DS_LEAD_SECRET || "";
+  return json({ sender: "daystar", via: "api-mail", site: SITE, ready: secret.length >= 32, ...(secret ? { keyid: await keyid(secret) } : {}) });
+}
+
+export async function onRequestPost({ request, env }) {
+  let d;
+  try {
+    const type = request.headers.get("Content-Type") || "";
+    d = type.includes("application/json") ? await request.json() : Object.fromEntries(await request.formData());
+  } catch { return json({ ok: false, error: "Bad request" }, 400); }
+  if (!d || typeof d !== "object") return json({ ok: false, error: "Bad request" }, 400);
+
+  // Hidden trap field: real visitors never fill it. A bot is told it worked.
+  if (TRAPS.some((k) => d[k])) return json({ ok: true });
+
+  const name = line(d.name || [d.first_name, d.last_name].filter(Boolean).join(" "), 120);
+  const email = line(d.email, 190);
+  const phone = line(d.phone, 40);
+  const message = String(d.message ?? "").trim().slice(0, 4000);
+  if (!name) return json({ ok: false, error: "Please enter your name." }, 400);
+  if (!EMAIL.test(email)) return json({ ok: false, error: "Please enter a valid email address." }, 400);
+  if (phone && phone.replace(/\D/g, "").length < 7) return json({ ok: false, error: "Please check the phone number." }, 400);
+
+  const fields = { name, email, ...(phone ? { phone } : {}) };
+  let extra = 0;
+  for (const [k, v] of Object.entries(d)) {
+    if (k in fields || ["first_name", "last_name", "message", ...TRAPS].includes(k) || SKIP.test(k) || extra >= 20) continue;
+    const value = line(v, 500);
+    if (value && /^[a-z0-9_\-]{1,40}$/i.test(k)) { fields[k] = value; extra++; }
+  }
+  if (message) fields.message = message;
+
+  const ds = await sendForm(env, request, SITE, line(d.form, 80) || FORM, fields);
+  if (ds.delivered) return json({ ok: true });
+  console.error("DayStar mail service did not take the form:", ds.why);
+  return json({ ok: false, error: `Sorry, the message did not go through. Please call ${PHONE}.`, phone: PHONE }, 500);
+}
+
+export async function onRequest() {
+  return json({ ok: false, error: "Method not allowed" }, 405);
+}

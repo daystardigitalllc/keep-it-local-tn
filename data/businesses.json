@@ -6185,6 +6185,19 @@
       "description": "This independently owned downtown Loudon ice cream parlor makes its own ice cream and serves floats and sorbets.",
       "claimed": false,
       "source": "Loudon County Chamber and Tennessee Department of Agriculture Pick Tennessee Products (https://www.picktnproducts.org/picktn-producers/picktn-listing.530.html)"
+    },
+    {
+      "name": "Backyard Bar-Be-Cue",
+      "category": "Barbecue Restaurant",
+      "city": "Brownsville",
+      "county": "Haywood",
+      "address": "703 E Main St, Brownsville, TN 38012",
+      "phone": "(731) 772-1121",
+      "website": "",
+      "hours": "",
+      "description": "This independently owned Brownsville restaurant serves slow-smoked barbecue and Southern sides.",
+      "claimed": false,
+      "source": "Visit Brownsville, Brownsville-Haywood County Chamber and Cylex (https://www.visitbrownsvilletn.com/soultownstories/the-secrets-in-the-sauce-or-is-it)"
     }
   ]
 }

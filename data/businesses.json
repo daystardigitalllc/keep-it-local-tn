@@ -5191,6 +5191,20 @@
    "description": "This family-owned Dandridge restaurant serves hand-cut steaks, hickory-smoked barbecue and Southern sides.",
    "claimed": false,
    "source": "Business website and Discover Jefferson County (https://anewtasteofdandridge.com/)"
+  },
+  {
+   "name": "The Stolen Coin Oyster Bar & Bistro",
+   "category": "Restaurant",
+   "city": "Gainesboro",
+   "county": "Jackson",
+   "address": "110 S Main St, Gainesboro, TN 38562",
+   "phone": "(931) 268-2646",
+   "website": "https://thestolencoin.com/",
+   "hours": "Mon 3-8 pm, Tue 11 am-7 pm, Thu-Fri 11 am-8 pm, Sat noon-8 pm, Sun 10 am-2 pm",
+   "description": "This independently owned Gainesboro bistro serves Gulf Coast-style seafood, oysters and Sunday brunch.",
+   "claimed": false,
+   "source": "Business website and Upper Cumberland Development District (https://thestolencoin.com/)",
+   "logo": "assets/logos/the-stolen-coin-oyster-bar-bistro.png"
   }
  ]
 }

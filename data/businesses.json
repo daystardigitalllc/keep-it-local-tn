@@ -4632,6 +4632,20 @@
    "claimed": false,
    "source": "Business website and Henry County Now (https://www.southsidecafeparis.com/find-us)",
    "logo": "assets/logos/southside-cafe.webp"
+  },
+  {
+   "name": "Dover Grille",
+   "category": "Restaurant",
+   "city": "Dover",
+   "county": "Stewart",
+   "address": "310 Donelson Pkwy, Dover, TN 37058",
+   "phone": "(931) 232-7919",
+   "website": "https://dovergrille.com/",
+   "hours": "Daily 7 am-9 pm",
+   "description": "This locally owned restaurant serves breakfast, lunch and dinner on the Dover square, with American and Tex-Mex dishes.",
+   "claimed": false,
+   "source": "Business website and Tennessee River Valley Geotourism (https://dovergrille.com/contact-us/)",
+   "logo": "assets/logos/dover-grille.png"
   }
  ]
 }

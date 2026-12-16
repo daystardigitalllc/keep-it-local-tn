@@ -4493,6 +4493,34 @@
    "description": "This locally owned Pulaski restaurant serves barbecue, hand-cut steaks and Southern sides.",
    "claimed": false,
    "source": "Business website and Giles County Chamber of Commerce (https://www.hickoryhousepulaski.com/)"
+  },
+  {
+   "name": "B's Salty & Sweet",
+   "category": "Bakery",
+   "city": "Columbia",
+   "county": "Maury",
+   "address": "510 N Garden St Suites F and G, Columbia, TN 38401",
+   "phone": "(931) 922-8195",
+   "website": "https://www.bsaltyandsweet.com/",
+   "hours": "Tue-Fri 8 am-2:30 pm, Sat 8 am-noon",
+   "description": "This family-owned bakery makes sourdough and pastries from scratch and serves breakfast and lunch.",
+   "claimed": false,
+   "source": "Business website and Experience Maury (https://www.bsaltyandsweet.com/)",
+   "logo": "assets/logos/b-s-salty-sweet.png"
+  },
+  {
+   "name": "Columbia Health Foods",
+   "category": "Specialty Grocery Store",
+   "city": "Columbia",
+   "county": "Maury",
+   "address": "106 W 7th St, Columbia, TN 38401",
+   "phone": "(931) 388-1148",
+   "website": "https://columbiahealthfoods.com/",
+   "hours": "Mon-Fri 9 am-5 pm, Sat 9 am-3 pm",
+   "description": "This family-owned shop carries foods, produce and supplements and has a cafe with juices and smoothies.",
+   "claimed": false,
+   "source": "Business website and Maury County Chamber & Economic Alliance (https://columbiahealthfoods.com/our-story-1)",
+   "logo": "assets/logos/columbia-health-foods.png"
   }
  ]
 }

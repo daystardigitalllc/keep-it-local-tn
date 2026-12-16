@@ -4660,6 +4660,20 @@
    "claimed": false,
    "source": "Business website and Restaurantji (https://www.historicperk.com/)",
    "logo": "assets/logos/historic-perk.png"
+  },
+  {
+   "name": "The Mad Herbalist",
+   "category": "Restaurant",
+   "city": "Clarksville",
+   "county": "Montgomery",
+   "address": "1601 Madison St, Clarksville, TN 37043",
+   "phone": "(931) 919-8084",
+   "website": "https://www.themadherbalist.com/",
+   "hours": "Thu-Sun 11 am-3 pm",
+   "description": "This locally owned tea room serves loose-leaf teas and lunch in a historic Clarksville cabin.",
+   "claimed": false,
+   "source": "Business website, Clarksville Online and Restaurant Guru (https://www.themadherbalist.com/)",
+   "logo": "assets/logos/the-mad-herbalist.png"
   }
  ]
 }

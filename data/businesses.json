@@ -6198,6 +6198,20 @@
       "description": "This independently owned Brownsville restaurant serves slow-smoked barbecue and Southern sides.",
       "claimed": false,
       "source": "Visit Brownsville, Brownsville-Haywood County Chamber and Cylex (https://www.visitbrownsvilletn.com/soultownstories/the-secrets-in-the-sauce-or-is-it)"
+    },
+    {
+      "name": "Ocoee Inn Rafting",
+      "category": "Rafting Outfitter",
+      "city": "Benton",
+      "county": "Polk",
+      "address": "2496 Highway 64, Benton, TN 37307",
+      "phone": "(423) 338-9375",
+      "website": "https://www.ocoeeinnrafting.com/",
+      "hours": "Seasonal trip schedules vary.",
+      "description": "This independent Polk County outfitter runs guided whitewater rafting trips on the Ocoee River.",
+      "claimed": false,
+      "source": "Business website and Polk County visitor guide (https://www.ocoeeinnrafting.com/contact-us/)",
+      "logo": "assets/logos/ocoee-inn-rafting.png"
     }
   ]
 }

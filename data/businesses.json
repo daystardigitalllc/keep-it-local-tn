@@ -5407,6 +5407,20 @@
       "description": "This family-run Rutledge farm sells greenhouse-grown tomatoes and other seasonal produce.",
       "claimed": false,
       "source": "UT Extension Grainger County and Visit Grainger Tennessee (https://grainger.tennessee.edu/grainger-county-farmers-page/)"
+    },
+    {
+      "name": "Harvest Farmstand Cafe",
+      "category": "Coffee Shop",
+      "city": "Alamo",
+      "county": "Crockett",
+      "address": "15 Green Frog Ln, Alamo, TN 38001",
+      "phone": "(731) 205-4021",
+      "website": "https://harvestfarmcafe.com/",
+      "hours": "Tue-Fri 7 am-5 pm, Sat 8 am-5 pm, Sun 11 am-4 pm",
+      "description": "This family-owned cafe at Green Frog Farm serves sandwiches, soups, coffee and baked goods with ingredients from area producers.",
+      "claimed": false,
+      "source": "Business website, Crockett Local and The Crockett County Times (https://harvestfarmcafe.com/)",
+      "logo": "assets/logos/harvest-farmstand-cafe.jpg"
     }
   ]
 }

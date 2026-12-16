@@ -5285,6 +5285,19 @@
    "claimed": false,
    "source": "Business website, Adventure Anderson and Tennessee General Assembly (https://hoskinsdrugstoreandsodafountain.com/)",
    "logo": "assets/logos/hoskins-drug-store-soda-fountain.png"
+  },
+  {
+   "name": "Coffee at the Kyle",
+   "category": "Coffee Shop",
+   "city": "Rogersville",
+   "county": "Hawkins",
+   "address": "111 W Main St, Rogersville, TN 37857",
+   "phone": "(423) 500-1150",
+   "website": "https://www.coffeeatthekyle.com/",
+   "hours": "Mon-Fri 7 am-2 pm, Sat 8 am-3 pm",
+   "description": "This independently owned coffeehouse serves espresso drinks and scratch-made food in a historic downtown Rogersville building.",
+   "claimed": false,
+   "source": "Business website, Blue Ridge Country and Pick Tennessee Products (https://www.coffeeatthekyle.com/our-shop)"
   }
  ]
 }

@@ -4277,6 +4277,33 @@
    "description": "This locally owned Shelbyville boutique sells clothing, accessories and gifts.",
    "claimed": false,
    "source": "WKRN and public business profile (https://www.fashyas.com/US/Shelbyville/106638451848130/Toodlebug-Boutique)"
+  },
+  {
+   "name": "The Mercantile Cafe",
+   "category": "Restaurant",
+   "city": "Manchester",
+   "county": "Coffee",
+   "address": "210 N Irwin St, Manchester, TN 37355",
+   "phone": "(931) 723-2491",
+   "website": "https://themercantilecafemanchester.com/",
+   "hours": "",
+   "description": "This locally owned Manchester cafe serves Southern meals, baked goods and catering.",
+   "claimed": false,
+   "source": "Business website and Tennessee Crossroads (https://themercantilecafemanchester.com/)",
+   "logo": "assets/logos/the-mercantile-cafe.jpg"
+  },
+  {
+   "name": "J&G Pizza and Steakhouse",
+   "category": "Pizza Restaurant",
+   "city": "Manchester",
+   "county": "Coffee",
+   "address": "520 McMinnville Hwy, Manchester, TN 37355",
+   "phone": "(931) 728-9696",
+   "website": "https://jandgpizza.com/",
+   "hours": "Tue-Sat 10:30 am-8 pm, Sun 10:30 am-2:30 pm",
+   "description": "This family-owned Manchester restaurant serves handmade pizza and grilled dishes.",
+   "claimed": false,
+   "source": "Business website and Restaurantji (https://jandgpizza.com/)"
   }
  ]
 }

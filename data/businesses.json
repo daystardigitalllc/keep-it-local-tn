@@ -5541,6 +5541,20 @@
       "description": "This family-run South Pittsburg bakery makes Italian pastries, including cannoli, biscotti and tiramisu.",
       "claimed": false,
       "source": "Restaurantji and Take Me to TN owner profile (https://www.restaurantji.com/tn/south-pittsburg/alessandros-italian-artisan-bakery-/)"
+    },
+    {
+      "name": "Angela's Miami Grill",
+      "category": "Restaurant",
+      "city": "Athens",
+      "county": "McMinn",
+      "address": "711 S White St, Athens, TN 37303",
+      "phone": "(423) 453-5064",
+      "website": "https://angelasmiamigrill.com/",
+      "hours": "",
+      "description": "This independently owned Athens restaurant serves Cuban sandwiches and other made-from-scratch dishes and hosts live music.",
+      "claimed": false,
+      "source": "Business website and Tripadvisor (https://angelasmiamigrill.com/)",
+      "logo": "assets/logos/angela-s-miami-grill.png"
     }
   ]
 }

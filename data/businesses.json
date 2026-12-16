@@ -5859,6 +5859,19 @@
       "claimed": false,
       "source": "Business website, Visit Waverly and The News-Democrat (https://bestlittlekitchen.com/)",
       "logo": "assets/logos/best-little-kitchen.png"
+    },
+    {
+      "name": "Downhome Family Restaurant",
+      "category": "Restaurant",
+      "city": "Camden",
+      "county": "Benton",
+      "address": "1780 Hwy 70 W, Camden, TN 38320",
+      "phone": "(731) 584-1989",
+      "website": "",
+      "hours": "",
+      "description": "This locally owned Camden diner serves breakfast and meat-and-three lunches.",
+      "claimed": false,
+      "source": "The Camden Chronicle chamber spotlight and Restaurantji (https://www.restaurantji.com/tn/camden/downhome-family-restaurant-/)"
     }
   ]
 }

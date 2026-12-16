@@ -5886,6 +5886,19 @@
       "claimed": false,
       "source": "Business storefront, Tripadvisor and Buffalo River Review (https://boldwindcoffeebar.shopsettings.com/)",
       "logo": "assets/logos/bold-wind-coffee-bar.jpg"
+    },
+    {
+      "name": "Uncle Billy's Downtown Eatery",
+      "category": "Restaurant",
+      "city": "Paris",
+      "county": "Henry",
+      "address": "200 S Market St, Paris, TN 38242",
+      "phone": "(731) 407-9277",
+      "website": "",
+      "hours": "Mon-Fri 10:30 am-2:30 pm",
+      "description": "This owner-run downtown Paris lunch spot serves soups, sandwiches, salads and homemade desserts.",
+      "claimed": false,
+      "source": "Tennessee Home and Farm and Restaurantji (https://www.restaurantji.com/tn/paris/uncle-billys-downtown-eatery-/)"
     }
   ]
 }

@@ -5845,6 +5845,20 @@
       "description": "This independently owned downtown Hohenwald restaurant serves steaks, burgers and other American dishes.",
       "claimed": false,
       "source": "Hohenwald and Lewis County Chamber, Natchez Trace Travel and Restaurantji (https://www.natcheztracetravel.com/natchez-trace-tennessee/hohenwald-summertown-tn/hohenwald-tennessee/2975-junkyarddogsteakhouse.html)"
+    },
+    {
+      "name": "Best Little Kitchen",
+      "category": "Restaurant",
+      "city": "Waverly",
+      "county": "Humphreys",
+      "address": "115 N Court Sq, Waverly, TN 37185",
+      "phone": "(931) 412-6004",
+      "website": "https://bestlittlekitchen.com/",
+      "hours": "Sun-Thu 11 am-8 pm, Fri-Sat 11 am-9 pm",
+      "description": "This locally owned restaurant on the Waverly courthouse square serves burgers and Southern comfort food.",
+      "claimed": false,
+      "source": "Business website, Visit Waverly and The News-Democrat (https://bestlittlekitchen.com/)",
+      "logo": "assets/logos/best-little-kitchen.png"
     }
   ]
 }

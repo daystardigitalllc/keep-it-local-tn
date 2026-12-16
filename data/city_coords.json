@@ -30,5 +30,9 @@
  "Hendersonville": {
   "lat": 36.30477,
   "lng": -86.62
+ },
+ "Gallatin": {
+  "lat": 36.38838,
+  "lng": -86.44666
  }
 }

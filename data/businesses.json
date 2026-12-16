@@ -5068,6 +5068,20 @@
    "description": "This locally owned downtown Jonesborough cafe serves coffee, tea, house-made pastries and light breakfast and lunch dishes.",
    "claimed": false,
    "source": "Town of Jonesborough and WJHL (https://jonesborough.com/locations/the-corner-company-beverage-emporium/)"
+  },
+  {
+   "name": "Peach Street Grill",
+   "category": "Restaurant",
+   "city": "Tellico Plains",
+   "county": "Monroe",
+   "address": "108 Peach St, Tellico Plains, TN 37385",
+   "phone": "(423) 253-2032",
+   "website": "https://peachstreetgrill.com/",
+   "hours": "",
+   "description": "This locally owned downtown Tellico Plains restaurant serves food, cocktails and beer.",
+   "claimed": false,
+   "source": "Business website, Discover Tellico and Knoxville Voyager (https://peachstreetgrill.com/)",
+   "logo": "assets/logos/peach-street-grill.png"
   }
  ]
 }

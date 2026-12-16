@@ -5899,6 +5899,19 @@
       "description": "This owner-run downtown Paris lunch spot serves soups, sandwiches, salads and homemade desserts.",
       "claimed": false,
       "source": "Tennessee Home and Farm and Restaurantji (https://www.restaurantji.com/tn/paris/uncle-billys-downtown-eatery-/)"
+    },
+    {
+      "name": "Fat Daddy's Kentucky Lake",
+      "category": "Restaurant",
+      "city": "Dover",
+      "county": "Stewart",
+      "address": "119 Driftwood Shores Ln, Dover, TN 37058",
+      "phone": "(931) 232-2243",
+      "website": "https://fatdaddysfun.com/",
+      "hours": "Seasonal. See the website for dates and hours.",
+      "description": "This independently operated floating restaurant on Kentucky Lake serves casual meals and hosts live music during the summer season.",
+      "claimed": false,
+      "source": "Business website, Stewart County Chamber of Commerce and KentuckyLake.com (https://fatdaddysfun.com/)"
     }
   ]
 }

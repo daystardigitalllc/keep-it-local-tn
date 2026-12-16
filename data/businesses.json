@@ -5663,6 +5663,20 @@
       "description": "This family-owned Maynardville restaurant and bar serves classic American grill dishes.",
       "claimed": false,
       "source": "Business website, Dun & Bradstreet and Overlook Maps (https://www.petesplace.com/)"
+    },
+    {
+      "name": "Emeralds Restaurant",
+      "category": "Restaurant",
+      "city": "Waynesboro",
+      "county": "Wayne",
+      "address": "126 Public Sq W, Waynesboro, TN 38485",
+      "phone": "(931) 722-5611",
+      "website": "https://emeraldsmenu.com/",
+      "hours": "Mon-Thu 11 am-8 pm, Fri-Sat 11 am-9 pm",
+      "description": "This family-run Waynesboro restaurant serves pizza and other dishes on the downtown square.",
+      "claimed": false,
+      "source": "Business website and City of Waynesboro dining directory (https://emeraldsmenu.com/)",
+      "logo": "assets/logos/emeralds-restaurant.jpg"
     }
   ]
 }

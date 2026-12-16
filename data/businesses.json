@@ -5109,6 +5109,20 @@
    "description": "This independent bistro serves lunch, bar bites and dinner behind Crossville’s historic train depot.",
    "claimed": false,
    "source": "Business website and local listings (https://www.thepourhousebistro.com/)"
+  },
+  {
+   "name": "Creek Side Cafe",
+   "category": "Coffee Shop",
+   "city": "Pikeville",
+   "county": "Bledsoe",
+   "address": "90 Creekside Plaza, Pikeville, TN 37367",
+   "phone": "(423) 447-2050",
+   "website": "",
+   "hours": "",
+   "description": "This neighborhood cafe serves coffee, sandwiches and other casual meals in Pikeville.",
+   "claimed": false,
+   "source": "City of Pikeville, Visit Pikeville and Restaurantji (https://pikevilletn.com/restaurants/)",
+   "logo": "assets/logos/creek-side-cafe.png"
   }
  ]
 }

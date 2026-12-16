@@ -5980,6 +5980,19 @@
       "description": "This locally operated flower shop makes floral arrangements and provides local delivery in Lexington.",
       "claimed": false,
       "source": "Business website and Small Town Pages (https://www.lexingtontnflorist.com/contact_us.php)"
+    },
+    {
+      "name": "Bicycle City",
+      "category": "Sporting Goods",
+      "city": "Jackson",
+      "county": "Madison",
+      "address": "29 N Star Dr Ste J, Jackson, TN 38305",
+      "phone": "(731) 668-0368",
+      "website": "https://bicyclecityonline.com/",
+      "hours": "Mon-Sat 9 am-6 pm",
+      "description": "This veteran-owned Jackson bicycle shop sells bikes and offers repair services.",
+      "claimed": false,
+      "source": "Business website and West Tennessee Veterans Coalition profile (https://bicyclecityonline.com/)"
     }
   ]
 }

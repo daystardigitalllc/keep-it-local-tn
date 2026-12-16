@@ -4958,6 +4958,20 @@
    "claimed": false,
    "source": "Business website, Smith County Insider and Tennessee Crossroads (https://www.ebelstavern.com/contact-us)",
    "logo": "assets/logos/ebel-s-tavern.png"
+  },
+  {
+   "name": "BonLife Coffee",
+   "category": "Coffee Shop",
+   "city": "Cleveland",
+   "county": "Bradley",
+   "address": "1807 Keith St NW, Cleveland, TN 37311",
+   "phone": "",
+   "website": "https://www.bonlifecoffee.com/",
+   "hours": "Mon-Fri 7 am-6 pm, Sat 8 am-6 pm",
+   "description": "This locally owned Cleveland cafe roasts specialty coffee and sells beans, espresso drinks and seasonal beverages.",
+   "claimed": false,
+   "source": "Business website and Visit Cleveland visitor guide (https://www.bonlifecoffee.com/contact)",
+   "logo": "assets/logos/bonlife-coffee.webp"
   }
  ]
 }

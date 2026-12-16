@@ -5569,6 +5569,19 @@
       "claimed": false,
       "source": "Business website and Restaurant Guru (https://moodycatcoffeeshop.com/)",
       "logo": "assets/logos/moody-cat-coffee-shop.png"
+    },
+    {
+      "name": "Angie's Decatur Diner",
+      "category": "Restaurant",
+      "city": "Decatur",
+      "county": "Meigs",
+      "address": "17315 TN-58, Decatur, TN 37322",
+      "phone": "(423) 334-3354",
+      "website": "",
+      "hours": "Mon-Fri 6 am-7 pm, Sat 6 am-2 pm",
+      "description": "This independently run Decatur diner serves breakfast and home-style meals, including burgers and meatloaf.",
+      "claimed": false,
+      "source": "Restaurantji and Tripadvisor (https://www.restaurantji.com/tn/decatur/decatur-family-diner-/)"
     }
   ]
 }

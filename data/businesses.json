@@ -5514,6 +5514,20 @@
       "description": "This independent Ripley cafe serves coffee and food made with locally sourced ingredients.",
       "claimed": false,
       "source": "Business website and Lauderdale County Local (https://www.kingdomcoffeeandcafe.com/)"
+    },
+    {
+      "name": "SheBrews Coffee",
+      "category": "Coffee Shop",
+      "city": "Lafayette",
+      "county": "Macon",
+      "address": "104 Public Sq, Lafayette, TN 37083",
+      "phone": "(615) 688-2739",
+      "website": "https://www.shebrewscoffeetn.com/",
+      "hours": "Mon-Fri 6:30 am-6 pm, Sat 7:30 am-3 pm",
+      "description": "This family-owned cafe on Lafayette’s public square serves locally roasted coffee and sells goods made by area artisans.",
+      "claimed": false,
+      "source": "Business website and public business page (https://www.shebrewscoffeetn.com/)",
+      "logo": "assets/logos/shebrews-coffee.png"
     }
   ]
 }

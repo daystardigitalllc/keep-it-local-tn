@@ -5394,6 +5394,19 @@
       "claimed": false,
       "source": "Business website and Morristown Area Chamber (https://tnbagels.com/)",
       "logo": "assets/logos/tn-bagels.png"
+    },
+    {
+      "name": "Stratton Tomato Farm",
+      "category": "Farm",
+      "city": "Rutledge",
+      "county": "Grainger",
+      "address": "175 Greenlee Rd, Rutledge, TN 37861",
+      "phone": "(865) 828-3687",
+      "website": "",
+      "hours": "",
+      "description": "This family-run Rutledge farm sells greenhouse-grown tomatoes and other seasonal produce.",
+      "claimed": false,
+      "source": "UT Extension Grainger County and Visit Grainger Tennessee (https://grainger.tennessee.edu/grainger-county-farmers-page/)"
     }
   ]
 }

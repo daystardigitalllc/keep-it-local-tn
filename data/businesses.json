@@ -5650,6 +5650,19 @@
       "claimed": false,
       "source": "Business website and GreenPoint Ag location directory (https://www.mtfarmerscoop.com/locations)",
       "logo": "assets/logos/macon-trousdale-farmers-co-op.png"
+    },
+    {
+      "name": "Pete's Place Restaurant & Grill",
+      "category": "Restaurant",
+      "city": "Maynardville",
+      "county": "Union",
+      "address": "3905 Maynardville Hwy, Maynardville, TN 37807",
+      "phone": "(865) 992-3698",
+      "website": "https://www.petesplace.com/",
+      "hours": "Mon-Sat 5-10 pm",
+      "description": "This family-owned Maynardville restaurant and bar serves classic American grill dishes.",
+      "claimed": false,
+      "source": "Business website, Dun & Bradstreet and Overlook Maps (https://www.petesplace.com/)"
     }
   ]
 }

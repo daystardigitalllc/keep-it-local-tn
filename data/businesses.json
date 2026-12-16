@@ -4604,6 +4604,20 @@
    "claimed": false,
    "source": "Business website and Restaurantji (https://waverlycafe.net/about/)",
    "logo": "assets/logos/waverly-cafe.png"
+  },
+  {
+   "name": "Country & Western Steakhouse",
+   "category": "Restaurant",
+   "city": "Camden",
+   "county": "Benton",
+   "address": "314 Hwy 641 N, Camden, TN 38320",
+   "phone": "(731) 584-3026",
+   "website": "https://cwsteakhouse.com/",
+   "hours": "",
+   "description": "This family-owned Camden steakhouse serves hand-cut steaks and Southern dishes.",
+   "claimed": false,
+   "source": "Business website, The Camden Chronicle and Restaurantji (https://cwsteakhouse.com/contact-us)",
+   "logo": "assets/logos/country-western-steakhouse.png"
   }
  ]
 }

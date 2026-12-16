@@ -5042,6 +5042,19 @@
    "claimed": false,
    "source": "Business website and local business directory (https://www.halfhillfarm.com/contact-us/)",
    "logo": "assets/logos/wellness-emporium-woodbury.png"
+  },
+  {
+   "name": "Tipton's Cafe",
+   "category": "Restaurant",
+   "city": "Greeneville",
+   "county": "Greene",
+   "address": "127 W Depot St, Greeneville, TN 37743",
+   "phone": "(423) 639-4201",
+   "website": "",
+   "hours": "",
+   "description": "This locally owned downtown Greeneville diner has served breakfast and home-style meals since 1966.",
+   "claimed": false,
+   "source": "GreeneTN downtown directory, Superpages and federal registration data (https://greenetn.com/downtown-greeneville/)"
   }
  ]
 }

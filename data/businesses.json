@@ -5205,6 +5205,19 @@
    "claimed": false,
    "source": "Business website and Upper Cumberland Development District (https://thestolencoin.com/)",
    "logo": "assets/logos/the-stolen-coin-oyster-bar-bistro.png"
+  },
+  {
+   "name": "L&K Tiny Town Cafe",
+   "category": "Indoor Playground",
+   "city": "Livingston",
+   "county": "Overton",
+   "address": "5480 N Bradford Hicks Dr, Livingston, TN 38570",
+   "phone": "(931) 801-3978",
+   "website": "",
+   "hours": "Mon-Fri 9 am-5 pm, Sat 9 am-3 pm",
+   "description": "This locally owned Livingston play cafe has an indoor pretend town for kids, serves coffee and hosts birthday parties.",
+   "claimed": false,
+   "source": "Upper Cumberland Business Journal and Livingston Enterprise (https://www.ucbjournal.com/coffee-for-parents-play-for-kids-new-cafe-opens-in-livingston/)"
   }
  ]
 }

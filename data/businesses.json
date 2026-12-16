@@ -4820,6 +4820,20 @@
    "claimed": false,
    "source": "Greater Gibson County Chamber of Commerce and Tripadvisor (https://www.gibsoncountytn.com/the-chamber/business-directory/restaurant-food-and-beverages/201-cotton-s-caf)",
    "logo": "assets/logos/cotton-s-cafe.jpg"
+  },
+  {
+   "name": "Novelette Booksellers",
+   "category": "Bookstore",
+   "city": "Nashville",
+   "county": "Davidson",
+   "address": "1101 Chapel Ave Ste 108, Nashville, TN 37206",
+   "phone": "",
+   "website": "https://www.novelettebooksellers.com/",
+   "hours": "Sun-Tue 10 am-6 pm, Wed-Thu 11 am-7 pm, Fri-Sat 10 am-8 pm",
+   "description": "This independent East Nashville bookstore stocks books for readers of all ages, with an emphasis on authors and stories that are often underrepresented.",
+   "claimed": false,
+   "source": "Business website and The Annotated Nashville (https://www.novelettebooksellers.com/)",
+   "logo": "assets/logos/novelette-booksellers.png"
   }
  ]
 }

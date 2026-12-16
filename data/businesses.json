@@ -4740,6 +4740,19 @@
    "claimed": false,
    "source": "Business website and Visit Jackson (https://dumplinsbistro.com/)",
    "logo": "assets/logos/dumplins-bistro-bakery.png"
+  },
+  {
+   "name": "Martin's Coffee & Bakery",
+   "category": "Coffee Shop",
+   "city": "Martin",
+   "county": "Weakley",
+   "address": "407 S Lindell St, Martin, TN 38237",
+   "phone": "(731) 281-4028",
+   "website": "https://martinscoffeeandbakery.com/",
+   "hours": "Mon-Sat 6 am-6 pm",
+   "description": "This locally owned downtown coffeehouse serves espresso drinks, breakfast, lunch and baked goods.",
+   "claimed": false,
+   "source": "Business website, City of Martin and Weakley County (https://martinscoffeeandbakery.com/visit)"
   }
  ]
 }

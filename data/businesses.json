@@ -6074,6 +6074,20 @@
       "description": "This independent Tracy City restaurant serves burgers, sandwiches and other grill fare on Main Street.",
       "claimed": false,
       "source": "Visit Tracy City and Restaurantji (https://www.visittracycity.com/things-to-do)"
+    },
+    {
+      "name": "Cycology Bicycles",
+      "category": "Sporting Goods",
+      "city": "Maryville",
+      "county": "Blount",
+      "address": "2408 E Lamar Alexander Pkwy, Maryville, TN 37804",
+      "phone": "(865) 681-4183",
+      "website": "https://www.cycologybicycles.com/",
+      "hours": "Mon-Sat 10 am-6 pm, Sun noon-6 pm",
+      "description": "This family-owned Maryville bicycle shop sells bikes, apparel and accessories and repairs all makes of bicycles.",
+      "claimed": false,
+      "source": "Business website and Blount County tourism directory (https://www.cycologybicycles.com/contact-us)",
+      "logo": "assets/logos/cycology-bicycles.png"
     }
   ]
 }

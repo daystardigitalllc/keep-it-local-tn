@@ -5636,6 +5636,20 @@
       "description": "This independent lunch spot serves soups, salads and sandwiches in a historic building on the Covington square.",
       "claimed": false,
       "source": "Business website and Main Street Covington (https://www.oldtownhallandcafe.com/)"
+    },
+    {
+      "name": "Macon-Trousdale Farmers Co-op",
+      "category": "Farm Supply Store",
+      "city": "Hartsville",
+      "county": "Trousdale",
+      "address": "225 W McMurry Blvd, Hartsville, TN 37074",
+      "phone": "(615) 374-3506",
+      "website": "https://www.mtfarmerscoop.com/locations",
+      "hours": "Mon-Fri 7 am-5 pm, Sat 7 am-noon",
+      "description": "This farmer-owned cooperative’s Hartsville store sells feed, livestock supplies, equipment and home and garden goods.",
+      "claimed": false,
+      "source": "Business website and GreenPoint Ag location directory (https://www.mtfarmerscoop.com/locations)",
+      "logo": "assets/logos/macon-trousdale-farmers-co-op.png"
     }
   ]
 }

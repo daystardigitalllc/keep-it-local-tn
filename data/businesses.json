@@ -4753,6 +4753,19 @@
    "description": "This locally owned downtown coffeehouse serves espresso drinks, breakfast, lunch and baked goods.",
    "claimed": false,
    "source": "Business website, City of Martin and Weakley County (https://martinscoffeeandbakery.com/visit)"
+  },
+  {
+   "name": "Little Josh's Family Restaurant",
+   "category": "Restaurant",
+   "city": "Parsons",
+   "county": "Decatur",
+   "address": "4238 US Hwy 412 E, Parsons, TN 38363",
+   "phone": "(731) 847-9005",
+   "website": "",
+   "hours": "Thu-Sat 11 am-8:30 pm",
+   "description": "This local Parsons restaurant specializes in catfish and other seafood.",
+   "claimed": false,
+   "source": "Decatur County Chamber of Commerce, Tennessee River Valley Geotourism and Zmenu (https://decaturcountytennessee.org/dining/)"
   }
  ]
 }

@@ -5953,6 +5953,20 @@
       "claimed": false,
       "source": "Discover Cheatham, business Facebook posts and Tripadvisor (https://www.foodyas.com/US/Ashland-City/10150141310515217/Vuocolo%27s-Italian-Restaurant-and-Wine-Bar.)",
       "logo": "assets/logos/vuocolo-s-italian-restaurant-and-wine-bar.png"
+    },
+    {
+      "name": "Court Theatre",
+      "category": "Movie Theater",
+      "city": "Huntingdon",
+      "county": "Carroll",
+      "address": "155 Court Sq, Huntingdon, TN 38344",
+      "phone": "(731) 986-4800",
+      "website": "https://www.courttheatretn.com/",
+      "hours": "Hours vary by showtime.",
+      "description": "This independently operated downtown Huntingdon movie theater, which opened in 1929, shows films and hosts special screenings.",
+      "claimed": false,
+      "source": "Business website, Carroll County Tourism and Huntingdon Historical Society (https://www.courttheatretn.com/)",
+      "logo": "assets/logos/court-theatre.png"
     }
   ]
 }

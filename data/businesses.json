@@ -3922,6 +3922,20 @@
    "description": "This locally owned store sells animal feed and landscape supplies and hosts a seasonal farmers market.",
    "claimed": false,
    "source": "Only in Murfreesboro and Lascassas Farmers Market (https://onlyinmurfreesboro.com/business/lascassas-feed-supply/)"
+  },
+  {
+   "name": "Imagine That Shirts Signs and So Much More",
+   "category": "Boutique",
+   "city": "Chapel Hill",
+   "county": "Marshall",
+   "address": "6047 Nashville Hwy, Chapel Hill, TN 37034",
+   "phone": "(716) 868-1552",
+   "website": "https://imaginethatdtf.com/",
+   "hours": "",
+   "description": "Imagine That DTF is a home-based custom printing shop in Chapel Hill, Tennessee, specializing in DTF transfers and gang sheets, custom printed shirts and apparel, embroidery, laser cutting and engraving, UV-printed yard signs, laser signs, hat patches, and personalized gifts, serving local customers and shipping orders nationwide.",
+   "claimed": true,
+   "source": "Owner submitted via keepitlocaltn.com form",
+   "logo": "assets/logos/imagine-that-shirts-signs-and-so-much-more.png"
   }
  ]
 }

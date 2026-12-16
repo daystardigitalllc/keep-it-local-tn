@@ -4916,6 +4916,20 @@
    "claimed": false,
    "source": "Business website and Upper Cumberland Tourism Association guide (https://www.soulcraftcoffee.com/)",
    "logo": "assets/logos/soul-craft-coffee.webp"
+  },
+  {
+   "name": "The Coffee Company",
+   "category": "Coffee Shop",
+   "city": "Elizabethton",
+   "county": "Carter",
+   "address": "444 E Elk Ave, Elizabethton, TN 37643",
+   "phone": "(423) 542-3438",
+   "website": "https://tncoffeecompany.com/",
+   "hours": "Mon-Sat 7 am-5 pm",
+   "description": "This independent downtown Elizabethton cafe serves coffee, pastries, breakfast and lunch.",
+   "claimed": false,
+   "source": "Business website, Main Street Elizabethton and WJHL (https://tncoffeecompany.com/pages/contact)",
+   "logo": "assets/logos/the-coffee-company.png"
   }
  ]
 }

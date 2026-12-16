@@ -6144,6 +6144,20 @@
       "claimed": false,
       "source": "Business website, Smith County Chamber and Smith County Insider (https://business.smithcountychamber.org/list/member/rokabilly-coffee-363)",
       "logo": "assets/logos/rokabilly-coffee.png"
+    },
+    {
+      "name": "Bistro on 6th",
+      "category": "Restaurant",
+      "city": "Bristol",
+      "county": "Sullivan",
+      "address": "16 6th St, Bristol, TN 37620",
+      "phone": "(423) 573-4234",
+      "website": "https://bistroon6th.com/",
+      "hours": "Mon-Fri 11:30 am-9 pm, Sat 11 am-9 pm",
+      "description": "This locally owned downtown Bristol restaurant serves lunch and dinner, with Southern and international influences.",
+      "claimed": false,
+      "source": "Business website, Bristol Chamber and Bristol Herald Courier (https://bistroon6th.com/)",
+      "logo": "assets/logos/bistro-on-6th.png"
     }
   ]
 }

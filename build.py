@@ -19,7 +19,7 @@ ASSETS_DIR = ROOT / "assets"
 DIST = ROOT / "dist"
 
 SITE_NAME = "Keep It Local TN"
-TAGLINE = "Middle Tennessee's local business guide."
+TAGLINE = "Tennessee's local business directory."
 # Working domain and claims inbox. Domain chosen 2026-12-15, purchase pending.
 DOMAIN = "keepitlocaltn.com"
 CLAIMS_EMAIL = "claims@keepitlocaltn.com"
@@ -288,7 +288,7 @@ def footer(prefix):
     <div class="footer-main">
       <div class="footer-intro">
         <a class="footer-brand" href="{prefix}"><img class="footer-logo" src="{prefix}assets/logo.png" alt="{esc(SITE_NAME)}"></a>
-        <p class="footer-tag">Middle Tennessee's local business guide. Every listing is a locally owned business, and owners can claim and correct their listing free. The one thing we do not list is web design and marketing agencies, because that is Daystar Digital's own business.</p>
+        <p class="footer-tag">Tennessee's local business guide. Every listing is a locally owned business, and owners can claim and correct their listing free. The one thing we do not list is web design and marketing agencies, because that is Daystar Digital's own business.</p>
       </div>
       <nav class="footer-col" aria-label="Explore categories">
         <h3>Explore</h3>
@@ -600,7 +600,7 @@ def home_page(businesses):
   <div class="wrap hero-inner">
     <img class="hero-logo" src="assets/kilt-badge.png" alt="Keep It Local TN">
     <h1>Find your next favorite local business.</h1>
-    <p>Every listing is a real, locally owned Middle Tennessee business, not a national chain. Owners can claim their listing for free.</p>
+    <p>Every listing is a real, locally owned Tennessee business, not a national chain. Owners can claim their listing for free.</p>
     <form class="search-card" id="search-form" role="search" autocomplete="off">
       <div class="field field-service">
         <span class="field-icon">{search_icon}</span>
@@ -623,7 +623,7 @@ def home_page(businesses):
 <section class="trust-strip">
   <div class="wrap trust-inner">
     <span class="trust-item">{home_icon} 100% locally owned businesses</span>
-    <span class="trust-item">{users_icon} Rooted in Middle Tennessee communities</span>
+    <span class="trust-item">{users_icon} Rooted in Tennessee communities</span>
     <span class="trust-item">{tag_icon} Free listings for business owners</span>
   </div>
 </section>
@@ -648,7 +648,7 @@ def home_page(businesses):
   <section class="section county-search" id="search-by-county">
     <div class="wrap">
       <h2 class="section-title">Search by county</h2>
-      <p class="map-intro">We are rolling out county by county across Middle Tennessee. {live_sentence}</p>
+      <p class="map-intro">We are rolling out county by county across Tennessee. {live_sentence}</p>
       {county_map}
       <div class="map-legend">
         {legend_html}

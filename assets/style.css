@@ -270,6 +270,29 @@ a.biz-phone:hover { color: var(--navy); }
 .scroller .biz-card { flex: 0 0 264px; scroll-snap-align: start; }
 @media (min-width: 720px) { .scroller .biz-card { flex-basis: 288px; } }
 
+/* Homepage category rail: one swipeable row instead of a 65-tile grid */
+.cat-scroller { padding-bottom: 14px; }
+.cat-scroller .tile {
+  flex: 0 0 148px; scroll-snap-align: start;
+  flex-direction: column; align-items: flex-start; gap: 10px;
+  padding: 16px;
+}
+.cat-scroller .tile-icon { width: 44px; height: 44px; border-radius: 12px; }
+.cat-scroller .tile-name { font-size: .98rem; }
+.cat-all { margin: 12px 0 0; font-weight: 600; }
+.cat-all a { color: var(--navy); }
+
+/* All-categories index page */
+.cat-index { list-style: none; margin: 0 0 10px; padding: 0; columns: 1; column-gap: 34px; }
+@media (min-width: 620px) { .cat-index { columns: 2; } }
+@media (min-width: 960px) { .cat-index { columns: 3; } }
+.cat-index li { break-inside: avoid; border-bottom: 1px solid var(--line); }
+.cat-index a {
+  display: flex; justify-content: space-between; align-items: baseline; gap: 12px;
+  padding: 11px 4px; text-decoration: none; color: var(--ink); font-weight: 600;
+}
+.cat-index .count { color: var(--muted); font-weight: 400; font-size: .9rem; white-space: nowrap; }
+
 /* Badges. UT orange is used only for the claimed / Owner verified badge. */
 .badge {
   display: inline-flex; align-items: center; gap: 7px;

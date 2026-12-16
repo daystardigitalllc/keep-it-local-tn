@@ -6172,6 +6172,19 @@
       "claimed": false,
       "source": "Business website and Gatlinburg Convention and Visitors Bureau (https://fowlersclayworks.com/contact-us/)",
       "logo": "assets/logos/fowler-s-clay-works.png"
+    },
+    {
+      "name": "Tic Toc Ice Cream Parlor",
+      "category": "Ice Cream Shop",
+      "city": "Loudon",
+      "county": "Loudon",
+      "address": "504 Grove St, Loudon, TN 37774",
+      "phone": "(865) 408-9867",
+      "website": "",
+      "hours": "Open daily from noon, mid-March through October. Closing times vary.",
+      "description": "This independently owned downtown Loudon ice cream parlor makes its own ice cream and serves floats and sorbets.",
+      "claimed": false,
+      "source": "Loudon County Chamber and Tennessee Department of Agriculture Pick Tennessee Products (https://www.picktnproducts.org/picktn-producers/picktn-listing.530.html)"
     }
   ]
 }

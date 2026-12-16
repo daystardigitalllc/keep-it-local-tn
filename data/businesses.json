@@ -4590,6 +4590,20 @@
    "claimed": false,
    "source": "Business website and Tennessee Vacation (https://www.commodorehotellinden.com/our-team)",
    "logo": "assets/logos/commodore-hotel-cafe.png"
+  },
+  {
+   "name": "Waverly Cafe",
+   "category": "Coffee Shop",
+   "city": "Waverly",
+   "county": "Humphreys",
+   "address": "123 N Court Sq, Waverly, TN 37185",
+   "phone": "(931) 296-1116",
+   "website": "https://waverlycafe.net/",
+   "hours": "Mon-Fri 7 am-3 pm, Sat 9 am-2 pm",
+   "description": "This locally owned cafe on Waverly's Court Square serves coffee, breakfast, lunch and baked goods.",
+   "claimed": false,
+   "source": "Business website and Restaurantji (https://waverlycafe.net/about/)",
+   "logo": "assets/logos/waverly-cafe.png"
   }
  ]
 }

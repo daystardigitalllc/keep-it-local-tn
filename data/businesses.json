@@ -4576,6 +4576,20 @@
    "description": "This locally owned country store near the Natchez Trace serves ice cream and coffee and offers catering.",
    "claimed": false,
    "source": "Business website and Hohenwald Lewis County Chamber of Commerce (https://www.themeriwethermarket.com/)"
+  },
+  {
+   "name": "Commodore Hotel & Cafe",
+   "category": "Hotel",
+   "city": "Linden",
+   "county": "Perry",
+   "address": "114 E Main St, Linden, TN 37096",
+   "phone": "(931) 589-3224",
+   "website": "https://www.commodorehotellinden.com/",
+   "hours": "",
+   "description": "This locally owned boutique hotel in downtown Linden occupies a restored 1939 building and has a music cafe.",
+   "claimed": false,
+   "source": "Business website and Tennessee Vacation (https://www.commodorehotellinden.com/our-team)",
+   "logo": "assets/logos/commodore-hotel-cafe.png"
   }
  ]
 }

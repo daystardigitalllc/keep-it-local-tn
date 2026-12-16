@@ -5487,6 +5487,20 @@
       "claimed": false,
       "source": "Business website and Visit Cocke County (https://www.woodshedtn.com/index.html)",
       "logo": "assets/logos/the-woodshed-restaurant.png"
+    },
+    {
+      "name": "Boyette's Resort",
+      "category": "Lodging",
+      "city": "Tiptonville",
+      "county": "Lake",
+      "address": "30 Boyette Rd, Tiptonville, TN 38079",
+      "phone": "(888) 465-6523",
+      "website": "https://boyettesresort.com/",
+      "hours": "",
+      "description": "This independently owned resort rents cabins and houses across from the Reelfoot Lake State Park visitor center.",
+      "claimed": false,
+      "source": "Business website and City of Newbern lodging directory (https://boyettesresort.com/contact/)",
+      "logo": "assets/logos/boyette-s-resort.jpg"
     }
   ]
 }

@@ -5014,6 +5014,20 @@
    "claimed": false,
    "source": "Village Shops and Gatlinburg Convention and Visitors Bureau (https://thevillageshops.com/shops/the-donut-friar/)",
    "logo": "assets/logos/the-donut-friar.png"
+  },
+  {
+   "name": "Sweetwater Valley Farm",
+   "category": "Farm",
+   "city": "Philadelphia",
+   "county": "Loudon",
+   "address": "17988 W Lee Hwy, Philadelphia, TN 37846",
+   "phone": "(865) 458-9192",
+   "website": "https://sweetwatervalley.com/",
+   "hours": "Cheese shop Mon-Sat 9 am-5 pm",
+   "description": "This family dairy farm makes farmstead cheese and sells it at its Philadelphia cheese shop.",
+   "claimed": false,
+   "source": "Business website and Appalachian Sustainable Agriculture Project (https://sweetwatervalley.com/contact-us/)",
+   "logo": "assets/logos/sweetwater-valley-farm.jpg"
   }
  ]
 }

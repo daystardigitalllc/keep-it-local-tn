@@ -5872,6 +5872,20 @@
       "description": "This locally owned Camden diner serves breakfast and meat-and-three lunches.",
       "claimed": false,
       "source": "The Camden Chronicle chamber spotlight and Restaurantji (https://www.restaurantji.com/tn/camden/downhome-family-restaurant-/)"
+    },
+    {
+      "name": "Bold Wind Coffee Bar",
+      "category": "Coffee Shop",
+      "city": "Lobelville",
+      "county": "Perry",
+      "address": "118 S Main St, Lobelville, TN 37097",
+      "phone": "(931) 264-8153",
+      "website": "https://boldwindcoffeebar.shopsettings.com/",
+      "hours": "Mon-Fri 7 am-5 pm, Sat 8 am-4 pm",
+      "description": "This independent Lobelville coffee shop serves drinks made with coffee from its own roastery.",
+      "claimed": false,
+      "source": "Business storefront, Tripadvisor and Buffalo River Review (https://boldwindcoffeebar.shopsettings.com/)",
+      "logo": "assets/logos/bold-wind-coffee-bar.jpg"
     }
   ]
 }

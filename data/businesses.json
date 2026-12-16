@@ -4793,6 +4793,19 @@
    "claimed": false,
    "source": "Business website and BloomNation owner profile (https://flowerswithsass.com/consultation/)",
    "logo": "assets/logos/flowers-with-sass.jpg"
+  },
+  {
+   "name": "Helen's Bar-B-Q",
+   "category": "Barbecue Restaurant",
+   "city": "Brownsville",
+   "county": "Haywood",
+   "address": "1016 N Washington Ave, Brownsville, TN 38012",
+   "phone": "(731) 779-3255",
+   "website": "",
+   "hours": "",
+   "description": "This independent Brownsville barbecue restaurant serves pit-smoked pork and ribs.",
+   "claimed": false,
+   "source": "Tennessee Home and Farm and Better Business Bureau (https://tnhomeandfarm.com/food/restaurants/the-queen-of-barbecue-in-brownsville/)"
   }
  ]
 }

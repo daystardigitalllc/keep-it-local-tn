@@ -5028,6 +5028,20 @@
    "claimed": false,
    "source": "Business website and Appalachian Sustainable Agriculture Project (https://sweetwatervalley.com/contact-us/)",
    "logo": "assets/logos/sweetwater-valley-farm.jpg"
+  },
+  {
+   "name": "Wellness Emporium Woodbury",
+   "category": "Health Food Store",
+   "city": "Woodbury",
+   "county": "Cannon",
+   "address": "110 W High St, Woodbury, TN 37190",
+   "phone": "(615) 469-7778",
+   "website": "https://www.halfhillfarm.com/wellness-emporium-woodbury-tn/",
+   "hours": "Tue-Fri 10 am-6 pm, Sat-Mon 10 am-4 pm",
+   "description": "Half Hill Farm operates this Woodbury shop selling wellness products and serving kombucha and kefir on tap.",
+   "claimed": false,
+   "source": "Business website and local business directory (https://www.halfhillfarm.com/contact-us/)",
+   "logo": "assets/logos/wellness-emporium-woodbury.png"
   }
  ]
 }

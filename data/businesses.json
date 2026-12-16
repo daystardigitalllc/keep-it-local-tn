@@ -4210,6 +4210,19 @@
    "description": "This family-owned Railroad Square restaurant serves Southern comfort food.",
    "claimed": false,
    "source": "WhereOrg and Roadtrippers (https://www.whereorg.com/bell-buckle-cafe-14993367)"
+  },
+  {
+   "name": "Bluebird Antiques & Ice Cream Parlor",
+   "category": "Antique Store",
+   "city": "Bell Buckle",
+   "county": "Bedford",
+   "address": "15 Webb Rd E, Bell Buckle, TN 37020",
+   "phone": "(931) 389-6549",
+   "website": "",
+   "hours": "Mon-Sat 10 am-5 pm, Sun noon-5 pm",
+   "description": "This family-run Bell Buckle shop sells antiques and serves hand-dipped ice cream, homemade waffle cones and fried pies.",
+   "claimed": false,
+   "source": "Bell Buckle Chamber of Commerce and Experience Tennessee (https://bellbucklechamber.com/member/bluebird-antiques-and-ice-cream-parlor-2/)"
   }
  ]
 }

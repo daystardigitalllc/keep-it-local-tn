@@ -5055,6 +5055,19 @@
    "description": "This locally owned downtown Greeneville diner has served breakfast and home-style meals since 1966.",
    "claimed": false,
    "source": "GreeneTN downtown directory, Superpages and federal registration data (https://greenetn.com/downtown-greeneville/)"
+  },
+  {
+   "name": "The Corner Company Beverage Emporium",
+   "category": "Coffee Shop",
+   "city": "Jonesborough",
+   "county": "Washington",
+   "address": "148 E Main St, Jonesborough, TN 37659",
+   "phone": "(423) 930-6575",
+   "website": "",
+   "hours": "Mon-Sat 8 am-3 pm, Sun 8 am-1 pm",
+   "description": "This locally owned downtown Jonesborough cafe serves coffee, tea, house-made pastries and light breakfast and lunch dishes.",
+   "claimed": false,
+   "source": "Town of Jonesborough and WJHL (https://jonesborough.com/locations/the-corner-company-beverage-emporium/)"
   }
  ]
 }

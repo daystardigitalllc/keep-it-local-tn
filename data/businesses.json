@@ -4155,6 +4155,34 @@
    "claimed": false,
    "source": "Business website and Only in Murfreesboro (https://www.southerndiamondjewelers.com/pages/contact)",
    "logo": "assets/logos/southern-diamond-jewelers.png"
+  },
+  {
+   "name": "Riverside Franklin",
+   "category": "Furniture Store",
+   "city": "Franklin",
+   "county": "Williamson",
+   "address": "144 Bridge St, Franklin, TN 37064",
+   "phone": "(615) 591-4089",
+   "website": "https://www.riversidefranklin.com/",
+   "hours": "Mon-Sat 10 am-5 pm, Sun 1 pm-5 pm",
+   "description": "This family-owned shop sells furniture, lighting and home decor in downtown Franklin.",
+   "claimed": false,
+   "source": "Business website and Franklin Frontline (https://www.riversidefranklin.com/ourstory)",
+   "logo": "assets/logos/riverside-franklin.webp"
+  },
+  {
+   "name": "Franklin Antique Mall",
+   "category": "Antique Store",
+   "city": "Franklin",
+   "county": "Williamson",
+   "address": "251 2nd Ave S Ste 100, Franklin, TN 37064",
+   "phone": "(615) 790-8593",
+   "website": "https://thefranklinantiquemall.com/",
+   "hours": "Mon-Sat 10 am-5 pm, Sun 1 pm-5 pm",
+   "description": "This locally owned antique mall houses multiple dealers in Franklin's former ice house.",
+   "claimed": false,
+   "source": "Business website and Franklin Business Directory (https://thefranklinantiquemall.com/)",
+   "logo": "assets/logos/franklin-antique-mall.jpg"
   }
  ]
 }

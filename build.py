@@ -7,10 +7,12 @@ No em dashes are used in any site copy, per the project style rule.
 """
 import html
 import json
+import os
 import re
 import shutil
 from collections import Counter
 from pathlib import Path
+from urllib.parse import urlsplit
 
 ROOT = Path(__file__).resolve().parent
 DATA_FILE = ROOT / "data" / "businesses.json"
@@ -969,6 +971,39 @@ def add_thanks_page():
     )
 
 
+def get_cms_auth_url():
+    value = os.environ.get("CMS_AUTH_URL", "").strip().rstrip("/")
+    if not value:
+        return ""
+    parsed = urlsplit(value)
+    if (not re.fullmatch(r"https://[a-zA-Z0-9.-]+", value)
+            or not parsed.hostname or "." not in parsed.hostname):
+        raise SystemExit("CMS_AUTH_URL must be the HTTPS origin of the deployed OAuth Worker.")
+    return value
+
+
+def write_admin(auth_url):
+    admin_dir = ROOT / "admin"
+    page = (admin_dir / "index.html").read_text(encoding="utf-8")
+    if auth_url:
+        config = (admin_dir / "config.yml").read_text(encoding="utf-8")
+        config = config.replace("__CMS_AUTH_URL__", auth_url)
+        config = config.replace("__CMS_COUNTIES__", json.dumps(sorted(map_data()[1])))
+        write_page(DIST / "admin" / "config.yml", config)
+        content = (
+            '<script src="https://unpkg.com/decap-cms@3.19.0/dist/decap-cms.js" '
+            'integrity="sha384-MAdObDadoqoePDQvPhzv1agDE3KloGTIeks4xnidQUtcLLejonvqG0S6cAMuNa2D" '
+            'crossorigin="anonymous"></script>'
+        )
+    else:
+        content = """<main>
+  <h1>Keep It Local TN Admin</h1>
+  <p>GitHub sign-in is pending configuration. Contact the site administrator for help editing a listing.</p>
+  <p><a href="/">Return to the directory</a></p>
+</main>"""
+    write_page(DIST / "admin" / "index.html", page.replace("<!-- CMS_CONTENT -->", content))
+
+
 def main():
     data = json.loads(DATA_FILE.read_text(encoding="utf-8"))
     businesses = data["businesses"]
@@ -984,6 +1019,11 @@ def main():
             n += 1
         seen[slug] = True
         b["slug"] = slug
+        for field in ("photo", "logo"):
+            if b.get(field):
+                b[field] = b[field].lstrip("/")
+
+    cms_auth_url = get_cms_auth_url()
 
     if DIST.exists():
         shutil.rmtree(DIST)
@@ -992,10 +1032,7 @@ def main():
     # Static assets.
     shutil.copytree(ASSETS_DIR, DIST / "assets")
 
-    # Admin panel (Decap CMS) ships as static files under /admin/.
-    admin_dir = ROOT / "admin"
-    if admin_dir.exists():
-        shutil.copytree(admin_dir, DIST / "admin")
+    write_admin(cms_auth_url)
 
     # One-time form-endpoint activation page (removed after use).
     act = ROOT / "activate.html"

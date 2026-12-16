@@ -45,34 +45,34 @@ Muse edits the data, rebuilds, pushes to GitHub, and Cloudflare Pages redeploys 
 - Best size: landscape, at least 1200px wide, JPG. Muse crops/resizes if needed.
 - Photos live in `assets/photos/` in this repo.
 
-## Self-serve admin panel (Decap CMS)
+## Connect Decap CMS to GitHub
 
-The panel lives at **keepitlocaltn.com/admin/** once the site is live. It edits the
-same `data/businesses.json` through GitHub, with a friendly form per listing
-(name, category, city, address, phone, website, hours, description, photo upload,
-Owner verified toggle). Saving in the panel commits to the repo and Cloudflare
-Pages redeploys, same as a Muse edit.
+The public admin URL is [keepitlocaltn.com/admin/](https://keepitlocaltn.com/admin/).
+The OAuth Worker and GitHub OAuth App must be configured before editors can
+sign in. Without `CMS_AUTH_URL`, the site build displays a setup message.
 
-The panel files are in this repo (`admin/index.html`, `admin/config.yml`).
-GitHub sign-in needs a tiny OAuth helper (GitHub will not let a static page log
-in by itself). The helper code is ready at `cms-auth/worker.js`. Three one-time
-setup steps, all in Austin's own accounts:
+1. In the Cloudflare dashboard, create a Worker named `kilt-cms-auth` and
+   deploy the contents of `cms-auth/worker.js`. Copy the Worker HTTPS origin,
+   such as `https://kilt-cms-auth.<account-subdomain>.workers.dev`.
+2. In GitHub **Settings → Developer settings → OAuth Apps**, create an app
+   named **Keep It Local TN CMS**. Set the homepage URL to
+   `https://keepitlocaltn.com` and the authorization callback URL to the
+   Worker origin followed by `/callback`.
+3. In the Worker's **Settings → Variables and Secrets**, set
+   `GITHUB_CLIENT_ID` to the OAuth app's client ID and
+   `GITHUB_CLIENT_SECRET` to its generated secret. Store the latter as a
+   Cloudflare secret.
+4. In the Cloudflare Pages project's production build settings, set
+   `CMS_AUTH_URL` to the Worker origin. Rebuild the site to generate
+   `/admin/config.yml` with that URL.
+5. Visit `/admin/` on the production domain and sign in with a GitHub account
+   that has write access to `daystardigitalllc/keep-it-local-tn`. Open
+   **Business Listings → All listings**. Publishing commits the JSON
+   changes to `main` and triggers the Pages rebuild.
 
-1. **GitHub OAuth App** (github.com -> avatar -> Settings -> Developer settings ->
-   OAuth Apps -> New OAuth App):
-   - Application name: `Keep It Local TN CMS`
-   - Homepage URL: `https://keepitlocaltn.com`
-   - Authorization callback URL: the worker URL from step 2, plus `/callback`
-     (you can paste it after step 2 and save)
-   - Keep the Client ID handy; generate a Client Secret and keep it for step 2.
-2. **Cloudflare Worker** (Cloudflare dashboard -> Workers & Pages -> Create ->
-   Worker, name it `kilt-cms-auth`): replace the starter code with the contents
-   of `cms-auth/worker.js`, deploy, then under Settings -> Variables and Secrets add:
-   - `GITHUB_CLIENT_ID` = the Client ID from step 1
-   - `GITHUB_CLIENT_SECRET` = the Client Secret (add it as a Secret)
-   The worker's URL looks like `https://kilt-cms-auth.<your-subdomain>.workers.dev`.
-3. **Tell Muse the worker URL.** Muse sets it as `base_url` in `admin/config.yml`
-   and pushes. After that, sign-in at /admin/ works.
+The CMS exposes county, logo, photo, owner verification, and the rest of the
+listing fields. Uploads go into `assets/photos/` and are copied to the built
+site. Existing logos under `assets/logos/` also render on public pages.
 
 Data note: the seed data is Lebanon home services, compiled Dec 15, 2026 from
 public sources; websites verified Dec 15, 2026.

@@ -1,83 +1,115 @@
-// Keep It Local TN - Decap CMS GitHub OAuth proxy (Cloudflare Worker)
-//
-// Deploy: Cloudflare dashboard -> Workers & Pages -> Create Worker,
-// name it "kilt-cms-auth", paste this file, then add two variables
-// under Settings -> Variables and Secrets:
-//   GITHUB_CLIENT_ID     (from the GitHub OAuth App)
-//   GITHUB_CLIENT_SECRET (secret type; from the GitHub OAuth App)
-// Full steps in ADMIN.md.
-//
-// Routes:
-//   GET /auth     -> redirects to GitHub's authorize page
-//   GET /callback -> exchanges the code for a token and hands it
-//                    back to the Decap window (postMessage handshake)
+// GitHub OAuth popup for the Keep It Local TN Decap CMS. See ADMIN.md.
+const ADMIN_ORIGINS = {
+  "keepitlocaltn.com": "https://keepitlocaltn.com",
+  "www.keepitlocaltn.com": "https://www.keepitlocaltn.com",
+};
+const COOKIE_NAME = "__Host-kilt_oauth";
+const COOKIE_FLAGS = "Path=/; Secure; HttpOnly; SameSite=Lax";
+
+function oauthResponse(body, status, headers = {}) {
+  return new Response(body, {
+    status,
+    headers: {
+      "Cache-Control": "no-store",
+      "Referrer-Policy": "no-referrer",
+      "X-Content-Type-Options": "nosniff",
+      "X-Robots-Tag": "noindex",
+      ...headers,
+    },
+  });
+}
+
+function popupResponse(origin, outcome, payload) {
+  const nonce = crypto.randomUUID();
+  const message = JSON.stringify(
+    "authorization:github:" + outcome + ":" + JSON.stringify(payload)
+  ).replace(/</g, "\\u003c");
+  return oauthResponse(`<!DOCTYPE html>
+<html lang="en">
+<head><meta charset="utf-8"><title>Keep It Local TN Sign-in</title></head>
+<body>
+<p>Return to the Keep It Local TN admin to continue sign-in.</p>
+<script nonce="${nonce}">
+  const adminOrigin = ${JSON.stringify(origin)};
+  const openerWindow = window.opener;
+  if (openerWindow) {
+    window.addEventListener("message", function receive(event) {
+      if (event.source !== openerWindow || event.origin !== adminOrigin ||
+          event.data !== "authorizing:github") return;
+      window.removeEventListener("message", receive);
+      openerWindow.postMessage(${message}, adminOrigin);
+    });
+    openerWindow.postMessage("authorizing:github", adminOrigin);
+  }
+</script>
+</body>
+</html>`, 200, {
+    "Content-Type": "text/html; charset=utf-8",
+    "Content-Security-Policy": `default-src 'none'; script-src 'nonce-${nonce}'; frame-ancestors 'none'; base-uri 'none'`,
+    "Set-Cookie": `${COOKIE_NAME}=; Max-Age=0; ${COOKIE_FLAGS}`,
+  });
+}
 
 export default {
   async fetch(request, env) {
     const url = new URL(request.url);
-
+    if (request.method !== "GET") return oauthResponse("Method not allowed.", 405, { Allow: "GET" });
+    if (url.pathname !== "/auth" && url.pathname !== "/callback") {
+      return oauthResponse("Page not found.", 404);
+    }
+    if (!env.GITHUB_CLIENT_ID || !env.GITHUB_CLIENT_SECRET) {
+      return oauthResponse("GitHub sign-in is pending configuration.", 503);
+    }
+    const redirectUri = url.origin + "/callback";
     if (url.pathname === "/auth") {
-      const redirectUri = url.origin + "/callback";
+      const site = url.searchParams.get("site_id");
+      if (!Object.hasOwn(ADMIN_ORIGINS, site) || url.searchParams.get("provider") !== "github") {
+        return oauthResponse("Unsupported admin site.", 400);
+      }
+      const state = crypto.randomUUID();
       const authorize = new URL("https://github.com/login/oauth/authorize");
-      authorize.searchParams.set("client_id", env.GITHUB_CLIENT_ID);
-      authorize.searchParams.set("redirect_uri", redirectUri);
-      authorize.searchParams.set("scope", "repo,user");
-      return Response.redirect(authorize.toString(), 302);
-    }
-
-    if (url.pathname === "/callback") {
-      const code = url.searchParams.get("code");
-      if (!code) {
-        return new Response("Missing OAuth code.", { status: 400 });
-      }
-      const tokenResponse = await fetch(
-        "https://github.com/login/oauth/access_token",
-        {
-          method: "POST",
-          headers: {
-            "Content-Type": "application/json",
-            Accept: "application/json",
-          },
-          body: JSON.stringify({
-            client_id: env.GITHUB_CLIENT_ID,
-            client_secret: env.GITHUB_CLIENT_SECRET,
-            code: code,
-          }),
-        }
-      );
-      const tokenData = await tokenResponse.json();
-      if (!tokenData.access_token) {
-        return new Response(
-          "GitHub token exchange failed: " +
-            (tokenData.error_description || tokenData.error || "unknown error"),
-          { status: 401 }
-        );
-      }
-      const payload = JSON.stringify({
-        token: tokenData.access_token,
-        provider: "github",
+      authorize.search = new URLSearchParams({
+        client_id: env.GITHUB_CLIENT_ID,
+        redirect_uri: redirectUri,
+        scope: "public_repo",
+        state,
       });
-      const page = `<!DOCTYPE html>
-<html><head><meta charset="utf-8"><title>Signing in...</title></head>
-<body>
-<p>Signing you in to the Keep It Local TN admin...</p>
-<script>
-  var payload = ${payload};
-  function receiveMessage(e) {
-    window.opener.postMessage(
-      "authorization:github:success:" + JSON.stringify(payload),
-      e.origin
-    );
-  }
-  window.addEventListener("message", receiveMessage, false);
-  window.opener.postMessage("authorizing:github", "*");
-</script>
-</body></html>`;
-      return new Response(page, {
-        headers: { "Content-Type": "text/html; charset=utf-8" },
+      return oauthResponse(null, 302, {
+        Location: authorize.toString(),
+        "Set-Cookie": `${COOKIE_NAME}=${state}|${site}; Max-Age=600; ${COOKIE_FLAGS}`,
       });
     }
 
-    return new Response("Keep It Local TN CMS auth service.", { status: 200 });
+    const cookie = (request.headers.get("Cookie") || "")
+      .split(";")
+      .map(part => part.trim())
+      .find(part => part.startsWith(COOKIE_NAME + "="));
+    const [state, site] = (cookie || "").slice(COOKIE_NAME.length + 1).split("|");
+    if (!state || state !== url.searchParams.get("state") || !Object.hasOwn(ADMIN_ORIGINS, site)) {
+      return oauthResponse("Sign-in expired. Close this window and start again from the admin.", 400);
+    }
+    const origin = ADMIN_ORIGINS[site];
+    const code = url.searchParams.get("code");
+    if (!code) return popupResponse(origin, "error", { message: "GitHub sign-in was canceled." });
+
+    try {
+      const response = await fetch("https://github.com/login/oauth/access_token", {
+        method: "POST",
+        headers: { "Content-Type": "application/json", Accept: "application/json" },
+        body: JSON.stringify({
+          client_id: env.GITHUB_CLIENT_ID,
+          client_secret: env.GITHUB_CLIENT_SECRET,
+          redirect_uri: redirectUri,
+          code,
+        }),
+      });
+      const token = await response.json();
+      if (response.ok && token.access_token) {
+        return popupResponse(origin, "success", { token: token.access_token, provider: "github" });
+      }
+    } catch {
+      // The CMS receives a retryable error if GitHub is unavailable.
+    }
+    return popupResponse(origin, "error", { message: "GitHub sign-in failed. Try again from the admin." });
   },
 };

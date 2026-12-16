@@ -1,17 +1,14 @@
-# Keep It Local TN - Decap CMS config
-# Login: GitHub OAuth through the cms-auth Cloudflare Worker.
-# After the worker is deployed, set base_url below to its URL
-# (for example https://kilt-cms-auth.your-subdomain.workers.dev)
-# and push. See ADMIN.md for the full setup steps.
+# The site build fills in the deployed Worker origin and county options.
 backend:
   name: github
   repo: daystardigitalllc/keep-it-local-tn
   branch: main
-  base_url: https://kilt-cms-auth.workers.dev
+  base_url: __CMS_AUTH_URL__
   auth_endpoint: auth
 
 media_folder: "assets/photos"
-public_folder: "assets/photos"
+public_folder: "/assets/photos"
+site_url: https://keepitlocaltn.com
 
 collections:
   - name: businesses
@@ -20,6 +17,7 @@ collections:
       - name: businesses
         label: All listings
         file: data/businesses.json
+        format: json
         fields:
           - label: Businesses
             name: businesses
@@ -29,11 +27,13 @@ collections:
               - { label: Name, name: name, widget: string }
               - { label: Category, name: category, widget: string }
               - { label: City, name: city, widget: string }
+              - { label: County, name: county, widget: select, default: Wilson, options: __CMS_COUNTIES__ }
               - { label: Address, name: address, widget: string, required: false }
               - { label: Phone, name: phone, widget: string, required: false }
               - { label: Website, name: website, widget: string, required: false }
               - { label: Hours, name: hours, widget: string, required: false }
               - { label: Description, name: description, widget: text }
+              - { label: Logo, name: logo, widget: image, required: false }
               - { label: Photo, name: photo, widget: image, required: false }
               - { label: Owner verified (claimed), name: claimed, widget: boolean, default: false, required: false }
               - { label: Source, name: source, widget: string, required: false }

@@ -6226,6 +6226,19 @@
       "claimed": false,
       "source": "Business website and Niswonger Performing Arts Center (https://www.creamycup.com/find-us)",
       "logo": "assets/logos/creamy-cup.png"
+    },
+    {
+      "name": "Tellico Grains Bakery",
+      "category": "Bakery",
+      "city": "Tellico Plains",
+      "county": "Monroe",
+      "address": "105 Depot St, Tellico Plains, TN 37385",
+      "phone": "(423) 253-6911",
+      "website": "https://tellico-grains-bakery.com/",
+      "hours": "Regular season Tue-Sat 8 am-4 pm. Winter hours vary.",
+      "description": "This family-owned Tellico Plains bakery makes artisan bread and pastries and serves sandwiches and pizza.",
+      "claimed": false,
+      "source": "Business website, Discover Tellico and Yellow Pages (https://tellico-grains-bakery.com/)"
     }
   ]
 }

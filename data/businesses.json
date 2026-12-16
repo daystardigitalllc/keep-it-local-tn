@@ -6102,6 +6102,20 @@
       "claimed": false,
       "source": "Business website, Quiet Speculation and Local Card Shops (https://knighthoodgames.com/about-us/)",
       "logo": "assets/logos/knighthood-games.png"
+    },
+    {
+      "name": "Felty-Roland Florist & Plant Shop",
+      "category": "Florist",
+      "city": "Elizabethton",
+      "county": "Carter",
+      "address": "302 E F St, Elizabethton, TN 37643",
+      "phone": "(423) 543-1541",
+      "website": "https://feltyrolandflorist.com/",
+      "hours": "Mon-Fri 9 am-5 pm, Sat 9 am-3 pm",
+      "description": "This family-owned Elizabethton florist makes custom arrangements and sells plants and gifts.",
+      "claimed": false,
+      "source": "Business websites and FindOpen (https://feltyrolandflorist.com/pages/why-shop-local)",
+      "logo": "assets/logos/felty-roland-florist-plant-shop.png"
     }
   ]
 }

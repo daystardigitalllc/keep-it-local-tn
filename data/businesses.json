@@ -4930,6 +4930,20 @@
    "claimed": false,
    "source": "Business website, Main Street Elizabethton and WJHL (https://tncoffeecompany.com/pages/contact)",
    "logo": "assets/logos/the-coffee-company.png"
+  },
+  {
+   "name": "Collins River BBQ & Cafe",
+   "category": "Barbecue Restaurant",
+   "city": "McMinnville",
+   "county": "Warren",
+   "address": "117 E Main St, McMinnville, TN 37110",
+   "phone": "(931) 507-3663",
+   "website": "https://collinsriverbbq.com/",
+   "hours": "Tue-Sat 11 am-9 pm",
+   "description": "This family-owned downtown restaurant serves barbecue, sides and craft beer and hosts live music.",
+   "claimed": false,
+   "source": "Business website, Warren County Chamber and Main Street McMinnville (https://collinsriverbbq.com/)",
+   "logo": "assets/logos/collins-river-bbq-cafe.png"
   }
  ]
 }

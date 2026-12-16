@@ -4563,6 +4563,19 @@
    "claimed": false,
    "source": "Business website, Lawrenceburg Tourism and Nextdoor (https://www.alliegracebakery.com/)",
    "logo": "assets/logos/allie-grace-bakery.png"
+  },
+  {
+   "name": "The Meriwether Market",
+   "category": "General Store",
+   "city": "Hohenwald",
+   "county": "Lewis",
+   "address": "2768 Summertown Hwy, Hohenwald, TN 38462",
+   "phone": "(931) 796-2058",
+   "website": "https://www.themeriwethermarket.com/",
+   "hours": "",
+   "description": "This locally owned country store near the Natchez Trace serves ice cream and coffee and offers catering.",
+   "claimed": false,
+   "source": "Business website and Hohenwald Lewis County Chamber of Commerce (https://www.themeriwethermarket.com/)"
   }
  ]
 }

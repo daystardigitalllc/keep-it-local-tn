@@ -5679,6 +5679,34 @@
       "claimed": false,
       "source": "Business website and City of Waynesboro dining directory (https://emeraldsmenu.com/)",
       "logo": "assets/logos/emeralds-restaurant.jpg"
+    },
+    {
+      "name": "D'Andrews Bakery & Cafe",
+      "category": "Bakery",
+      "city": "Nashville",
+      "county": "Davidson",
+      "address": "555 Church St, Nashville, TN 37219",
+      "phone": "(615) 375-4934",
+      "website": "https://dandrewsbakery.com/",
+      "hours": "Mon-Fri 7 am-2 pm, Sat-Sun 8 am-2 pm",
+      "description": "This independently owned downtown Nashville bakery serves pastries, sandwiches, soups and coffee.",
+      "claimed": false,
+      "source": "Business website, Visit Nashville and Axios Nashville (https://dandrewsbakery.com/)",
+      "logo": "assets/logos/d-andrews-bakery-cafe.webp"
+    },
+    {
+      "name": "Alkebu-Lan Images",
+      "category": "Bookstore",
+      "city": "Nashville",
+      "county": "Davidson",
+      "address": "2721 Jefferson St, Nashville, TN 37208",
+      "phone": "(615) 321-4111",
+      "website": "https://alkebulanimages.com/",
+      "hours": "",
+      "description": "This independently owned Jefferson Street bookstore specializes in Black literature and also sells art, clothing and gifts.",
+      "claimed": false,
+      "source": "Business website and The Annotated Nashville (https://alkebulanimages.com/contact)",
+      "logo": "assets/logos/alkebu-lan-images.png"
     }
   ]
 }

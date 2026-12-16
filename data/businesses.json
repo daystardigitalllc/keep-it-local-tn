@@ -6116,6 +6116,20 @@
       "claimed": false,
       "source": "Business websites and FindOpen (https://feltyrolandflorist.com/pages/why-shop-local)",
       "logo": "assets/logos/felty-roland-florist-plant-shop.png"
+    },
+    {
+      "name": "Pioneer Building Supply",
+      "category": "Hardware Store",
+      "city": "McMinnville",
+      "county": "Warren",
+      "address": "231 Northgate Dr Ste 250, McMinnville, TN 37110",
+      "phone": "(931) 473-7777",
+      "website": "https://www.pioneerbuildingsupply.com/",
+      "hours": "Mon-Fri 7 am-5 pm, Sat 8 am-4 pm",
+      "description": "This family-owned McMinnville building supply store sells lumber, roofing, paint, hardware and tools.",
+      "claimed": false,
+      "source": "Business website and public business page (https://www.pioneerbuildingsupply.com/)",
+      "logo": "assets/logos/pioneer-building-supply.png"
     }
   ]
 }

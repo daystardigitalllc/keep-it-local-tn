@@ -6007,6 +6007,19 @@
       "claimed": false,
       "source": "Business website, City of Martin and WBBJ (https://www.blakesatsouthernmilling.com/location/blakes-at-southern-milling/)",
       "logo": "assets/logos/blake-s-at-southern-milling.png"
+    },
+    {
+      "name": "Parsons Florist",
+      "category": "Florist",
+      "city": "Parsons",
+      "county": "Decatur",
+      "address": "455 S Tennessee Ave Ste C, Parsons, TN 38363",
+      "phone": "(731) 847-4291",
+      "website": "",
+      "hours": "",
+      "description": "This family-run Parsons flower shop makes arrangements for gifts and events.",
+      "claimed": false,
+      "source": "Decatur County Chamber of Commerce, City of Parsons and Birdeye (https://decaturcountytennessee.org/member-list/)"
     }
   ]
 }

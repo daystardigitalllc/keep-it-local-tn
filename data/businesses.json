@@ -6158,6 +6158,20 @@
       "claimed": false,
       "source": "Business website, Bristol Chamber and Bristol Herald Courier (https://bistroon6th.com/)",
       "logo": "assets/logos/bistro-on-6th.png"
+    },
+    {
+      "name": "Fowler's Clay Works",
+      "category": "Pottery Studio",
+      "city": "Gatlinburg",
+      "county": "Sevier",
+      "address": "1402 E Parkway Ste 12, Gatlinburg, TN 37738",
+      "phone": "(865) 412-1003",
+      "website": "https://fowlersclayworks.com/",
+      "hours": "Mon-Sat 9 am-5 pm",
+      "description": "This family-owned Gatlinburg studio sells handmade pottery and offers hands-on pottery classes.",
+      "claimed": false,
+      "source": "Business website and Gatlinburg Convention and Visitors Bureau (https://fowlersclayworks.com/contact-us/)",
+      "logo": "assets/logos/fowler-s-clay-works.png"
     }
   ]
 }

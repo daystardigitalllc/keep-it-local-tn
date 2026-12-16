@@ -5805,6 +5805,20 @@
       "claimed": false,
       "source": "Business website and Town of Centerville (https://gswinery.com/centerville-location/)",
       "logo": "assets/logos/grinder-s-switch-winery.jpg"
+    },
+    {
+      "name": "Little Bite of Everything",
+      "category": "Restaurant",
+      "city": "Dickson",
+      "county": "Dickson",
+      "address": "124 S Main St, Dickson, TN 37055",
+      "phone": "(615) 326-8289",
+      "website": "https://littlebiteofeverything.com/",
+      "hours": "Sun-Thu 11 am-9 pm, Fri-Sat 11 am-10 pm",
+      "description": "This family-owned restaurant on Main Street serves burgers, sandwiches and Southern sides.",
+      "claimed": false,
+      "source": "Business website and Clement Railroad Hotel Museum visitor guide (https://littlebiteofeverything.com/)",
+      "logo": "assets/logos/little-bite-of-everything.png"
     }
   ]
 }

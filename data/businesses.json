@@ -4687,6 +4687,19 @@
    "description": "This locally owned Cumberland River restaurant serves catfish and other seafood and has a dock for visiting boats.",
    "claimed": false,
    "source": "Business website and Restaurant Guru (https://riverviewrestaurantandmarina.com/)"
+  },
+  {
+   "name": "Houston County Coffee Company",
+   "category": "Coffee Shop",
+   "city": "Erin",
+   "county": "Houston",
+   "address": "8 Court Sq, Erin, TN 37061",
+   "phone": "(931) 516-2991",
+   "website": "",
+   "hours": "Mon-Thu 7 am-4 pm, Fri 6:30 am-5 pm, Sat 9 am-3 pm",
+   "description": "This independent coffee shop on the Erin square serves espresso drinks and breakfast sandwiches.",
+   "claimed": false,
+   "source": "CoffeeDelish and Restaurant Guru (https://coffeedelish.com/listing/houston-county-coffee-company/)"
   }
  ]
 }

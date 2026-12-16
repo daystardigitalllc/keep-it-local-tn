@@ -5596,6 +5596,20 @@
       "claimed": false,
       "source": "Business website and Tennessee Department of Agriculture Pick Tennessee Products (https://www.lynchburgcakeandcandy.com/)",
       "logo": "assets/logos/lynchburg-cake-and-candy-company.png"
+    },
+    {
+      "name": "Tanners Historic Cafe",
+      "category": "Restaurant",
+      "city": "Wartburg",
+      "county": "Morgan",
+      "address": "205 N Kingston St, Wartburg, TN 37887",
+      "phone": "(423) 346-2233",
+      "website": "https://www.tannershistoriccafe.com/",
+      "hours": "Wed-Thu and Sun 11 am-9 pm, Fri-Sat 11 am-10 pm",
+      "description": "This independently operated Wartburg cafe serves burgers, fried chicken, wings and ice cream in a restored building with a vintage soda fountain.",
+      "claimed": false,
+      "source": "Business website and Morgan County Tourism Alliance (https://www.tannershistoriccafe.com/)",
+      "logo": "assets/logos/tanners-historic-cafe.png"
     }
   ]
 }

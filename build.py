@@ -247,14 +247,14 @@ def header(prefix, title, description=""):
 <meta property="og:title" content="{esc(title)}">
 <meta property="og:description" content="{desc}">
 <meta property="og:url" content="https://keepitlocaltn.com/">
-<meta property="og:image" content="https://keepitlocaltn.com/assets/og-image.png">
+<meta property="og:image" content="https://keepitlocaltn.com/assets/og-image-v2.png">
 <meta property="og:image:type" content="image/png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="{esc(title)}">
 <meta name="twitter:description" content="{desc}">
-<meta name="twitter:image" content="https://keepitlocaltn.com/assets/og-image.png">
+<meta name="twitter:image" content="https://keepitlocaltn.com/assets/og-image-v2.png">
 <link rel="icon" type="image/png" sizes="512x512" href="{prefix}assets/kilt-icon-512.png">
 <link rel="icon" type="image/png" sizes="32x32" href="{prefix}assets/favicon-32.png">
 <link rel="apple-touch-icon" sizes="180x180" href="{prefix}assets/apple-touch-icon.png">

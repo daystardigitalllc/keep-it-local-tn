@@ -5178,6 +5178,19 @@
    "description": "This locally owned downtown Erwin cafe serves coffee made with locally roasted beans, along with pastries, sandwiches and wraps.",
    "claimed": false,
    "source": "Business website and Visit Unicoi County (https://www.steelrailscoffeehouse.com/)"
+  },
+  {
+   "name": "The Taste of Dandridge",
+   "category": "Restaurant",
+   "city": "Dandridge",
+   "county": "Jefferson",
+   "address": "540 Patriot Dr, Dandridge, TN 37725",
+   "phone": "(865) 940-1555",
+   "website": "https://anewtasteofdandridge.com/",
+   "hours": "Mon-Thu 11 am-7:45 pm, Fri-Sat 11 am-8:45 pm",
+   "description": "This family-owned Dandridge restaurant serves hand-cut steaks, hickory-smoked barbecue and Southern sides.",
+   "claimed": false,
+   "source": "Business website and Discover Jefferson County (https://anewtasteofdandridge.com/)"
   }
  ]
 }

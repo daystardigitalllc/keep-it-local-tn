@@ -4944,6 +4944,20 @@
    "claimed": false,
    "source": "Business website, Warren County Chamber and Main Street McMinnville (https://collinsriverbbq.com/)",
    "logo": "assets/logos/collins-river-bbq-cafe.png"
+  },
+  {
+   "name": "Ebel's Tavern",
+   "category": "Restaurant",
+   "city": "Carthage",
+   "county": "Smith",
+   "address": "104 3rd Ave E, Carthage, TN 37030",
+   "phone": "(615) 588-1888",
+   "website": "https://www.ebelstavern.com/",
+   "hours": "Sun-Thu 11 am-9 pm, Fri-Sat 11 am-9:30 pm",
+   "description": "This family-owned Carthage tavern serves steaks, seafood and Cajun dishes in the historic Courier building.",
+   "claimed": false,
+   "source": "Business website, Smith County Insider and Tennessee Crossroads (https://www.ebelstavern.com/contact-us)",
+   "logo": "assets/logos/ebel-s-tavern.png"
   }
  ]
 }

@@ -4426,6 +4426,33 @@
    "description": "This family-owned Petersburg diner serves Southern breakfast, burgers and rotating lunch specials.",
    "claimed": false,
    "source": "Tennessee River Valley Geotourism, NewsChannel 5 and Restaurantji (https://tennesseerivervalleygeotourism.org/entries/paislees-place/b28afff0-9cc2-4909-9b48-aa3eb2da8827)"
+  },
+  {
+   "name": "Crumbs Bakery & Cafe",
+   "category": "Bakery",
+   "city": "Lewisburg",
+   "county": "Marshall",
+   "address": "207 W Commerce St, Lewisburg, TN 37091",
+   "phone": "(931) 675-0272",
+   "website": "",
+   "hours": "Wed and Sun 10:30 am-4 pm, Thu-Sat 10:30 am-8 pm",
+   "description": "This locally owned bakery and cafe sells sourdough bread, sweets, sandwiches and scratch-made pizza.",
+   "claimed": false,
+   "source": "City of Lewisburg, vendor profile and Restaurantji (https://www.restaurantji.com/tn/lewisburg/crumbs-bakery-and-cafe-/)",
+   "logo": "assets/logos/crumbs-bakery-cafe.png"
+  },
+  {
+   "name": "Hamlin & Bolling Furniture Co",
+   "category": "Furniture Store",
+   "city": "Lewisburg",
+   "county": "Marshall",
+   "address": "124 W Church St, Lewisburg, TN 37091",
+   "phone": "(931) 359-2386",
+   "website": "",
+   "hours": "",
+   "description": "This third-generation furniture store sells home furnishings on the historic Lewisburg square.",
+   "claimed": false,
+   "source": "City of Lewisburg and Better Business Bureau (https://www.bbb.org/us/tn/lewisburg/profile/furniture-stores/hamlin-bolling-furniture-co-0573-37095216)"
   }
  ]
 }

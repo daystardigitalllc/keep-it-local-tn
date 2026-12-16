@@ -4972,6 +4972,20 @@
    "claimed": false,
    "source": "Business website and Visit Cleveland visitor guide (https://www.bonlifecoffee.com/contact)",
    "logo": "assets/logos/bonlife-coffee.webp"
+  },
+  {
+   "name": "Lost State Distilling",
+   "category": "Distillery",
+   "city": "Bristol",
+   "county": "Sullivan",
+   "address": "200 State St, Bristol, TN 37620",
+   "phone": "(423) 797-4432",
+   "website": "https://loststatedistilling.com/",
+   "hours": "Wed-Sat noon-5 pm",
+   "description": "This family-owned Bristol distillery makes small-batch spirits and has a tasting room and gift shop.",
+   "claimed": false,
+   "source": "Business website and Explore Bristol visitor guide (https://loststatedistilling.com/)",
+   "logo": "assets/logos/lost-state-distilling.png"
   }
  ]
 }

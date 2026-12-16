@@ -109,6 +109,8 @@ var CLAIMS_EMAIL = "claims@keepitlocaltn.com"; /* claims inbox on the site domai
     fetch(prefix + "search-index.json")
       .then(function (r) { return r.json(); })
       .then(function (data) {
+        /* Owner-verified listings first; sort is stable otherwise. */
+        data.sort(function (a, b) { return (b.claimed ? 1 : 0) - (a.claimed ? 1 : 0); });
         index = data;
         var seen = {};
         data.forEach(function (b) { seen[b.category] = true; });
@@ -129,6 +131,54 @@ var CLAIMS_EMAIL = "claims@keepitlocaltn.com"; /* claims inbox on the site domai
         results.scrollIntoView({ behavior: "smooth", block: "nearest" });
       });
     });
+  }
+
+  /* ---------- Listings near the visitor (home page) ----------
+     Cloudflare gives an approximate location from the visitor's connection
+     (functions/api/near.js), so there is no permission prompt. Outside
+     Tennessee, or if anything fails, the built-in Lebanon row stays.
+     Preview any town with ?city=Gallatin */
+  var nearList = document.getElementById("near-list");
+  var nearTitle = document.getElementById("near-title");
+  if (nearList && nearTitle) {
+    var asked = new URLSearchParams(window.location.search).get("city");
+    var where = asked ? Promise.resolve(null) : fetch("api/near").then(function (r) {
+      return r.ok ? r.json() : Promise.reject();
+    });
+    where.then(function (loc) {
+      if (!asked && (!loc || loc.region !== "TN" || !isFinite(loc.lat) || !isFinite(loc.lng))) return;
+      return fetch("nearby.json").then(function (r) { return r.json(); }).then(function (data) {
+        var names = Object.keys(data.cities);
+        var wanted = String(asked || loc.city || "").toLowerCase();
+        var city = names.filter(function (n) { return n.toLowerCase() === wanted; })[0];
+        var at = asked ? (city && data.cities[city]) : [loc.lat, loc.lng];
+        if (!at) return;
+        function miles(n) {
+          var c = data.cities[n];
+          if (!c) return 1e6;
+          var y = (c[0] - at[0]) * 69, x = (c[1] - at[1]) * 56;
+          return Math.sqrt(x * x + y * y);
+        }
+        var nearest = names.slice().sort(function (a, b) { return miles(a) - miles(b); })[0];
+        var home = city || nearest;
+        var county = data.businesses.filter(function (b) { return b.city === home; })[0].county;
+        function tier(b) { return b.city === city ? 0 : b.county === county ? 1 : 2; }
+        var picks = data.businesses.slice().sort(function (a, b) {
+          return (tier(a) - tier(b)) ||
+            (tier(a) === 2 ? miles(a.city) - miles(b.city) : 0) ||
+            (b.claimed - a.claimed) || (b.service - a.service) ||
+            (miles(a.city) - miles(b.city));
+        }).slice(0, 12);
+        picks.sort(function (a, b) { return b.claimed - a.claimed; });
+        var inCity = data.businesses.filter(function (b) { return b.city === city; }).length;
+        var inCounty = data.businesses.filter(function (b) { return b.county === county; }).length;
+        var place = asked ? city : (loc.city || nearest);
+        nearTitle.textContent = inCity >= 4 ? "Recommended in " + city
+          : inCounty >= 4 && miles(home) < 15 ? "Recommended in " + county + " County"
+          : "Recommended near " + place;
+        nearList.innerHTML = picks.map(function (b) { return b.html; }).join("");
+      });
+    }).catch(function () { /* keep the default row */ });
   }
 
   /* ---------- Forms (claim + add your business) ---------- */

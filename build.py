@@ -330,7 +330,7 @@ def footer(prefix):
     </div>
   </div>
 </footer>
-<script src="{prefix}assets/app.js?v=20261215-6"></script>
+<script src="{prefix}assets/app.js?v=20261216-2"></script>
 </body>
 </html>
 """
@@ -552,6 +552,29 @@ def county_page(county, businesses):
     )
 
 
+def verified_first(items):
+    """Owner-verified listings first; otherwise keep the order given."""
+    return sorted(items, key=lambda b: not b.get("claimed"))
+
+
+def nearby_index(businesses):
+    """dist/nearby.json: what the homepage needs to swap its first row
+    for listings near the visitor (see assets/app.js)."""
+    coords = city_coords()
+    items = [{
+        "city": b["city"],
+        "county": b.get("county") or "Wilson",
+        "claimed": bool(b.get("claimed")),
+        "service": b["category"] in CAT_COLORS,
+        "html": business_card(b, ""),
+    } for b in businesses]
+    used = {b["city"] for b in businesses}
+    return {
+        "cities": {c: list(ll) for c, ll in coords.items() if c in used},
+        "businesses": items,
+    }
+
+
 def home_page(businesses):
     prefix = rel_prefix(0)
     cat_cards = []
@@ -580,7 +603,9 @@ def home_page(businesses):
         )
     county_counts = Counter((b.get("county") or "Wilson") for b in businesses)
     county_map = state_map_svg(county_counts)
-    showcase = businesses[:12]
+    showcase = verified_first(
+        [b for b in businesses if b["city"] == "Lebanon" and b["category"] in CAT_COLORS]
+    )[:12]
     showcase_html = "\n".join(business_card(b, prefix) for b in showcase)
     short_labels = {"Landscaping and Lawn Care": "Lawn Care", "Cleaning Services": "Cleaning"}
     top_cats = [c for c, _ in Counter(b["category"] for b in businesses).most_common(6)]
@@ -593,7 +618,7 @@ def home_page(businesses):
     home_icon = icon("home")
     users_icon = icon("users")
     tag_icon = icon("tag")
-    featured = businesses[12:18]
+    featured = verified_first(businesses)[:6]
     featured_html = "\n".join(business_card(b, prefix) for b in featured)
     return (
         header(prefix, f"{SITE_NAME} - {TAGLINE}")
@@ -636,8 +661,8 @@ def home_page(businesses):
 <main class="home">
   <section class="section">
     <div class="wrap">
-      <h2 class="section-title">Lebanon home services</h2>
-      <div class="scroller">
+      <h2 class="section-title" id="near-title">Lebanon home services</h2>
+      <div class="scroller" id="near-list">
 {showcase_html}
       </div>
     </div>
@@ -705,7 +730,7 @@ def home_page(businesses):
 
 def category_page(cat, businesses):
     prefix = rel_prefix(2)
-    in_cat = [b for b in businesses if b["category"] == cat]
+    in_cat = verified_first(b for b in businesses if b["category"] == cat)
     if in_cat:
         listing = '<div class="grid">\n' + "\n".join(
             business_card(b, prefix) for b in in_cat
@@ -804,7 +829,7 @@ def towns_page(businesses):
 
 def city_page(city, businesses):
     prefix = rel_prefix(2)
-    in_city = [b for b in businesses if b["city"] == city]
+    in_city = verified_first(b for b in businesses if b["city"] == city)
     if in_city:
         listing = '<div class="grid">\n' + "\n".join(
             business_card(b, prefix) for b in in_city
@@ -1181,9 +1206,13 @@ def main():
             "zip": (re.search(r"\b(\d{5})\b", b.get("address") or "") or [None, None])[1],
             "description": b["description"],
             "slug": b["slug"],
+            "claimed": bool(b.get("claimed")),
         }
         for b in businesses
     ]
+    (DIST / "nearby.json").write_text(
+        json.dumps(nearby_index(businesses), separators=(",", ":")), encoding="utf-8"
+    )
     (DIST / "search-index.json").write_text(
         json.dumps(index, indent=2), encoding="utf-8"
     )

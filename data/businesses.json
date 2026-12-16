@@ -6130,6 +6130,20 @@
       "claimed": false,
       "source": "Business website and public business page (https://www.pioneerbuildingsupply.com/)",
       "logo": "assets/logos/pioneer-building-supply.png"
+    },
+    {
+      "name": "RoKaBilly Coffee",
+      "category": "Coffee Shop",
+      "city": "Carthage",
+      "county": "Smith",
+      "address": "310 N Main St, Carthage, TN 37030",
+      "phone": "(615) 709-2654",
+      "website": "https://www.rokabillycoffee.com/",
+      "hours": "Mon-Fri 6 am-4 pm, Sat 8 am-2 pm",
+      "description": "This mother-and-daughter-owned coffee shop in downtown Carthage serves espresso drinks, pastries and savory snacks.",
+      "claimed": false,
+      "source": "Business website, Smith County Chamber and Smith County Insider (https://business.smithcountychamber.org/list/member/rokabilly-coffee-363)",
+      "logo": "assets/logos/rokabilly-coffee.png"
     }
   ]
 }

@@ -6239,6 +6239,20 @@
       "description": "This family-owned Tellico Plains bakery makes artisan bread and pastries and serves sandwiches and pizza.",
       "claimed": false,
       "source": "Business website, Discover Tellico and Yellow Pages (https://tellico-grains-bakery.com/)"
+    },
+    {
+      "name": "Dunlap Mercantile",
+      "category": "Gift Shop",
+      "city": "Dunlap",
+      "county": "Sequatchie",
+      "address": "15664 Rankin Ave, Dunlap, TN 37327",
+      "phone": "(423) 949-2552",
+      "website": "https://www.dunlapmercantile.com/",
+      "hours": "",
+      "description": "This independent downtown Dunlap shop sells gifts, clothing and accessories in a restored historic mercantile building.",
+      "claimed": false,
+      "source": "Business website and Sequatchie Valley Scenic Byway (https://www.dunlapmercantile.com/about)",
+      "logo": "assets/logos/dunlap-mercantile.webp"
     }
   ]
 }

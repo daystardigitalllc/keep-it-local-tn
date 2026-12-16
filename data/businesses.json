@@ -4713,6 +4713,19 @@
    "description": "This locally owned downtown coffee shop serves espresso drinks, pastries and sandwiches.",
    "claimed": false,
    "source": "Downtown Huntingdon and Restaurantji (https://www.restaurantji.com/tn/huntingdon/the-1822-coffee-co-/)"
+  },
+  {
+   "name": "Main & Monroe",
+   "category": "Restaurant",
+   "city": "Lexington",
+   "county": "Henderson",
+   "address": "40 S Main St, Lexington, TN 38351",
+   "phone": "(731) 249-5665",
+   "website": "https://mainmonroelex.com/",
+   "hours": "",
+   "description": "This locally owned restaurant in downtown Lexington serves meals and hosts live acoustic performances.",
+   "claimed": false,
+   "source": "Business website and Henderson County Chamber of Commerce (https://mainmonroelex.com/)"
   }
  ]
 }

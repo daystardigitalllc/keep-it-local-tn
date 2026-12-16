@@ -5582,6 +5582,20 @@
       "description": "This independently run Decatur diner serves breakfast and home-style meals, including burgers and meatloaf.",
       "claimed": false,
       "source": "Restaurantji and Tripadvisor (https://www.restaurantji.com/tn/decatur/decatur-family-diner-/)"
+    },
+    {
+      "name": "Lynchburg Cake and Candy Company",
+      "category": "Bakery",
+      "city": "Lynchburg",
+      "county": "Moore",
+      "address": "134 Cashion Rd, Lynchburg, TN 37352",
+      "phone": "(931) 759-7441",
+      "website": "https://www.lynchburgcakeandcandy.com/",
+      "hours": "Mon-Fri 9 am-5 pm, Sat 9 am-2 pm",
+      "description": "This family-owned Lynchburg confectioner makes whiskey cake, chocolate whiskey candies and praline pecans.",
+      "claimed": false,
+      "source": "Business website and Tennessee Department of Agriculture Pick Tennessee Products (https://www.lynchburgcakeandcandy.com/)",
+      "logo": "assets/logos/lynchburg-cake-and-candy-company.png"
     }
   ]
 }

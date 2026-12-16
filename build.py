@@ -51,6 +51,9 @@ CITIES = [
 # them for its Explore and Towns link columns.
 PAGE_CATS = list(CATEGORIES)
 PAGE_CITIES = list(CITIES)
+# Listing count per city, filled in by main(); the footer shows only
+# the biggest towns so it stays the same height as towns are added.
+CITY_COUNTS = {}
 
 # County map rollout. Boundary paths live in data/tn_counties.json
 # (US Census Bureau TIGER/Line boundaries via us-atlas counties-10m;
@@ -278,9 +281,15 @@ def footer(prefix):
         f'          <li><a href="{prefix}category/{slugify(c)}/">{esc(c)}</a></li>'
         for c in PAGE_CATS[:5]
     )
+    top_towns = sorted(
+        PAGE_CITIES, key=lambda c: (-CITY_COUNTS.get(c, 0), c)
+    )[:8]
     towns = "\n".join(
         f'          <li><a href="{prefix}city/{slugify(c)}/">{esc(c)}</a></li>'
-        for c in PAGE_CITIES
+        for c in top_towns
+    )
+    towns += (
+        f'\n          <li><a href="{prefix}towns/">See all towns</a></li>'
     )
     return f"""
 <footer class="site-footer">
@@ -736,6 +745,43 @@ def categories_page(businesses):
     )
 
 
+def towns_page(businesses):
+    prefix = rel_prefix(1)
+    present = Counter(b["city"] for b in businesses)
+
+    def label(city):
+        n = present.get(city, 0)
+        if n:
+            return f'{n} listing{"s" if n != 1 else ""} · {esc(CITY_COUNTY.get(city, "Wilson"))} County'
+        return f'Listings coming soon · {esc(CITY_COUNTY.get(city, "Wilson"))} County'
+
+    rows = "\n".join(
+        f'      <li><a href="{prefix}city/{slugify(city)}/">'
+        f'<span>{esc(city)}</span>'
+        f'<span class="count">{label(city)}</span></a></li>'
+        for city in sorted(PAGE_CITIES)
+    )
+    return (
+        header(prefix, f"All towns - {SITE_NAME}",
+               "Every town with locally owned businesses listed on Keep It Local TN, A to Z.")
+        + f"""
+<main>
+  <div class="wrap">
+    <p class="crumb"><a href="{prefix}">Home</a> / Towns</p>
+    <div class="page-head">
+      <h1>All towns</h1>
+      <p>Every town in the directory, A to Z. We are adding new towns county by county across Tennessee.</p>
+    </div>
+    <ul class="cat-index">
+{rows}
+    </ul>
+  </div>
+</main>
+"""
+        + footer(prefix)
+    )
+
+
 def city_page(city, businesses):
     prefix = rel_prefix(2)
     in_city = [b for b in businesses if b["city"] == city]
@@ -1013,9 +1059,10 @@ def main():
     for b in businesses:
         if b["city"] not in cities:
             cities.append(b["city"])
-    global PAGE_CATS, PAGE_CITIES, FORM_CATS, LIVE_COUNTIES, CITY_COUNTY
+    global PAGE_CATS, PAGE_CITIES, FORM_CATS, LIVE_COUNTIES, CITY_COUNTY, CITY_COUNTS
     PAGE_CATS = cats
     PAGE_CITIES = cities
+    CITY_COUNTS = dict(Counter(b["city"] for b in businesses))
     FORM_CATS = sorted({b["category"] for b in businesses} - {"Web Design"})
 
     # Live counties: every county with at least one business (and a
@@ -1039,6 +1086,9 @@ def main():
 
     # All-categories index.
     write_page(DIST / "categories" / "index.html", categories_page(businesses))
+
+    # All-towns index.
+    write_page(DIST / "towns" / "index.html", towns_page(businesses))
 
     # Category pages.
     for cat in cats:
@@ -1086,7 +1136,7 @@ def main():
         f"User-agent: *\nAllow: /\nSitemap: https://{DOMAIN}/sitemap.xml\n",
         encoding="utf-8",
     )
-    urls = ["/", "/categories/", "/claim/", "/add-your-business/"]
+    urls = ["/", "/categories/", "/towns/", "/claim/", "/add-your-business/"]
     urls += [f"/category/{slugify(c)}/" for c in cats]
     urls += [f"/city/{slugify(c)}/" for c in cities]
     urls += [f"/county/{slugify(c)}/" for c in LIVE_COUNTIES]

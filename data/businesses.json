@@ -4875,6 +4875,20 @@
    "claimed": false,
    "source": "Business website and The Chattanooga Pulse (https://thebookandcover.com/)",
    "logo": "assets/logos/the-book-cover.png"
+  },
+  {
+   "name": "Dutch Maid Bakery",
+   "category": "Bakery",
+   "city": "Tracy City",
+   "county": "Grundy",
+   "address": "109 Main St, Tracy City, TN 37387",
+   "phone": "(931) 592-3171",
+   "website": "https://www.dutchmaid.net/",
+   "hours": "Bakery Mon-Sat 9 am-4 pm, Dec Sun 10 am-2 pm",
+   "description": "This family-run bakery has operated in Tracy City since 1902. Its cafe serves scratch-made breakfast and lunch.",
+   "claimed": false,
+   "source": "Business website and Tennessee Department of Agriculture Pick Tennessee Products (https://www.dutchmaid.net/)",
+   "logo": "assets/logos/dutch-maid-bakery.webp"
   }
  ]
 }

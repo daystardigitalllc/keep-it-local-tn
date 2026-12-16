@@ -6253,6 +6253,20 @@
       "claimed": false,
       "source": "Business website and Sequatchie Valley Scenic Byway (https://www.dunlapmercantile.com/about)",
       "logo": "assets/logos/dunlap-mercantile.webp"
+    },
+    {
+      "name": "Grinder House Coffee Shop",
+      "category": "Coffee Shop",
+      "city": "Crossville",
+      "county": "Cumberland",
+      "address": "73 N Main St, Crossville, TN 38555",
+      "phone": "(931) 707-0440",
+      "website": "https://www.grinderhousecoffeeshop.com/",
+      "hours": "Mon-Fri 7 am-3 pm, Sat 8 am-3 pm",
+      "description": "This locally owned downtown Crossville cafe serves espresso, breakfast and lunch and hosts live music.",
+      "claimed": false,
+      "source": "Business website, City of Crossville and Tennessee Hospitality and Tourism Association (https://www.grinderhousecoffeeshop.com/)",
+      "logo": "assets/logos/grinder-house-coffee-shop.webp"
     }
   ]
 }

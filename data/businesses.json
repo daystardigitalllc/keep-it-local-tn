@@ -4141,6 +4141,20 @@
    "claimed": false,
    "source": "Business website and Franklin Business Directory (https://www.landmarkbooksellers.com/)",
    "logo": "assets/logos/landmark-booksellers.png"
+  },
+  {
+   "name": "Southern Diamond Jewelers",
+   "category": "Jewelry Store",
+   "city": "Murfreesboro",
+   "county": "Rutherford",
+   "address": "5241 Veterans Pkwy Ste C9, Murfreesboro, TN 37128",
+   "phone": "(629) 280-4484",
+   "website": "https://www.southerndiamondjewelers.com/",
+   "hours": "",
+   "description": "This locally owned jewelry studio makes custom pieces and sells fine jewelry.",
+   "claimed": false,
+   "source": "Business website and Only in Murfreesboro (https://www.southerndiamondjewelers.com/pages/contact)",
+   "logo": "assets/logos/southern-diamond-jewelers.png"
   }
  ]
 }

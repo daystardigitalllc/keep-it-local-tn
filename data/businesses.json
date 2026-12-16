@@ -6020,6 +6020,19 @@
       "description": "This family-run Parsons flower shop makes arrangements for gifts and events.",
       "claimed": false,
       "source": "Decatur County Chamber of Commerce, City of Parsons and Birdeye (https://decaturcountytennessee.org/member-list/)"
+    },
+    {
+      "name": "Sweet Peas Florist",
+      "category": "Florist",
+      "city": "Dyersburg",
+      "county": "Dyer",
+      "address": "1691 US Hwy 51 Byp, Dyersburg, TN 38024",
+      "phone": "(731) 285-0052",
+      "website": "",
+      "hours": "Mon-Fri 9 am-5 pm, Sat 10 am-2 pm",
+      "description": "This independent Dyersburg florist makes arrangements for weddings, gifts and other occasions.",
+      "claimed": false,
+      "source": "Dyersburg and Dyer County Chamber, Dyer Local and LocalFlowerShop (https://dyerlocal.com/dyersburg/sweet-peas-florist)"
     }
   ]
 }

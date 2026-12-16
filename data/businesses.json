@@ -4902,6 +4902,20 @@
    "description": "This locally owned Maryville bookstore sells used books and has a cafe serving weekday lunches and Saturday brunch.",
    "claimed": false,
    "source": "Business website and Blount County tourism directory (https://southlandbooksandcafe.com/contact)"
+  },
+  {
+   "name": "Soul Craft Coffee",
+   "category": "Coffee Shop",
+   "city": "Cookeville",
+   "county": "Putnam",
+   "address": "43 W Broad St, Cookeville, TN 38501",
+   "phone": "(931) 854-0017",
+   "website": "https://www.soulcraftcoffee.com/",
+   "hours": "Mon-Fri 7 am-5 pm, Sat 8 am-5 pm",
+   "description": "This independently owned Cookeville coffee shop serves espresso drinks and pastries at its downtown cafe.",
+   "claimed": false,
+   "source": "Business website and Upper Cumberland Tourism Association guide (https://www.soulcraftcoffee.com/)",
+   "logo": "assets/logos/soul-craft-coffee.webp"
   }
  ]
 }

@@ -5473,6 +5473,20 @@
       "description": "This independent Bolivar cafe serves scratch-made biscuits, breakfast, lunch and Southern sides.",
       "claimed": false,
       "source": "Local business registration and restaurant directory (https://www.restaurantji.com/tn/bolivar/biscuitry-/)"
+    },
+    {
+      "name": "The Woodshed Restaurant",
+      "category": "Restaurant",
+      "city": "Newport",
+      "county": "Cocke",
+      "address": "2593 Cosby Hwy, Newport, TN 37821",
+      "phone": "(423) 532-7297",
+      "website": "https://www.woodshedtn.com/index.html",
+      "hours": "Thu 4-9 pm, Fri-Sat 11 am-9 pm",
+      "description": "This family-run Newport restaurant serves steaks, barbecue and other American dishes and offers event catering.",
+      "claimed": false,
+      "source": "Business website and Visit Cocke County (https://www.woodshedtn.com/index.html)",
+      "logo": "assets/logos/the-woodshed-restaurant.png"
     }
   ]
 }

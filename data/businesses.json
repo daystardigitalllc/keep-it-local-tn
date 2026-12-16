@@ -5939,6 +5939,20 @@
       "description": "This independent downtown Clarksville bookshop sells new and used books, accepts book trades and hosts reading and writing groups.",
       "claimed": false,
       "source": "Business website, Better Business Bureau and Loc8NearMe (https://localcomic.shop/regions/clarksville/hudubam-booktraders)"
+    },
+    {
+      "name": "Vuocolo's Italian Restaurant and Wine Bar",
+      "category": "Italian Restaurant",
+      "city": "Ashland City",
+      "county": "Cheatham",
+      "address": "189 Monroe Pl Ste 114, Ashland City, TN 37015",
+      "phone": "(615) 792-7447",
+      "website": "",
+      "hours": "Tue-Sat 4-9 pm",
+      "description": "This family-owned Ashland City restaurant serves Italian dishes, including house-made pastas and pizza.",
+      "claimed": false,
+      "source": "Discover Cheatham, business Facebook posts and Tripadvisor (https://www.foodyas.com/US/Ashland-City/10150141310515217/Vuocolo%27s-Italian-Restaurant-and-Wine-Bar.)",
+      "logo": "assets/logos/vuocolo-s-italian-restaurant-and-wine-bar.png"
     }
   ]
 }

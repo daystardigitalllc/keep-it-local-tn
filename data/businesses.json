@@ -5832,6 +5832,19 @@
       "description": "This independently owned restaurant on the Lawrenceburg square serves food and drinks and hosts live entertainment.",
       "claimed": false,
       "source": "Business website, Lawrence County Chamber of Commerce and City of Lawrenceburg (https://members.lawcotn.com/directory/Details/nosh-sports-1859804)"
+    },
+    {
+      "name": "Junkyard Dog Steakhouse",
+      "category": "Restaurant",
+      "city": "Hohenwald",
+      "county": "Lewis",
+      "address": "18 N Maple St, Hohenwald, TN 38462",
+      "phone": "(931) 796-0041",
+      "website": "",
+      "hours": "",
+      "description": "This independently owned downtown Hohenwald restaurant serves steaks, burgers and other American dishes.",
+      "claimed": false,
+      "source": "Hohenwald and Lewis County Chamber, Natchez Trace Travel and Restaurantji (https://www.natcheztracetravel.com/natchez-trace-tennessee/hohenwald-summertown-tn/hohenwald-tennessee/2975-junkyarddogsteakhouse.html)"
     }
   ]
 }

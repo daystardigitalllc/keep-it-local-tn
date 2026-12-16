@@ -5967,6 +5967,19 @@
       "claimed": false,
       "source": "Business website, Carroll County Tourism and Huntingdon Historical Society (https://www.courttheatretn.com/)",
       "logo": "assets/logos/court-theatre.png"
+    },
+    {
+      "name": "Lexington Florist",
+      "category": "Florist",
+      "city": "Lexington",
+      "county": "Henderson",
+      "address": "308 W Church St, Lexington, TN 38351",
+      "phone": "(731) 968-2826",
+      "website": "https://www.lexingtontnflorist.com/",
+      "hours": "Mon-Fri 9 am-5 pm, Sat 9 am-noon",
+      "description": "This locally operated flower shop makes floral arrangements and provides local delivery in Lexington.",
+      "claimed": false,
+      "source": "Business website and Small Town Pages (https://www.lexingtontnflorist.com/contact_us.php)"
     }
   ]
 }

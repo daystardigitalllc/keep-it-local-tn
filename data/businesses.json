@@ -4331,6 +4331,34 @@
    "description": "This independently owned downtown restaurant serves steaks, burgers and seafood and stocks drinks from regional producers.",
    "claimed": false,
    "source": "Business website, Restaurantji and Tennessee River Valley Geotourism (https://tennesseerivervalleygeotourism.org/entries/one22west/d23c23b6-d0d6-4050-b1b8-31c87641ee53)"
+  },
+  {
+   "name": "Walnut Hill Coffee Co.",
+   "category": "Coffee Shop",
+   "city": "Winchester",
+   "county": "Franklin",
+   "address": "100 1st Ave NW, Winchester, TN 37398",
+   "phone": "(931) 313-5472",
+   "website": "https://www.walnuthillcoffeeco.com/",
+   "hours": "Mon-Sat 7 am-3 pm (kitchen closes at 2 pm)",
+   "description": "This family-owned coffee shop serves breakfast, lunch, baked goods and drinks made with house syrups.",
+   "claimed": false,
+   "source": "Business website and Restaurantji (https://www.walnuthillcoffeeco.com/)",
+   "logo": "assets/logos/walnut-hill-coffee-co.png"
+  },
+  {
+   "name": "Filo's Tavern",
+   "category": "Restaurant",
+   "city": "Winchester",
+   "county": "Franklin",
+   "address": "115 1st Ave NE, Winchester, TN 37398",
+   "phone": "(931) 915-8287",
+   "website": "https://www.filostavern.com/",
+   "hours": "Tue-Sat 11 am-9 pm",
+   "description": "This downtown Winchester restaurant serves steaks, seafood and other dishes from its scratch kitchen.",
+   "claimed": false,
+   "source": "Business website, Franklin County Chamber of Commerce and Winchester Downtown (https://www.filostavern.com/location)",
+   "logo": "assets/logos/filo-s-tavern.png"
   }
  ]
 }

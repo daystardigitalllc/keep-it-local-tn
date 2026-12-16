@@ -6281,6 +6281,20 @@
       "claimed": false,
       "source": "Business website and City of Pikeville (https://www.thebutterdishtn.com/contact)",
       "logo": "assets/logos/the-butter-dish.png"
+    },
+    {
+      "name": "Screen Door Kitchen",
+      "category": "Restaurant",
+      "city": "Dayton",
+      "county": "Rhea",
+      "address": "449 Delaware Ave, Dayton, TN 37321",
+      "phone": "(423) 428-9493",
+      "website": "https://screendoorkitchen.com/",
+      "hours": "Tue-Thu 11 am-8:30 pm, Fri-Sat 11 am-9 pm, Sun 10 am-2 pm",
+      "description": "This family-owned Dayton restaurant serves scratch-made lunches, dinners and Sunday brunch.",
+      "claimed": false,
+      "source": "Business website and MainStreet Dayton (https://screendoorkitchen.com/)",
+      "logo": "assets/logos/screen-door-kitchen.png"
     }
   ]
 }

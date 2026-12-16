@@ -5528,6 +5528,19 @@
       "claimed": false,
       "source": "Business website and public business page (https://www.shebrewscoffeetn.com/)",
       "logo": "assets/logos/shebrews-coffee.png"
+    },
+    {
+      "name": "Alessandro's Italian Artisan Bakery",
+      "category": "Bakery",
+      "city": "South Pittsburg",
+      "county": "Marion",
+      "address": "231 S Cedar Ave, South Pittsburg, TN 37380",
+      "phone": "",
+      "website": "",
+      "hours": "",
+      "description": "This family-run South Pittsburg bakery makes Italian pastries, including cannoli, biscotti and tiramisu.",
+      "claimed": false,
+      "source": "Restaurantji and Take Me to TN owner profile (https://www.restaurantji.com/tn/south-pittsburg/alessandros-italian-artisan-bakery-/)"
     }
   ]
 }

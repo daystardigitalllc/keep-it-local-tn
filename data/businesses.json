@@ -5231,6 +5231,20 @@
    "description": "This family-run Sparta cafe roasts its own coffee and serves pastries, breakfast, lunch and gelato.",
    "claimed": false,
    "source": "Local Coffee Shops and Upper Cumberland Tourism Association (https://findlocalcoffeeshops.com/tennessee/sparta/store/the-coffee-collective/)"
+  },
+  {
+   "name": "Old Town Grill",
+   "category": "Restaurant",
+   "city": "Celina",
+   "county": "Clay",
+   "address": "120 Livingston Hwy, Celina, TN 38551",
+   "phone": "(931) 243-4830",
+   "website": "",
+   "hours": "Tue-Thu 11 am-9 pm, Fri-Sat 11 am-10 pm, Sun noon-8 pm",
+   "description": "This locally owned restaurant in Celina serves pizza, burgers, wings and other casual meals.",
+   "claimed": false,
+   "source": "Clay County Partnership Chamber of Commerce and Restaurantji (https://dalehollowtennessee.com/project/old-town-grill/)",
+   "logo": "assets/logos/old-town-grill.jpg"
   }
  ]
 }

@@ -4480,6 +4480,19 @@
    "description": "This family-run country store serves burgers and fried pies and stocks groceries and antiques.",
    "claimed": false,
    "source": "Tennessee Home and Farm and Experience Tennessee (https://tnhomeandfarm.com/food/old-delina-country-stores-charm-keeps-folks-coming-back-for-more/)"
+  },
+  {
+   "name": "Hickory House Restaurant",
+   "category": "Barbecue Restaurant",
+   "city": "Pulaski",
+   "county": "Giles",
+   "address": "330 S Patterson St, Pulaski, TN 38478",
+   "phone": "(931) 363-0231",
+   "website": "https://www.hickoryhousepulaski.com/",
+   "hours": "Tue-Thu 11 am-8 pm, Fri-Sat 11 am-9 pm, Sun 11 am-2:30 pm",
+   "description": "This locally owned Pulaski restaurant serves barbecue, hand-cut steaks and Southern sides.",
+   "claimed": false,
+   "source": "Business website and Giles County Chamber of Commerce (https://www.hickoryhousepulaski.com/)"
   }
  ]
 }

@@ -4086,6 +4086,33 @@
    "description": "This locally owned music store sells and repairs instruments and offers music lessons.",
    "claimed": false,
    "source": "Business website and Main Street Murfreesboro (https://www.mainstreetmurfreesboro.org/connections/85425-concert-musical-supply)"
+  },
+  {
+   "name": "De Mi Campo Restaurant",
+   "category": "Restaurant",
+   "city": "La Vergne",
+   "county": "Rutherford",
+   "address": "400B Old Nashville Hwy, La Vergne, TN 37086",
+   "phone": "(615) 641-2600",
+   "website": "https://orderdemicamporestaurantllc.com/",
+   "hours": "",
+   "description": "This family-owned La Vergne restaurant serves Puerto Rican dishes including mofongo, pernil and empanadillas.",
+   "claimed": false,
+   "source": "Business website and Better Business Bureau (https://orderdemicamporestaurantllc.com/location.php)",
+   "logo": "assets/logos/de-mi-campo-restaurant.jpg"
+  },
+  {
+   "name": "Bibles & Coffee Cafe",
+   "category": "Coffee Shop",
+   "city": "Murfreesboro",
+   "county": "Rutherford",
+   "address": "214 W Main St, Murfreesboro, TN 37130",
+   "phone": "(615) 624-7153",
+   "website": "https://biblesandcoffeecafe.com/",
+   "hours": "Mon-Sat 8 am-5 pm",
+   "description": "This family-owned cafe serves coffee and pastries and sells Bibles and gifts in downtown Murfreesboro.",
+   "claimed": false,
+   "source": "Business website and Rutherford County tourism (https://visitrutherfordtn.com/vendor/bibles-and-coffee3399/)"
   }
  ]
 }

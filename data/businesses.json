@@ -5352,6 +5352,20 @@
       "claimed": false,
       "source": "Business website and Southwest Tennessee Tourism Association (https://bessoscoffee.com/)",
       "logo": "assets/logos/besso-s-coffee.png"
+    },
+    {
+      "name": "Bert Driver Nursery",
+      "category": "Plant Nursery",
+      "city": "Smithville",
+      "county": "DeKalb",
+      "address": "175 Hurricane Ridge Rd, Smithville, TN 37166",
+      "phone": "(615) 597-9560",
+      "website": "https://bertdriver.com/",
+      "hours": "Fall hours Mon-Thu 8 am-4 pm, Fri-Sat 8 am-noon",
+      "description": "This independently owned Smithville nursery sells trees, plants and garden supplies. The Burlap Room beer garden is on the same property.",
+      "claimed": false,
+      "source": "Business website and Upper Cumberland Tourism Association (https://bertdriver.com/contact-us)",
+      "logo": "assets/logos/bert-driver-nursery.webp"
     }
   ]
 }

@@ -4986,6 +4986,20 @@
    "claimed": false,
    "source": "Business website and Explore Bristol visitor guide (https://loststatedistilling.com/)",
    "logo": "assets/logos/lost-state-distilling.png"
+  },
+  {
+   "name": "Yellowbird Coffee Shop",
+   "category": "Coffee Shop",
+   "city": "Copperhill",
+   "county": "Polk",
+   "address": "103 Grand Ave, Copperhill, TN 37317",
+   "phone": "(423) 548-0314",
+   "website": "",
+   "hours": "Mon-Sat 7 am-5 pm, Sun 9 am-3 pm",
+   "description": "This woman-owned coffee shop serves coffee and snacks by the river near the Tennessee-Georgia state line.",
+   "claimed": false,
+   "source": "City of Copperhill business directory and Yellow Pages (https://copperhill.gov/city-directory-detail/yellowbird-coffee-shop/)",
+   "logo": "assets/logos/yellowbird-coffee-shop.jpg"
   }
  ]
 }

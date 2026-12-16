@@ -5000,6 +5000,20 @@
    "claimed": false,
    "source": "City of Copperhill business directory and Yellow Pages (https://copperhill.gov/city-directory-detail/yellowbird-coffee-shop/)",
    "logo": "assets/logos/yellowbird-coffee-shop.jpg"
+  },
+  {
+   "name": "The Donut Friar",
+   "category": "Bakery",
+   "city": "Gatlinburg",
+   "county": "Sevier",
+   "address": "634 Parkway Ste 15, Gatlinburg, TN 37738",
+   "phone": "(865) 436-7306",
+   "website": "",
+   "hours": "Opens daily at 5 am",
+   "description": "This family-run shop in The Village makes doughnuts and cinnamon bread and serves coffee.",
+   "claimed": false,
+   "source": "Village Shops and Gatlinburg Convention and Visitors Bureau (https://thevillageshops.com/shops/the-donut-friar/)",
+   "logo": "assets/logos/the-donut-friar.png"
   }
  ]
 }

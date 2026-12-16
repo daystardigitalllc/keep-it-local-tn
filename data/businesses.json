@@ -5137,6 +5137,20 @@
    "claimed": false,
    "source": "Business website and Dayton City Council records (https://harmonyhousecoffee.com/)",
    "logo": "assets/logos/harmony-house-coffee.png"
+  },
+  {
+   "name": "Highland Manor Winery",
+   "category": "Winery",
+   "city": "Jamestown",
+   "county": "Fentress",
+   "address": "2965 S York Hwy, Jamestown, TN 38556",
+   "phone": "(931) 879-9463",
+   "website": "https://highlandmanorwinery.com/",
+   "hours": "Mon-Sat 10:30 am-6 pm, Sun noon-5 pm",
+   "description": "This locally owned Jamestown winery offers wine tastings and sells local goods in its shop.",
+   "claimed": false,
+   "source": "Business website and Tennessee Department of Agriculture Pick Tennessee Products (https://highlandmanorwinery.com/contact-us/)",
+   "logo": "assets/logos/highland-manor-winery.png"
   }
  ]
 }

@@ -541,47 +541,14 @@ def home_page(businesses):
     if len(LIVE_COUNTIES) == 1:
         live_sentence = (
             f"{esc(LIVE_COUNTIES[0])} County is live now. Click it to "
-            "open the county map and pick a town, or jump straight to "
-            "a town below."
+            "open the county map and pick a town."
         )
     else:
         live_sentence = (
             f"{esc(join_names(LIVE_COUNTIES))} Counties are live now. "
             "Click a live county to open its county map and pick a "
-            "town, or jump straight to a town below."
+            "town."
         )
-    legend_items = [
-        '<span class="legend-item"><span class="swatch live"></span> '
-        "Live now: "
-        + ", ".join(f"{esc(c)} County" for c in LIVE_COUNTIES)
-        + "</span>"
-    ]
-    soon = soon_county_names()
-    if soon:
-        legend_items.append(
-            '<span class="legend-item"><span class="swatch soon"></span> '
-            f"Coming soon: {esc(join_names(soon))}</span>"
-        )
-    legend_html = "\n        ".join(legend_items)
-    town_lines = []
-    for county in LIVE_COUNTIES:
-        links = []
-        for city in county_towns(county, businesses):
-            n = sum(
-                1 for b in businesses
-                if b["city"] == city
-                and (b.get("county") or "Wilson") == county
-            )
-            suffix = f" ({n})" if n else ""
-            links.append(
-                f'<a href="city/{slugify(city)}/">{esc(city)}{suffix}</a>'
-            )
-        town_lines.append(
-            f'<p class="map-towns">Towns in {esc(county)} County: '
-            + " &middot; ".join(links)
-            + "</p>"
-        )
-    town_lines_html = "\n      ".join(town_lines)
     county_map = state_map_svg()
     showcase = businesses[:12]
     showcase_html = "\n".join(business_card(b, prefix) for b in showcase)
@@ -659,10 +626,6 @@ def home_page(businesses):
       <h2 class="section-title">Search by county</h2>
       <p class="map-intro">We are rolling out county by county across Tennessee. {live_sentence}</p>
       {county_map}
-      <div class="map-legend">
-        {legend_html}
-      </div>
-      {town_lines_html}
     </div>
   </section>
   <section class="section white">

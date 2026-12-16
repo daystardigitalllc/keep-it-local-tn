@@ -4834,6 +4834,19 @@
    "claimed": false,
    "source": "Business website and The Annotated Nashville (https://www.novelettebooksellers.com/)",
    "logo": "assets/logos/novelette-booksellers.png"
+  },
+  {
+   "name": "Novel",
+   "category": "Bookstore",
+   "city": "Memphis",
+   "county": "Shelby",
+   "address": "387 S Perkins Ext, Memphis, TN 38117",
+   "phone": "(901) 922-5526",
+   "website": "https://novelmemphis.com/",
+   "hours": "Mon-Sat 9 am-8 pm, Sun 10 am-5 pm",
+   "description": "This independent Memphis bookstore sells books for all ages and hosts readings, story times and other events.",
+   "claimed": false,
+   "source": "Business website and Laurelwood Shopping Center directory (https://novelmemphis.com/store-phone-address-and-hours)"
   }
  ]
 }

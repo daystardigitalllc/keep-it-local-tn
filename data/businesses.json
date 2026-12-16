@@ -4549,6 +4549,20 @@
    "claimed": false,
    "source": "Business website and Visit Dickson (https://www.houseblendonline.com/contact)",
    "logo": "assets/logos/house-blend.png"
+  },
+  {
+   "name": "Allie Grace Bakery",
+   "category": "Bakery",
+   "city": "Lawrenceburg",
+   "county": "Lawrence",
+   "address": "2506 N Locust Ave Ste 101, Lawrenceburg, TN 38464",
+   "phone": "(931) 244-0809",
+   "website": "https://www.alliegracebakery.com/",
+   "hours": "Mon-Sat 10 am-6 pm",
+   "description": "This independent bakery and cafe makes pastries, cakes and cookies and serves coffee and lunch.",
+   "claimed": false,
+   "source": "Business website, Lawrenceburg Tourism and Nextdoor (https://www.alliegracebakery.com/)",
+   "logo": "assets/logos/allie-grace-bakery.png"
   }
  ]
 }

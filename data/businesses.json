@@ -4046,6 +4046,46 @@
    "claimed": false,
    "source": "Business website and Rutherford County tourism (https://dapperowl.coffee/contact-us/)",
    "logo": "assets/logos/dapper-owl-coffee-pub-bakery.png"
+  },
+  {
+   "name": "The Grumpy Bookpeddler",
+   "category": "Bookstore",
+   "city": "Murfreesboro",
+   "county": "Rutherford",
+   "address": "610 W College St Ste 110, Murfreesboro, TN 37130",
+   "phone": "(615) 900-3264",
+   "website": "https://www.thegrumpybookpeddler.com/",
+   "hours": "Tue-Fri 10 am-6 pm, Sat 10 am-4 pm",
+   "description": "This family-owned bookstore sells used books and buys books for cash or store credit.",
+   "claimed": false,
+   "source": "Business website and Murfreesboro Pulse (https://www.thegrumpybookpeddler.com/location)",
+   "logo": "assets/logos/the-grumpy-bookpeddler.png"
+  },
+  {
+   "name": "Holden Hardware",
+   "category": "Hardware Store",
+   "city": "Murfreesboro",
+   "county": "Rutherford",
+   "address": "108 S Maple St, Murfreesboro, TN 37130",
+   "phone": "(615) 893-1122",
+   "website": "",
+   "hours": "Mon-Fri 6 am-4 pm, Sat 8 am-noon",
+   "description": "This family-owned hardware store on the square supplies tools and hardware to homeowners and tradespeople.",
+   "claimed": false,
+   "source": "Only in Murfreesboro and Rutherford County tourism (https://onlyinmurfreesboro.com/holden-hardware/)"
+  },
+  {
+   "name": "Concert Musical Supply",
+   "category": "Music Store",
+   "city": "Murfreesboro",
+   "county": "Rutherford",
+   "address": "217 W Main St, Murfreesboro, TN 37130",
+   "phone": "(615) 896-6518",
+   "website": "https://www.concertmusicalsupply.com/",
+   "hours": "",
+   "description": "This locally owned music store sells and repairs instruments and offers music lessons.",
+   "claimed": false,
+   "source": "Business website and Main Street Murfreesboro (https://www.mainstreetmurfreesboro.org/connections/85425-concert-musical-supply)"
   }
  ]
 }

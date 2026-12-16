@@ -3936,6 +3936,60 @@
    "claimed": true,
    "source": "Owner submitted via keepitlocaltn.com form",
    "logo": "assets/logos/imagine-that-shirts-signs-and-so-much-more.png"
+  },
+  {
+   "name": "The British Shoppe",
+   "category": "Specialty Grocery Store",
+   "city": "Smyrna",
+   "county": "Rutherford",
+   "address": "122 Front St, Smyrna, TN 37167",
+   "phone": "(615) 462-5627",
+   "website": "https://thebritishshoppeofs.com/",
+   "hours": "Mon-Wed and Fri-Sat 10 am-6 pm",
+   "description": "This family-owned shop sells British snacks, pantry goods and frozen foods in Smyrna's Depot District.",
+   "claimed": false,
+   "source": "Business website, Smyrna Independent Merchants Association and Rutherford Source (https://rutherfordsource.com/britain-has-arrived-in-smyrna/)",
+   "logo": "assets/logos/the-british-shoppe.jpg"
+  },
+  {
+   "name": "Lilah Belle Pet Spa, Daycare & Boarding",
+   "category": "Pet Grooming",
+   "city": "Smyrna",
+   "county": "Rutherford",
+   "address": "1213 Hazelwood Dr Suite B, Smyrna, TN 37167",
+   "phone": "(615) 355-5642",
+   "website": "https://lilahbellepetspa.com/",
+   "hours": "Mon-Fri 7:30 am-4:30 pm, Sat 8 am-2 pm",
+   "description": "This Smyrna pet care business provides grooming, daycare and boarding.",
+   "claimed": false,
+   "source": "Business website and USA Dog Grooming (https://lilahbellepetspa.com/)"
+  },
+  {
+   "name": "Little Star Farm",
+   "category": "Farm",
+   "city": "Smyrna",
+   "county": "Rutherford",
+   "address": "9138 Briley Rd, Smyrna, TN 37167",
+   "phone": "(615) 585-0179",
+   "website": "https://www.little-star-farm.com/",
+   "hours": "Seasonal; check the farm's schedule for opening dates.",
+   "description": "This Smyrna flower farm offers seasonal U-pick flowers, farm events and photography sessions.",
+   "claimed": false,
+   "source": "Business website and Smyrna Independent Merchants Association (https://www.little-star-farm.com/upick)"
+  },
+  {
+   "name": "Lucky Ladd Farms",
+   "category": "Farm",
+   "city": "Eagleville",
+   "county": "Rutherford",
+   "address": "4306 Rocky Glade Rd, Eagleville, TN 37060",
+   "phone": "(615) 274-3786",
+   "website": "https://luckyladdfarms.com/",
+   "hours": "Seasonal; see the farm's website for current hours.",
+   "description": "This family-owned farm offers a petting farm, seasonal festivals, a country store and outdoor activities.",
+   "claimed": false,
+   "source": "Business website and FranklinIs (https://luckyladdfarms.com/contact-us.html)",
+   "logo": "assets/logos/lucky-ladd-farms.png"
   }
  ]
 }

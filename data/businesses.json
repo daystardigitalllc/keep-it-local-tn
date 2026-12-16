@@ -4889,6 +4889,19 @@
    "claimed": false,
    "source": "Business website and Tennessee Department of Agriculture Pick Tennessee Products (https://www.dutchmaid.net/)",
    "logo": "assets/logos/dutch-maid-bakery.webp"
+  },
+  {
+   "name": "Southland Books and Cafe",
+   "category": "Bookstore",
+   "city": "Maryville",
+   "county": "Blount",
+   "address": "1505 E Broadway Ave, Maryville, TN 37804",
+   "phone": "(865) 984-4847",
+   "website": "https://southlandbooksandcafe.com/contact",
+   "hours": "Bookstore Mon-Sat 10 am-6 pm",
+   "description": "This locally owned Maryville bookstore sells used books and has a cafe serving weekday lunches and Saturday brunch.",
+   "claimed": false,
+   "source": "Business website and Blount County tourism directory (https://southlandbooksandcafe.com/contact)"
   }
  ]
 }

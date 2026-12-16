@@ -6267,6 +6267,20 @@
       "claimed": false,
       "source": "Business website, City of Crossville and Tennessee Hospitality and Tourism Association (https://www.grinderhousecoffeeshop.com/)",
       "logo": "assets/logos/grinder-house-coffee-shop.webp"
+    },
+    {
+      "name": "The Butter Dish",
+      "category": "Restaurant",
+      "city": "Pikeville",
+      "county": "Bledsoe",
+      "address": "160 Creekside Plaza, Pikeville, TN 37367",
+      "phone": "(423) 447-3663",
+      "website": "https://www.thebutterdishtn.com/",
+      "hours": "Wed 11 am-7 pm, Thu-Fri 11 am-8 pm, Sat 7 am-8 pm, Sun 8 am-2 pm",
+      "description": "This independent Pikeville restaurant serves Southern meals with rotating specials.",
+      "claimed": false,
+      "source": "Business website and City of Pikeville (https://www.thebutterdishtn.com/contact)",
+      "logo": "assets/logos/the-butter-dish.png"
     }
   ]
 }

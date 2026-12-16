@@ -5298,6 +5298,19 @@
    "description": "This independently owned coffeehouse serves espresso drinks and scratch-made food in a historic downtown Rogersville building.",
    "claimed": false,
    "source": "Business website, Blue Ridge Country and Pick Tennessee Products (https://www.coffeeatthekyle.com/our-shop)"
+  },
+  {
+   "name": "The Local",
+   "category": "Restaurant",
+   "city": "LaFollette",
+   "county": "Campbell",
+   "address": "2303 Jacksboro Pike, LaFollette, TN 37766",
+   "phone": "(423) 520-4887",
+   "website": "https://thelocallafollete.com/",
+   "hours": "Mon-Fri 11 am-9 pm",
+   "description": "This woman-owned LaFollette restaurant serves comfort food and rotating specials.",
+   "claimed": false,
+   "source": "Business website and Great Escape visitor guide (https://thelocallafollete.com/)"
   }
  ]
 }

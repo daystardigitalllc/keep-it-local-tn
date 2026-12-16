@@ -6047,6 +6047,20 @@
       "claimed": false,
       "source": "Main Street Union City and verified Untappd venue page (https://www.mainstreetunioncity.com/eat-downtown/)",
       "logo": "assets/logos/reelfoot-brewing-company.jpg"
+    },
+    {
+      "name": "A Third Place Coffee & Books",
+      "category": "Coffee Shop",
+      "city": "Medina",
+      "county": "Gibson",
+      "address": "107 S Main St, Medina, TN 38355",
+      "phone": "(731) 462-5108",
+      "website": "https://www.athirdplacecoffee.com/",
+      "hours": "",
+      "description": "This locally owned Medina coffeehouse sells books and serves coffee in a downtown storefront.",
+      "claimed": false,
+      "source": "Business website, Greater Gibson County Chamber and Our Jackson Home (https://www.gibsoncountytn.com/the-chamber/business-directory/restaurant-food-and-beverages/497-a-third-place-coffee-and-books)",
+      "logo": "assets/logos/a-third-place-coffee-books.png"
     }
   ]
 }

@@ -5501,6 +5501,19 @@
       "claimed": false,
       "source": "Business website and City of Newbern lodging directory (https://boyettesresort.com/contact/)",
       "logo": "assets/logos/boyette-s-resort.jpg"
+    },
+    {
+      "name": "Kingdom Coffee & Cafe",
+      "category": "Coffee Shop",
+      "city": "Ripley",
+      "county": "Lauderdale",
+      "address": "233 Church St, Ripley, TN 38063",
+      "phone": "(901) 586-7467",
+      "website": "https://www.kingdomcoffeeandcafe.com/",
+      "hours": "",
+      "description": "This independent Ripley cafe serves coffee and food made with locally sourced ingredients.",
+      "claimed": false,
+      "source": "Business website and Lauderdale County Local (https://www.kingdomcoffeeandcafe.com/)"
     }
   ]
 }

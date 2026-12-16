@@ -4674,6 +4674,19 @@
    "claimed": false,
    "source": "Business website, Clarksville Online and Restaurant Guru (https://www.themadherbalist.com/)",
    "logo": "assets/logos/the-mad-herbalist.png"
+  },
+  {
+   "name": "Riverview Restaurant & Marina",
+   "category": "Restaurant",
+   "city": "Ashland City",
+   "county": "Cheatham",
+   "address": "110 Old River Rd, Ashland City, TN 37015",
+   "phone": "(615) 792-7358",
+   "website": "https://riverviewrestaurantandmarina.com/",
+   "hours": "Tue-Thu and Sun 11 am-7:30 pm, Fri-Sat 11 am-8 pm",
+   "description": "This locally owned Cumberland River restaurant serves catfish and other seafood and has a dock for visiting boats.",
+   "claimed": false,
+   "source": "Business website and Restaurant Guru (https://riverviewrestaurantandmarina.com/)"
   }
  ]
 }

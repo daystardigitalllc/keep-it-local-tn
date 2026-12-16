@@ -5218,6 +5218,19 @@
    "description": "This locally owned Livingston play cafe has an indoor pretend town for kids, serves coffee and hosts birthday parties.",
    "claimed": false,
    "source": "Upper Cumberland Business Journal and Livingston Enterprise (https://www.ucbjournal.com/coffee-for-parents-play-for-kids-new-cafe-opens-in-livingston/)"
+  },
+  {
+   "name": "The Coffee Collective",
+   "category": "Coffee Shop",
+   "city": "Sparta",
+   "county": "White",
+   "address": "12 Liberty Sq, Sparta, TN 38583",
+   "phone": "(931) 837-2899",
+   "website": "",
+   "hours": "Mon-Fri 6:30 am-6 pm, Sat 8 am-6 pm",
+   "description": "This family-run Sparta cafe roasts its own coffee and serves pastries, breakfast, lunch and gelato.",
+   "claimed": false,
+   "source": "Local Coffee Shops and Upper Cumberland Tourism Association (https://findlocalcoffeeshops.com/tennessee/sparta/store/the-coffee-collective/)"
   }
  ]
 }

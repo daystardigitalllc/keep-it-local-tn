@@ -4766,6 +4766,19 @@
    "description": "This local Parsons restaurant specializes in catfish and other seafood.",
    "claimed": false,
    "source": "Decatur County Chamber of Commerce, Tennessee River Valley Geotourism and Zmenu (https://decaturcountytennessee.org/dining/)"
+  },
+  {
+   "name": "Bus Stop Cafe",
+   "category": "Coffee Shop",
+   "city": "Dyersburg",
+   "county": "Dyer",
+   "address": "304 W Court St, Dyersburg, TN 38024",
+   "phone": "(731) 334-5205",
+   "website": "https://www.busstopdyersburg.com/",
+   "hours": "Winter hours Mon-Fri 7 am-3 pm, Sat 8 am-3 pm",
+   "description": "This downtown cafe in a former bus station serves coffee, baked goods and home-style meals.",
+   "claimed": false,
+   "source": "Business website and Dyersburg/Dyer County Chamber of Commerce (https://www.busstopdyersburg.com/)"
   }
  ]
 }

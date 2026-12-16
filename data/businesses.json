@@ -5912,6 +5912,20 @@
       "description": "This independently operated floating restaurant on Kentucky Lake serves casual meals and hosts live music during the summer season.",
       "claimed": false,
       "source": "Business website, Stewart County Chamber of Commerce and KentuckyLake.com (https://fatdaddysfun.com/)"
+    },
+    {
+      "name": "Depot Bar & Grill",
+      "category": "Restaurant",
+      "city": "Springfield",
+      "county": "Robertson",
+      "address": "1007 S Main St, Springfield, TN 37172",
+      "phone": "(615) 382-8584",
+      "website": "https://thedepotbarandgrill.com/",
+      "hours": "Mon-Sat 11 am-9 pm",
+      "description": "This independently owned Springfield restaurant serves steaks, pasta, seafood and other American dishes in a historic building next to the railroad.",
+      "claimed": false,
+      "source": "Business website and Experience Robertson County (https://thedepotbarandgrill.com/)",
+      "logo": "assets/logos/depot-bar-grill.webp"
     }
   ]
 }

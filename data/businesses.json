@@ -3990,6 +3990,62 @@
    "claimed": false,
    "source": "Business website and FranklinIs (https://luckyladdfarms.com/contact-us.html)",
    "logo": "assets/logos/lucky-ladd-farms.png"
+  },
+  {
+   "name": "OFLOW Bakery & Cafe",
+   "category": "Bakery",
+   "city": "Murfreesboro",
+   "county": "Rutherford",
+   "address": "115 N Maple St, Murfreesboro, TN 37130",
+   "phone": "(615) 900-1676",
+   "website": "https://overflowb.com/",
+   "hours": "Tue-Sat 8 am-8 pm",
+   "description": "This locally owned bakery and cafe serves scratch-made breads and pastries alongside coffee, tea and bubble tea.",
+   "claimed": false,
+   "source": "Business website and Rutherford County tourism (https://overflowb.com/)",
+   "logo": "assets/logos/oflow-bakery-cafe.png"
+  },
+  {
+   "name": "Bart's Kitchen & Bakery",
+   "category": "Bakery",
+   "city": "Murfreesboro",
+   "county": "Rutherford",
+   "address": "117 E Vine St, Murfreesboro, TN 37130",
+   "phone": "(615) 225-8387",
+   "website": "https://www.bartskitchenandbakery.com/",
+   "hours": "Mon-Fri 10:30 am-6 pm, Sat 9 am-2 pm",
+   "description": "This family-owned market prepares grab-and-go lunches, casseroles, soups and baked goods.",
+   "claimed": false,
+   "source": "Business website and Main Street Murfreesboro (https://www.bartskitchenandbakery.com/)",
+   "logo": "assets/logos/bart-s-kitchen-bakery.png"
+  },
+  {
+   "name": "Julia's Homestyle Bakery",
+   "category": "Bakery",
+   "city": "Murfreesboro",
+   "county": "Rutherford",
+   "address": "1911 Medical Center Pkwy Ste B, Murfreesboro, TN 37129",
+   "phone": "(615) 890-2253",
+   "website": "https://www.myjulias.com/",
+   "hours": "Mon-Sat 9 am-7 pm, Sun noon-6 pm",
+   "description": "This employee-owned bakery makes cakes, cookies, cupcakes and other pastries in Murfreesboro.",
+   "claimed": false,
+   "source": "Business website (https://www.myjulias.com/)",
+   "logo": "assets/logos/julia-s-homestyle-bakery.webp"
+  },
+  {
+   "name": "Dapper Owl Coffee Pub & Bakery",
+   "category": "Coffee Shop",
+   "city": "Murfreesboro",
+   "county": "Rutherford",
+   "address": "2412 E Main St, Murfreesboro, TN 37127",
+   "phone": "(615) 624-7491",
+   "website": "https://dapperowl.coffee/",
+   "hours": "Mon-Fri 7 am-3 pm, Sat-Sun 8 am-3 pm",
+   "description": "This locally owned coffee shop and bakery serves coffee, baked goods and savory food and hosts community events.",
+   "claimed": false,
+   "source": "Business website and Rutherford County tourism (https://dapperowl.coffee/contact-us/)",
+   "logo": "assets/logos/dapper-owl-coffee-pub-bakery.png"
   }
  ]
 }

@@ -5749,6 +5749,20 @@
       "claimed": false,
       "source": "Business storefront, Knoxville Entrepreneur Center and Tennessee Department of Tourist Development (https://wild-love-bakehouse.square.site/)",
       "logo": "assets/logos/wild-love-bakehouse.png"
+    },
+    {
+      "name": "Velo Coffee Roasters",
+      "category": "Coffee Shop",
+      "city": "Chattanooga",
+      "county": "Hamilton",
+      "address": "509 E Main St, Chattanooga, TN 37408",
+      "phone": "(423) 529-2453",
+      "website": "https://velocoffee.com/",
+      "hours": "Mon-Fri 7 am-6 pm, Sat 8 am-5 pm, Sun 10 am-3 pm",
+      "description": "This independently operated Chattanooga coffee roaster sells beans and serves coffee at its Main Street shop.",
+      "claimed": false,
+      "source": "Business website and Adventure Chattanooga (https://velocoffee.com/pages/contact)",
+      "logo": "assets/logos/velo-coffee-roasters.png"
     }
   ]
 }

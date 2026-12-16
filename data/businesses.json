@@ -5993,6 +5993,20 @@
       "description": "This veteran-owned Jackson bicycle shop sells bikes and offers repair services.",
       "claimed": false,
       "source": "Business website and West Tennessee Veterans Coalition profile (https://bicyclecityonline.com/)"
+    },
+    {
+      "name": "Blake's at Southern Milling",
+      "category": "Barbecue Restaurant",
+      "city": "Martin",
+      "county": "Weakley",
+      "address": "109 S Lindell St, Martin, TN 38237",
+      "phone": "(731) 281-8000",
+      "website": "https://www.blakesatsouthernmilling.com/",
+      "hours": "Wed-Thu 11 am-3 pm and 4-8:30 pm, Fri 11 am-3 pm and 4-9:30 pm, Sat 10 am-3 pm and 4-9:30 pm",
+      "description": "This independently owned restaurant serves Texas-style barbecue and Southern sides in Martin’s restored milling building.",
+      "claimed": false,
+      "source": "Business website, City of Martin and WBBJ (https://www.blakesatsouthernmilling.com/location/blakes-at-southern-milling/)",
+      "logo": "assets/logos/blake-s-at-southern-milling.png"
     }
   ]
 }

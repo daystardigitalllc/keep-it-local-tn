@@ -5623,7 +5623,8 @@
       "hours": "Wed 3-9 pm, Thu-Sat noon-9 pm, Sun noon-5 pm",
       "description": "This independent Oneida steakhouse serves grilled steaks and hickory-smoked barbecue.",
       "claimed": false,
-      "source": "Business website and Discover Scott County (https://prestons-steakhouse.com/about-us)"
+      "source": "Business website and Discover Scott County (https://prestons-steakhouse.com/about-us)",
+      "logo": "assets/logos/preston-s-steakhouse.png"
     },
     {
       "name": "Old Town Hall & Cafe",

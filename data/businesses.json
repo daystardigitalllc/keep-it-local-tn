@@ -5735,6 +5735,20 @@
       "claimed": false,
       "source": "Business website and Greater Memphis Chamber (https://victorybicyclestudio.com/pages/studio)",
       "logo": "assets/logos/victory-bicycle-studio.png"
+    },
+    {
+      "name": "Wild Love Bakehouse",
+      "category": "Bakery",
+      "city": "Knoxville",
+      "county": "Knox",
+      "address": "1625 N Central St, Knoxville, TN 37917",
+      "phone": "(865) 200-8078",
+      "website": "https://wild-love-bakehouse.square.site/",
+      "hours": "Wed-Sun 8 am-4 pm",
+      "description": "This family-owned North Knoxville bakery makes croissants, pies, cakes and cookies in small batches.",
+      "claimed": false,
+      "source": "Business storefront, Knoxville Entrepreneur Center and Tennessee Department of Tourist Development (https://wild-love-bakehouse.square.site/)",
+      "logo": "assets/logos/wild-love-bakehouse.png"
     }
   ]
 }

@@ -4646,6 +4646,20 @@
    "claimed": false,
    "source": "Business website and Tennessee River Valley Geotourism (https://dovergrille.com/contact-us/)",
    "logo": "assets/logos/dover-grille.png"
+  },
+  {
+   "name": "Historic Perk",
+   "category": "Coffee Shop",
+   "city": "Springfield",
+   "county": "Robertson",
+   "address": "704 S Main St, Springfield, TN 37172",
+   "phone": "(615) 667-1312",
+   "website": "https://www.historicperk.com/",
+   "hours": "Mon and Wed 7 am-6 pm, Tue and Thu-Fri 7 am-2 pm, Sat 8 am-3 pm",
+   "description": "This family-owned Springfield cafe roasts coffee in-house and serves breakfast and lunch.",
+   "claimed": false,
+   "source": "Business website and Restaurantji (https://www.historicperk.com/)",
+   "logo": "assets/logos/historic-perk.png"
   }
  ]
 }

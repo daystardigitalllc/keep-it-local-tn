@@ -6212,6 +6212,20 @@
       "claimed": false,
       "source": "Business website and Polk County visitor guide (https://www.ocoeeinnrafting.com/contact-us/)",
       "logo": "assets/logos/ocoee-inn-rafting.png"
+    },
+    {
+      "name": "Creamy Cup",
+      "category": "Coffee Shop",
+      "city": "Greeneville",
+      "county": "Greene",
+      "address": "885 Erwin Hwy, Greeneville, TN 37745",
+      "phone": "(423) 823-9691",
+      "website": "https://www.creamycup.com/",
+      "hours": "Mon-Fri 6 am-8 pm, Sat 7 am-8 pm",
+      "description": "This locally owned drive-through coffee shop near Tusculum University serves espresso drinks, smoothies, ice cream and light breakfast items.",
+      "claimed": false,
+      "source": "Business website and Niswonger Performing Arts Center (https://www.creamycup.com/find-us)",
+      "logo": "assets/logos/creamy-cup.png"
     }
   ]
 }

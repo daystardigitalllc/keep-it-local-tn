@@ -5791,6 +5791,20 @@
       "claimed": false,
       "source": "Business website, local owner biography and Yellow Pages (https://kitchen218.com/)",
       "logo": "assets/logos/kitchen-218.png"
+    },
+    {
+      "name": "Grinder's Switch Winery",
+      "category": "Winery",
+      "city": "Centerville",
+      "county": "Hickman",
+      "address": "2119 Highway 50 West Loop, Centerville, TN 37033",
+      "phone": "(931) 729-3690",
+      "website": "https://gswinery.com/centerville-location/",
+      "hours": "Winter hours Sun-Thu noon-5 pm, Fri-Sat 10 am-5 pm. January and February noon-5 pm daily.",
+      "description": "This family-owned winery makes wine and offers tastings in a log cabin at its Centerville vineyard.",
+      "claimed": false,
+      "source": "Business website and Town of Centerville (https://gswinery.com/centerville-location/)",
+      "logo": "assets/logos/grinder-s-switch-winery.jpg"
     }
   ]
 }

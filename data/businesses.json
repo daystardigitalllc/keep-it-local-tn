@@ -5082,6 +5082,20 @@
    "claimed": false,
    "source": "Business website, Discover Tellico and Knoxville Voyager (https://peachstreetgrill.com/)",
    "logo": "assets/logos/peach-street-grill.png"
+  },
+  {
+   "name": "Cookie Jar Cafe",
+   "category": "Restaurant",
+   "city": "Dunlap",
+   "county": "Sequatchie",
+   "address": "1887 Kelly Cross Rd, Dunlap, TN 37327",
+   "phone": "(423) 949-5852",
+   "website": "https://thecookiejarcafe.com/",
+   "hours": "",
+   "description": "This family-run restaurant serves Southern meals and scratch-made desserts in a farmhouse in the Sequatchie Valley.",
+   "claimed": false,
+   "source": "Business website, Sequatchie County Chamber and SValleyNow (https://www.sequatchie.com/connections/51296-cookie-jar-cafe/)",
+   "logo": "assets/logos/cookie-jar-cafe.jpg"
   }
  ]
 }

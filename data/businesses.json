@@ -5926,6 +5926,19 @@
       "claimed": false,
       "source": "Business website and Experience Robertson County (https://thedepotbarandgrill.com/)",
       "logo": "assets/logos/depot-bar-grill.webp"
+    },
+    {
+      "name": "HUDUBAM Booktraders",
+      "category": "Bookstore",
+      "city": "Clarksville",
+      "county": "Montgomery",
+      "address": "110 Franklin St Ste 101, Clarksville, TN 37040",
+      "phone": "(931) 905-4300",
+      "website": "https://www.hudubam.com/",
+      "hours": "Tue-Fri noon-7 pm, Sat 9 am-6 pm, Sun noon-3 pm",
+      "description": "This independent downtown Clarksville bookshop sells new and used books, accepts book trades and hosts reading and writing groups.",
+      "claimed": false,
+      "source": "Business website, Better Business Bureau and Loc8NearMe (https://localcomic.shop/regions/clarksville/hudubam-booktraders)"
     }
   ]
 }

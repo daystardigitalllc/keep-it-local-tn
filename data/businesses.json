@@ -4304,6 +4304,33 @@
    "description": "This family-owned Manchester restaurant serves handmade pizza and grilled dishes.",
    "claimed": false,
    "source": "Business website and Restaurantji (https://jandgpizza.com/)"
+  },
+  {
+   "name": "The Celtic Cup Coffee House",
+   "category": "Coffee Shop",
+   "city": "Tullahoma",
+   "county": "Coffee",
+   "address": "106 N Anderson St, Tullahoma, TN 37388",
+   "phone": "(931) 563-7733",
+   "website": "https://www.thecelticcup.com/",
+   "hours": "Mon-Sat 7 am-5 pm",
+   "description": "This locally owned coffee house serves specialty coffees, teas and Celtic-inspired food.",
+   "claimed": false,
+   "source": "Business website and Restaurantji (https://www.thecelticcup.com/menu)",
+   "logo": "assets/logos/the-celtic-cup-coffee-house.png"
+  },
+  {
+   "name": "One22West",
+   "category": "Restaurant",
+   "city": "Tullahoma",
+   "county": "Coffee",
+   "address": "122 W Lincoln St, Tullahoma, TN 37388",
+   "phone": "(931) 455-2194",
+   "website": "https://one22west.com/",
+   "hours": "Sun-Thu 11 am-8 pm, Fri-Sat 11 am-9 pm",
+   "description": "This independently owned downtown restaurant serves steaks, burgers and seafood and stocks drinks from regional producers.",
+   "claimed": false,
+   "source": "Business website, Restaurantji and Tennessee River Valley Geotourism (https://tennesseerivervalleygeotourism.org/entries/one22west/d23c23b6-d0d6-4050-b1b8-31c87641ee53)"
   }
  ]
 }

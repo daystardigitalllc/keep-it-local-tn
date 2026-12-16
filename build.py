@@ -1093,6 +1093,28 @@ def write_admin(auth_url):
     write_page(DIST / "admin" / "index.html", page.replace("<!-- CMS_CONTENT -->", content))
 
 
+def not_found_page():
+    # Served for every unknown URL. Without a 404.html, Cloudflare Pages answers
+    # any made-up path with the homepage, whose relative links then spawn endless
+    # new URLs for crawlers. Links here are root-relative on purpose.
+    prefix = "/"
+    return (
+        header(prefix, f"Page not found - {SITE_NAME}")
+        + """
+<main>
+  <div class="wrap">
+    <div class="page-head">
+      <h1>That page isn't here.</h1>
+      <p>The link may be old or mistyped.</p>
+    </div>
+    <p><a class="btn secondary" href="/">Back to the directory</a></p>
+  </div>
+</main>
+"""
+        + footer(prefix)
+    ).replace("</head>", '<meta name="robots" content="noindex">\n</head>', 1)
+
+
 def main():
     data = json.loads(DATA_FILE.read_text(encoding="utf-8"))
     businesses = data["businesses"]
@@ -1194,6 +1216,18 @@ def main():
     write_page(DIST / "claim" / "thanks" / "index.html", claim_thanks_page())
     write_page(DIST / "add-your-business" / "index.html", add_page())
     write_page(DIST / "add-your-business" / "thanks" / "index.html", add_thanks_page())
+
+    # Unknown URLs get a real 404.
+    write_page(DIST / "404.html", not_found_page())
+
+    # Files that never need the Pages middleware are served as plain static
+    # files, so they don't count against Cloudflare's daily Functions limit.
+    (DIST / "_routes.json").write_text(json.dumps({
+        "version": 1,
+        "include": ["/*"],
+        "exclude": ["/assets/*", "/robots.txt", "/sitemap.xml",
+                    "/search-index.json", "/nearby.json", "/favicon.ico"],
+    }, indent=2) + "\n", encoding="utf-8")
 
     # Client side search index.
     index = [

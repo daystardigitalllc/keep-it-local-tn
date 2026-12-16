@@ -4,7 +4,6 @@
    emails the submission through DayStar's Amazon SES mail service. The
    "request" field carries "KILT claim: ..." or "KILT new business: ...",
    which is what the submission processor searches the inbox for. */
-var CLAIMS_EMAIL = "claims@keepitlocaltn.com"; /* claims inbox on the site domain */
 
 (function () {
   "use strict";
@@ -194,7 +193,7 @@ var CLAIMS_EMAIL = "claims@keepitlocaltn.com"; /* claims inbox on the site domai
     if (btn) { btn.disabled = true; btn.textContent = "Sending..."; }
     function fail(message) {
       if (btn) { btn.disabled = false; btn.textContent = label; }
-      alert((message || "Something went wrong sending that.") + " You can also email " + CLAIMS_EMAIL + " and we will take care of it.");
+      alert((message || "Something went wrong sending that.") + " Please try again in a few minutes.");
     }
     fetch("/api/contact", {
       method: "POST",

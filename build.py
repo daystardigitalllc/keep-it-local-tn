@@ -330,7 +330,7 @@ def footer(prefix):
     </div>
   </div>
 </footer>
-<script src="{prefix}assets/app.js?v=20261216-2"></script>
+<script src="{prefix}assets/app.js?v=20261216-3"></script>
 </body>
 </html>
 """
@@ -952,7 +952,6 @@ def claim_page():
       <textarea id="claim-corrections" name="corrections" placeholder="Example: our website is yoursite.com, and Saturday hours are 9 to 2."></textarea>
       <button class="btn" type="submit">Send claim</button>
     </form>
-    <p class="form-note">The form sends straight to the directory team through this site. If it ever gives you trouble, email <a href="mailto:{CLAIMS_EMAIL}">{CLAIMS_EMAIL}</a> with your business name and corrections instead.</p>
   </div>
 </main>
 """
@@ -1035,7 +1034,6 @@ def add_page():
       <textarea id="add-description" name="description" placeholder="A sentence about what your business does."></textarea>
       <button class="btn" type="submit">Send</button>
     </form>
-    <p class="form-note">Prefer plain email? Send the same details to <a href="mailto:{CLAIMS_EMAIL}">{CLAIMS_EMAIL}</a>.</p>
   </div>
 </main>
 """

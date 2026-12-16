@@ -5380,6 +5380,20 @@
       "claimed": false,
       "source": "Business website and Town of Somerville directory (https://tnpewter.com/how-to-order/store-hours/)",
       "logo": "assets/logos/tennessee-pewter.png"
+    },
+    {
+      "name": "TN Bagels",
+      "category": "Bakery",
+      "city": "Morristown",
+      "county": "Hamblen",
+      "address": "4357 Erica Greene Cir Ste 101, Morristown, TN 37814",
+      "phone": "(423) 616-1309",
+      "website": "https://tnbagels.com/",
+      "hours": "Mon-Fri 7 am-2 pm, Sat-Sun 8 am-2 pm",
+      "description": "This family-owned Morristown bakery makes sourdough bagels and cream cheese and serves breakfast and lunch sandwiches.",
+      "claimed": false,
+      "source": "Business website and Morristown Area Chamber (https://tnbagels.com/)",
+      "logo": "assets/logos/tn-bagels.png"
     }
   ]
 }

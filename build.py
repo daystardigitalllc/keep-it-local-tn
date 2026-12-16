@@ -261,7 +261,7 @@ def header(prefix, title, description=""):
 <link rel="icon" type="image/png" sizes="512x512" href="{prefix}assets/kilt-icon-512.png">
 <link rel="icon" type="image/png" sizes="32x32" href="{prefix}assets/favicon-32.png">
 <link rel="apple-touch-icon" sizes="180x180" href="{prefix}assets/apple-touch-icon.png">
-<link rel="stylesheet" href="{prefix}assets/style.css?v=20261215-4">
+<link rel="stylesheet" href="{prefix}assets/style.css?v=20261216-1">
 </head>
 <body>
 <header class="site-header">
@@ -379,10 +379,25 @@ def write_page(path, content):
     path.write_text(content, encoding="utf-8")
 
 
-def state_map_svg():
+def _label_size(name, bbox_w, sizes):
+    """First font size whose estimated label width fits the county's
+    bounding box, or None when even the smallest size would spill
+    into neighbouring counties. Counties without an inline label are
+    still named by the map readout line under the map."""
+    for size, cls in sizes:
+        if len(name) * size * 0.58 <= bbox_w:
+            return cls
+    return None
+
+
+def state_map_svg(counts=None):
     """Inline SVG of all 95 Tennessee counties for the homepage.
     Live counties link to their county page, coming-soon counties are
-    muted with a tooltip, the rest are quiet background."""
+    muted with a tooltip, the rest are quiet background. A county
+    only gets an inline name label when the name fits inside its own
+    borders; every county carries data-name so the readout line under
+    the map can name it on hover or tap."""
+    counts = counts or {}
     meta, counties = map_data()
     soon = soon_county_names()
     parts = [
@@ -396,24 +411,33 @@ def state_map_svg():
             b = counties[name]["bbox"]
             cx = (b[0] + b[2]) / 2
             cy = (b[1] + b[3]) / 2
+            cls = _label_size(name, b[2] - b[0],
+                              [(13, ""), (11, " small"), (9.5, " tiny")])
+            label = ""
+            if cls is not None:
+                label = (
+                    f'<text class="map-label live{cls}" x="{cx:.1f}" '
+                    f'y="{cy:.1f}">{esc(name)}</text>'
+                )
             live_parts.append(
-                f'<a href="county/{slugify(name)}/" class="county-link">'
+                f'<a href="county/{slugify(name)}/" class="county-link" '
+                f'data-name="{esc(name)}" data-count="{counts.get(name, 0)}">'
                 f'<g class="cty-live">'
                 f'<path class="county county-live" d="{d}">'
                 f"<title>{esc(name)} County: live now, browse listings</title>"
                 "</path>"
-                f'<text class="map-label live" x="{cx:.1f}" y="{cy:.1f}">'
-                f"{esc(name)}</text>"
+                f"{label}"
                 "</g></a>"
             )
         elif name in soon:
             parts.append(
-                f'<path class="county county-soon" d="{d}">'
+                f'<path class="county county-soon" d="{d}" '
+                f'data-name="{esc(name)}" data-soon="1">'
                 f"<title>{esc(name)} County - coming soon</title></path>"
             )
         else:
             parts.append(
-                f'<path class="county" d="{d}">'
+                f'<path class="county" d="{d}" data-name="{esc(name)}">'
                 f"<title>{esc(name)} County</title></path>"
             )
     # Live counties (path + label grouped) paint last so the label is
@@ -423,10 +447,11 @@ def state_map_svg():
         b = counties[name]["bbox"]
         cx = (b[0] + b[2]) / 2
         cy = (b[1] + b[3]) / 2
-        parts.append(
-            f'<text class="map-label soon" x="{cx:.1f}" y="{cy:.1f}">'
-            f"{esc(name)}</text>"
-        )
+        if _label_size(name, b[2] - b[0], [(10.5, "")]) is not None:
+            parts.append(
+                f'<text class="map-label soon" x="{cx:.1f}" y="{cy:.1f}">'
+                f"{esc(name)}</text>"
+            )
     parts.append("</svg>")
     return "".join(parts)
 
@@ -549,7 +574,8 @@ def home_page(businesses):
             "Click a live county to open its county map and pick a "
             "town."
         )
-    county_map = state_map_svg()
+    county_counts = Counter((b.get("county") or "Wilson") for b in businesses)
+    county_map = state_map_svg(county_counts)
     showcase = businesses[:12]
     showcase_html = "\n".join(business_card(b, prefix) for b in showcase)
     short_labels = {"Landscaping and Lawn Care": "Lawn Care", "Cleaning Services": "Cleaning"}
@@ -626,6 +652,33 @@ def home_page(businesses):
       <h2 class="section-title">Search by county</h2>
       <p class="map-intro">We are rolling out county by county across Tennessee. {live_sentence}</p>
       {county_map}
+      <p class="map-readout" id="map-readout">White counties are live now. Hover or tap any county to see its name.</p>
+      <script>
+      (function () {{
+        var readout = document.getElementById('map-readout');
+        if (!readout) return;
+        var home = readout.textContent;
+        function describe(el) {{
+          var name = el.getAttribute('data-name');
+          if (!name) return home;
+          if (el.classList.contains('county-link')) {{
+            var n = parseInt(el.getAttribute('data-count') || '0', 10);
+            return '<strong>' + name + ' County</strong> &middot; ' + n +
+              ' listing' + (n === 1 ? '' : 's') + ' &middot; Click to browse its towns';
+          }}
+          if (el.getAttribute('data-soon')) {{
+            return '<strong>' + name + ' County</strong> &middot; Coming soon';
+          }}
+          return '<strong>' + name + ' County</strong> &middot; Not live yet';
+        }}
+        document.querySelectorAll('.tn-map [data-name]').forEach(function (el) {{
+          el.addEventListener('mouseenter', function () {{ readout.innerHTML = describe(el); }});
+          el.addEventListener('mouseleave', function () {{ readout.textContent = home; }});
+          el.addEventListener('focus', function () {{ readout.innerHTML = describe(el); }});
+          el.addEventListener('blur', function () {{ readout.textContent = home; }});
+        }});
+      }})();
+      </script>
     </div>
   </section>
   <section class="section white">

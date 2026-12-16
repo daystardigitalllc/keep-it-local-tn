@@ -5610,6 +5610,19 @@
       "claimed": false,
       "source": "Business website and Morgan County Tourism Alliance (https://www.tannershistoriccafe.com/)",
       "logo": "assets/logos/tanners-historic-cafe.png"
+    },
+    {
+      "name": "Preston's Steakhouse",
+      "category": "Restaurant",
+      "city": "Oneida",
+      "county": "Scott",
+      "address": "19787 Alberta St, Oneida, TN 37841",
+      "phone": "(423) 569-4158",
+      "website": "https://www.prestons-steakhouse.com/contact",
+      "hours": "Wed 3-9 pm, Thu-Sat noon-9 pm, Sun noon-5 pm",
+      "description": "This independent Oneida steakhouse serves grilled steaks and hickory-smoked barbecue.",
+      "claimed": false,
+      "source": "Business website and Discover Scott County (https://prestons-steakhouse.com/about-us)"
     }
   ]
 }

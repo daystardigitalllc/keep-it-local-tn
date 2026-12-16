@@ -4413,6 +4413,19 @@
    "description": "This locally owned downtown restaurant serves steaks and comfort food in a historic building.",
    "claimed": false,
    "source": "Fayetteville Main Street and Fayetteville Lincoln County Chamber of Commerce (https://www.fayettevillemainstreet.com/2025/8/18/21160/meet-flo-williams-of-cahoots-a-fayetteville-favorite-for-food-family-and-heart-since-1987)"
+  },
+  {
+   "name": "Paislee's Place",
+   "category": "Restaurant",
+   "city": "Petersburg",
+   "county": "Lincoln",
+   "address": "147 Railroad St, Petersburg, TN 37144",
+   "phone": "(931) 659-9548",
+   "website": "",
+   "hours": "Mon-Thu 6 am-2 pm, Fri-Sat 6 am-7 pm",
+   "description": "This family-owned Petersburg diner serves Southern breakfast, burgers and rotating lunch specials.",
+   "claimed": false,
+   "source": "Tennessee River Valley Geotourism, NewsChannel 5 and Restaurantji (https://tennesseerivervalleygeotourism.org/entries/paislees-place/b28afff0-9cc2-4909-9b48-aa3eb2da8827)"
   }
  ]
 }

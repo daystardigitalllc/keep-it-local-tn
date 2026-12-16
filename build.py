@@ -258,7 +258,7 @@ def header(prefix, title, description=""):
 <link rel="icon" type="image/png" sizes="512x512" href="{prefix}assets/kilt-icon-512.png">
 <link rel="icon" type="image/png" sizes="32x32" href="{prefix}assets/favicon-32.png">
 <link rel="apple-touch-icon" sizes="180x180" href="{prefix}assets/apple-touch-icon.png">
-<link rel="stylesheet" href="{prefix}assets/style.css?v=20261215-3">
+<link rel="stylesheet" href="{prefix}assets/style.css?v=20261215-4">
 </head>
 <body>
 <header class="site-header">
@@ -639,9 +639,10 @@ def home_page(businesses):
   <section class="section white">
     <div class="wrap">
       <h2 class="section-title">Browse by category</h2>
-      <div class="grid tiles">
+      <div class="scroller cat-scroller">
 {chr(10).join(cat_cards)}
       </div>
+      <p class="cat-all"><a href="categories/">See all {len(cat_cards)} categories A-Z</a></p>
     </div>
   </section>
   <section class="section county-search" id="search-by-county">
@@ -698,6 +699,36 @@ def category_page(cat, businesses):
       <p>Locally owned {esc(cat.lower())} businesses across Wilson County, Tennessee.</p>
     </div>
 {listing}
+  </div>
+</main>
+"""
+        + footer(prefix)
+    )
+
+
+def categories_page(businesses):
+    prefix = rel_prefix(1)
+    present = Counter(b["category"] for b in businesses)
+    rows = "\n".join(
+        f'      <li><a href="{prefix}category/{slugify(cat)}/">'
+        f'<span>{esc(cat)}</span>'
+        f'<span class="count">{n} listing{"s" if n != 1 else ""}</span></a></li>'
+        for cat, n in sorted(present.items())
+    )
+    return (
+        header(prefix, f"All categories - {SITE_NAME}",
+               "Every category of locally owned business listed on Keep It Local TN, A to Z.")
+        + f"""
+<main>
+  <div class="wrap">
+    <p class="crumb"><a href="{prefix}">Home</a> / Categories</p>
+    <div class="page-head">
+      <h1>All categories</h1>
+      <p>Every kind of locally owned business in the directory, A to Z.</p>
+    </div>
+    <ul class="cat-index">
+{rows}
+    </ul>
   </div>
 </main>
 """
@@ -1006,6 +1037,9 @@ def main():
     # Home.
     write_page(DIST / "index.html", home_page(businesses))
 
+    # All-categories index.
+    write_page(DIST / "categories" / "index.html", categories_page(businesses))
+
     # Category pages.
     for cat in cats:
         write_page(DIST / "category" / slugify(cat) / "index.html",
@@ -1052,7 +1086,7 @@ def main():
         f"User-agent: *\nAllow: /\nSitemap: https://{DOMAIN}/sitemap.xml\n",
         encoding="utf-8",
     )
-    urls = ["/", "/claim/", "/add-your-business/"]
+    urls = ["/", "/categories/", "/claim/", "/add-your-business/"]
     urls += [f"/category/{slugify(c)}/" for c in cats]
     urls += [f"/city/{slugify(c)}/" for c in cities]
     urls += [f"/county/{slugify(c)}/" for c in LIVE_COUNTIES]

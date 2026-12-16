@@ -5763,6 +5763,20 @@
       "claimed": false,
       "source": "Business website and Adventure Chattanooga (https://velocoffee.com/pages/contact)",
       "logo": "assets/logos/velo-coffee-roasters.png"
+    },
+    {
+      "name": "East Ridge Bicycles",
+      "category": "Sporting Goods",
+      "city": "East Ridge",
+      "county": "Hamilton",
+      "address": "5910 Ringgold Rd, East Ridge, TN 37412",
+      "phone": "(423) 894-9122",
+      "website": "https://www.eastridgebicycles.net/",
+      "hours": "Mon-Thu 10 am-7 pm, Fri 10 am-5 pm, Sun 1-4 pm",
+      "description": "This family-owned East Ridge bicycle shop sells bikes and accessories and offers fittings and repairs.",
+      "claimed": false,
+      "source": "Business website and Chattanooga-Hamilton County Regional Planning Agency (https://www.eastridgebicycles.net/contact-us)",
+      "logo": "assets/logos/east-ridge-bicycles.png"
     }
   ]
 }

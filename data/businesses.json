@@ -5513,7 +5513,8 @@
       "hours": "",
       "description": "This independent Ripley cafe serves coffee and food made with locally sourced ingredients.",
       "claimed": false,
-      "source": "Business website and Lauderdale County Local (https://www.kingdomcoffeeandcafe.com/)"
+      "source": "Business website and Lauderdale County Local (https://www.kingdomcoffeeandcafe.com/)",
+      "logo": "assets/logos/kingdom-coffee-cafe.png"
     },
     {
       "name": "SheBrews Coffee",

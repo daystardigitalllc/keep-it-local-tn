@@ -4183,6 +4183,33 @@
    "claimed": false,
    "source": "Business website and Franklin Business Directory (https://thefranklinantiquemall.com/)",
    "logo": "assets/logos/franklin-antique-mall.jpg"
+  },
+  {
+   "name": "Bell Buckle Coffee Shop & Book Swap",
+   "category": "Coffee Shop",
+   "city": "Bell Buckle",
+   "county": "Bedford",
+   "address": "2 Railroad Sq, Bell Buckle, TN 37020",
+   "phone": "(931) 813-3333",
+   "website": "https://www.bellbucklecoffeeshop.com/",
+   "hours": "Mon-Sat 7:30 am-4 pm",
+   "description": "This locally owned coffee shop serves breakfast, sandwiches and baked goods and hosts a book swap.",
+   "claimed": false,
+   "source": "Business website, Bell Buckle Chamber of Commerce and Experience Tennessee (https://www.bellbucklecoffeeshop.com/our-store)",
+   "logo": "assets/logos/bell-buckle-coffee-shop-book-swap.png"
+  },
+  {
+   "name": "Bell Buckle Cafe",
+   "category": "Restaurant",
+   "city": "Bell Buckle",
+   "county": "Bedford",
+   "address": "16 Railroad Sq E, Bell Buckle, TN 37020",
+   "phone": "(931) 389-9693",
+   "website": "",
+   "hours": "Wed-Sat 10:30 am-8 pm, Sun 11 am-5 pm",
+   "description": "This family-owned Railroad Square restaurant serves Southern comfort food.",
+   "claimed": false,
+   "source": "WhereOrg and Roadtrippers (https://www.whereorg.com/bell-buckle-cafe-14993367)"
   }
  ]
 }

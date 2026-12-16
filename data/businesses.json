@@ -4700,6 +4700,19 @@
    "description": "This independent coffee shop on the Erin square serves espresso drinks and breakfast sandwiches.",
    "claimed": false,
    "source": "CoffeeDelish and Restaurant Guru (https://coffeedelish.com/listing/houston-county-coffee-company/)"
+  },
+  {
+   "name": "The 1822 Coffee Co.",
+   "category": "Coffee Shop",
+   "city": "Huntingdon",
+   "county": "Carroll",
+   "address": "19704 E Main St, Huntingdon, TN 38344",
+   "phone": "(731) 986-1822",
+   "website": "",
+   "hours": "Mon-Fri 7 am-2 pm, Sat 8 am-noon",
+   "description": "This locally owned downtown coffee shop serves espresso drinks, pastries and sandwiches.",
+   "claimed": false,
+   "source": "Downtown Huntingdon and Restaurantji (https://www.restaurantji.com/tn/huntingdon/the-1822-coffee-co-/)"
   }
  ]
 }

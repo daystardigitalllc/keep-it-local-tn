@@ -3498,6 +3498,19 @@
    "claimed": false,
    "source": "Business website and Field & Cattle; address checked with Census geocoder (https://blackeyfarms.com/directions/)",
    "logo": "assets/logos/blackey-farms.png"
+  },
+  {
+   "name": "Peaceful Passage Doula Service",
+   "category": "Doula",
+   "city": "Lebanon",
+   "county": "Wilson",
+   "address": "",
+   "phone": "(615) 476-2912",
+   "website": "",
+   "hours": "Monday-Friday 6am-5pm",
+   "description": "End-of-life doula service in Lebanon, Tennessee. Amanda Netherton provides compassionate support, advance care planning, and vigil support for individuals and their loved ones during life's final transitions.",
+   "claimed": true,
+   "source": "Owner submitted via keepitlocaltn.com form"
   }
  ]
 }

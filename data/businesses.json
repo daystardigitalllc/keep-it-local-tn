@@ -4806,6 +4806,20 @@
    "description": "This independent Brownsville barbecue restaurant serves pit-smoked pork and ribs.",
    "claimed": false,
    "source": "Tennessee Home and Farm and Better Business Bureau (https://tnhomeandfarm.com/food/restaurants/the-queen-of-barbecue-in-brownsville/)"
+  },
+  {
+   "name": "Cotton's Cafe",
+   "category": "Restaurant",
+   "city": "Trenton",
+   "county": "Gibson",
+   "address": "200 W Eaton St, Trenton, TN 38382",
+   "phone": "(731) 855-1075",
+   "website": "",
+   "hours": "",
+   "description": "This locally owned Trenton cafe serves Southern home-style meals.",
+   "claimed": false,
+   "source": "Greater Gibson County Chamber of Commerce and Tripadvisor (https://www.gibsoncountytn.com/the-chamber/business-directory/restaurant-food-and-beverages/201-cotton-s-caf)",
+   "logo": "assets/logos/cotton-s-cafe.jpg"
   }
  ]
 }

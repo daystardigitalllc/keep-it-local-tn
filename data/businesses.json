@@ -5623,6 +5623,19 @@
       "description": "This independent Oneida steakhouse serves grilled steaks and hickory-smoked barbecue.",
       "claimed": false,
       "source": "Business website and Discover Scott County (https://prestons-steakhouse.com/about-us)"
+    },
+    {
+      "name": "Old Town Hall & Cafe",
+      "category": "Restaurant",
+      "city": "Covington",
+      "county": "Tipton",
+      "address": "110 E Court Sq, Covington, TN 38019",
+      "phone": "(901) 475-0502",
+      "website": "https://www.oldtownhallandcafe.com/",
+      "hours": "Mon-Sat 10:30 am-2 pm",
+      "description": "This independent lunch spot serves soups, salads and sandwiches in a historic building on the Covington square.",
+      "claimed": false,
+      "source": "Business website and Main Street Covington (https://www.oldtownhallandcafe.com/)"
     }
   ]
 }

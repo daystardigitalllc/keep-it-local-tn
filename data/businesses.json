@@ -4521,6 +4521,20 @@
    "claimed": false,
    "source": "Business website and Maury County Chamber & Economic Alliance (https://columbiahealthfoods.com/our-story-1)",
    "logo": "assets/logos/columbia-health-foods.png"
+  },
+  {
+   "name": "The LOCAL Place",
+   "category": "Coffee Shop",
+   "city": "Centerville",
+   "county": "Hickman",
+   "address": "111 S Public Square, Centerville, TN 37033",
+   "phone": "(931) 729-3481",
+   "website": "https://www.thelocalplacetn.com/",
+   "hours": "Mon-Fri 6 am-6 pm, Sat 9 am-6 pm",
+   "description": "This family-owned cafe on the Centerville square serves espresso, lunch and homemade ice cream.",
+   "claimed": false,
+   "source": "Business website and Local Coffee Shops (https://www.thelocalplacetn.com/)",
+   "logo": "assets/logos/the-local-place.png"
   }
  ]
 }

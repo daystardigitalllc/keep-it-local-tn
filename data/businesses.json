@@ -5707,6 +5707,34 @@
       "claimed": false,
       "source": "Business website and The Annotated Nashville (https://alkebulanimages.com/contact)",
       "logo": "assets/logos/alkebu-lan-images.png"
+    },
+    {
+      "name": "Muddy's Bake Shop",
+      "category": "Bakery",
+      "city": "Memphis",
+      "county": "Shelby",
+      "address": "2497 Broad Ave, Memphis, TN 38112",
+      "phone": "(901) 683-8844",
+      "website": "https://www.muddysbakeshop.com/",
+      "hours": "Wed-Fri 10 am-5:30 pm, Sat 10 am-4 pm",
+      "description": "This locally operated Memphis bakery sells cakes, cupcakes, pies and seasonal treats at its Broad Avenue shop.",
+      "claimed": false,
+      "source": "Business website and published ownership transition (https://www.muddysbakeshop.com/pages/location)",
+      "logo": "assets/logos/muddy-s-bake-shop.svg"
+    },
+    {
+      "name": "Victory Bicycle Studio",
+      "category": "Sporting Goods",
+      "city": "Memphis",
+      "county": "Shelby",
+      "address": "2549 Broad Ave, Memphis, TN 38112",
+      "phone": "(901) 746-8466",
+      "website": "https://victorybicyclestudio.com/",
+      "hours": "Tue-Fri 11 am-6 pm, Sat 11 am-4 pm, Sun 1-4 pm",
+      "description": "This independent Memphis bicycle shop sells bikes and accessories and offers repairs and professional bike fitting.",
+      "claimed": false,
+      "source": "Business website and Greater Memphis Chamber (https://victorybicyclestudio.com/pages/studio)",
+      "logo": "assets/logos/victory-bicycle-studio.png"
     }
   ]
 }

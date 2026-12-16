@@ -1220,14 +1220,18 @@ def main():
     # Unknown URLs get a real 404.
     write_page(DIST / "404.html", not_found_page())
 
-    # Files that never need the Pages middleware are served as plain static
-    # files, so they don't count against Cloudflare's daily Functions limit.
+    # Only the form and the near-you lookup run code. Every page and file is
+    # served static, so it doesn't count against Cloudflare's daily request limit.
     (DIST / "_routes.json").write_text(json.dumps({
-        "version": 1,
-        "include": ["/*"],
-        "exclude": ["/assets/*", "/robots.txt", "/sitemap.xml",
-                    "/search-index.json", "/nearby.json", "/favicon.ico"],
+        "version": 1, "include": ["/api/*"], "exclude": [],
     }, indent=2) + "\n", encoding="utf-8")
+
+    # Keep the *.pages.dev copies out of Google.
+    (DIST / "_headers").write_text(
+        "https://:project.pages.dev/*\n  X-Robots-Tag: noindex\n\n"
+        "https://:version.:project.pages.dev/*\n  X-Robots-Tag: noindex\n",
+        encoding="utf-8",
+    )
 
     # Client side search index.
     index = [

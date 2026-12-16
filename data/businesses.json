@@ -6033,6 +6033,20 @@
       "description": "This independent Dyersburg florist makes arrangements for weddings, gifts and other occasions.",
       "claimed": false,
       "source": "Dyersburg and Dyer County Chamber, Dyer Local and LocalFlowerShop (https://dyerlocal.com/dyersburg/sweet-peas-florist)"
+    },
+    {
+      "name": "Reelfoot Brewing Company",
+      "category": "Brewery",
+      "city": "Union City",
+      "county": "Obion",
+      "address": "130 S First St, Union City, TN 38261",
+      "phone": "",
+      "website": "",
+      "hours": "",
+      "description": "This independently owned downtown Union City brewery pours beers brewed on site and serves small bites in its taproom.",
+      "claimed": false,
+      "source": "Main Street Union City and verified Untappd venue page (https://www.mainstreetunioncity.com/eat-downtown/)",
+      "logo": "assets/logos/reelfoot-brewing-company.jpg"
     }
   ]
 }

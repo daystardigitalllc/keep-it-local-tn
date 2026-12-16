@@ -5366,6 +5366,20 @@
       "claimed": false,
       "source": "Business website and Upper Cumberland Tourism Association (https://bertdriver.com/contact-us)",
       "logo": "assets/logos/bert-driver-nursery.webp"
+    },
+    {
+      "name": "Tennessee Pewter",
+      "category": "Gift Shop",
+      "city": "Somerville",
+      "county": "Fayette",
+      "address": "16030 Hwy 64, Somerville, TN 38068",
+      "phone": "(901) 465-2609",
+      "website": "https://tnpewter.com/",
+      "hours": "By appointment",
+      "description": "This independently owned Somerville workshop makes pewter tableware, ornaments and gifts.",
+      "claimed": false,
+      "source": "Business website and Town of Somerville directory (https://tnpewter.com/how-to-order/store-hours/)",
+      "logo": "assets/logos/tennessee-pewter.png"
     }
   ]
 }

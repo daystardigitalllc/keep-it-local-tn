@@ -4861,6 +4861,20 @@
    "claimed": false,
    "source": "Business website and Downtown Knoxville directory (https://unionavebooks.com/)",
    "logo": "assets/logos/union-ave-books.png"
+  },
+  {
+   "name": "The Book & Cover",
+   "category": "Bookstore",
+   "city": "Chattanooga",
+   "county": "Hamilton",
+   "address": "1310 Hanover St, Chattanooga, TN 37405",
+   "phone": "(423) 654-3296",
+   "website": "https://thebookandcover.com/",
+   "hours": "",
+   "description": "This independent Chattanooga bookstore sells books for adults and children and hosts book clubs and author events.",
+   "claimed": false,
+   "source": "Business website and The Chattanooga Pulse (https://thebookandcover.com/)",
+   "logo": "assets/logos/the-book-cover.png"
   }
  ]
 }

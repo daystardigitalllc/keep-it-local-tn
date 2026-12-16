@@ -5338,6 +5338,20 @@
       "claimed": true,
       "source": "Owner submitted via keepitlocaltn.com form",
       "logo": "assets/logos/concrete-solutions.png"
+    },
+    {
+      "name": "Besso's Coffee",
+      "category": "Coffee Shop",
+      "city": "Henderson",
+      "county": "Chester",
+      "address": "112 W Main St, Henderson, TN 38340",
+      "phone": "(731) 520-2233",
+      "website": "https://bessoscoffee.com/",
+      "hours": "Mon-Sat 5:30 am-11:30 pm",
+      "description": "This independently owned downtown Henderson coffeehouse serves coffee, paninis, pastries and smoothies.",
+      "claimed": false,
+      "source": "Business website and Southwest Tennessee Tourism Association (https://bessoscoffee.com/)",
+      "logo": "assets/logos/besso-s-coffee.png"
     }
   ]
 }

@@ -4618,6 +4618,20 @@
    "claimed": false,
    "source": "Business website, The Camden Chronicle and Restaurantji (https://cwsteakhouse.com/contact-us)",
    "logo": "assets/logos/country-western-steakhouse.png"
+  },
+  {
+   "name": "Southside Cafe",
+   "category": "Restaurant",
+   "city": "Paris",
+   "county": "Henry",
+   "address": "849 Volunteer Dr Ste 1, Paris, TN 38242",
+   "phone": "(731) 407-4694",
+   "website": "https://www.southsidecafeparis.com/",
+   "hours": "Mon-Sat 6 am-9 pm, Sun 8 am-3 pm",
+   "description": "This Paris diner serves Southern breakfasts, fried catfish and weekday meat-and-three lunches.",
+   "claimed": false,
+   "source": "Business website and Henry County Now (https://www.southsidecafeparis.com/find-us)",
+   "logo": "assets/logos/southside-cafe.webp"
   }
  ]
 }

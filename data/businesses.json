@@ -5447,6 +5447,19 @@
       "description": "This independent Sneedville diner serves sandwiches and other casual American food.",
       "claimed": false,
       "source": "Hancock County events and business directory and Restaurant Guru (https://www.hancockcoevents.com/directory.html)"
+    },
+    {
+      "name": "Mollie Monday's",
+      "category": "Restaurant",
+      "city": "Savannah",
+      "county": "Hardin",
+      "address": "295 Eureka St, Savannah, TN 38372",
+      "phone": "(731) 925-9334",
+      "website": "",
+      "hours": "",
+      "description": "This independently operated Savannah restaurant serves Southern home cooking.",
+      "claimed": false,
+      "source": "Hardin County Chamber of Commerce and Restaurantji (https://www.hardincochamber.com/business-directory/489/mollie-mondays-restaurant/)"
     }
   ]
 }

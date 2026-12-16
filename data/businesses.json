@@ -4779,6 +4779,20 @@
    "description": "This downtown cafe in a former bus station serves coffee, baked goods and home-style meals.",
    "claimed": false,
    "source": "Business website and Dyersburg/Dyer County Chamber of Commerce (https://www.busstopdyersburg.com/)"
+  },
+  {
+   "name": "Flowers With Sass",
+   "category": "Florist",
+   "city": "Union City",
+   "county": "Obion",
+   "address": "611 E Reelfoot Ave Ste D, Union City, TN 38261",
+   "phone": "(731) 507-0443",
+   "website": "https://flowerswithsass.com/",
+   "hours": "Mon-Fri 9 am-5 pm",
+   "description": "This locally owned Union City florist makes bouquets and arrangements for everyday gifts, weddings and events.",
+   "claimed": false,
+   "source": "Business website and BloomNation owner profile (https://flowerswithsass.com/consultation/)",
+   "logo": "assets/logos/flowers-with-sass.jpg"
   }
  ]
 }

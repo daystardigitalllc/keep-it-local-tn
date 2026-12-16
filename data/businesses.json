@@ -4386,6 +4386,33 @@
    "description": "This locally owned florist makes fresh flower arrangements and sells plants and gift baskets.",
    "claimed": false,
    "source": "Business website and SuperPages (https://www.simpleexpressionsdecherd.com/about-us)"
+  },
+  {
+   "name": "The Revolutionary Tavern",
+   "category": "Restaurant",
+   "city": "Fayetteville",
+   "county": "Lincoln",
+   "address": "105 Main Ave S, Fayetteville, TN 37334",
+   "phone": "(931) 297-2154",
+   "website": "https://revolutionarytavern.com/",
+   "hours": "Mon-Tue and Thu 11 am-9 pm, Fri-Sat 11 am-11 pm, Sun 10 am-3 pm",
+   "description": "This locally owned downtown tavern serves steaks, burgers and Sunday brunch in a dining room themed around the American Revolution.",
+   "claimed": false,
+   "source": "Business website and Fayetteville Main Street (https://revolutionarytavern.com/)",
+   "logo": "assets/logos/the-revolutionary-tavern.png"
+  },
+  {
+   "name": "Cahoots Restaurant",
+   "category": "Restaurant",
+   "city": "Fayetteville",
+   "county": "Lincoln",
+   "address": "114 Market St W, Fayetteville, TN 37334",
+   "phone": "(931) 433-1173",
+   "website": "",
+   "hours": "",
+   "description": "This locally owned downtown restaurant serves steaks and comfort food in a historic building.",
+   "claimed": false,
+   "source": "Fayetteville Main Street and Fayetteville Lincoln County Chamber of Commerce (https://www.fayettevillemainstreet.com/2025/8/18/21160/meet-flo-williams-of-cahoots-a-fayetteville-favorite-for-food-family-and-heart-since-1987)"
   }
  ]
 }

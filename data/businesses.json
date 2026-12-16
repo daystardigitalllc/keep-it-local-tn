@@ -4453,6 +4453,33 @@
    "description": "This third-generation furniture store sells home furnishings on the historic Lewisburg square.",
    "claimed": false,
    "source": "City of Lewisburg and Better Business Bureau (https://www.bbb.org/us/tn/lewisburg/profile/furniture-stores/hamlin-bolling-furniture-co-0573-37095216)"
+  },
+  {
+   "name": "Little Rozie's Flower Co.",
+   "category": "Florist",
+   "city": "Cornersville",
+   "county": "Marshall",
+   "address": "503 N Main St, Cornersville, TN 37047",
+   "phone": "(931) 293-2259",
+   "website": "https://littlerozies.com/",
+   "hours": "Mon and Sat 8 am-noon, Tue-Fri 8 am-4 pm. Saturday hours may vary for events.",
+   "description": "This locally owned florist makes bouquets and arrangements for delivery, weddings and other occasions.",
+   "claimed": false,
+   "source": "Business website and LocalFlowerShop (https://littlerozies.com/)",
+   "logo": "assets/logos/little-rozie-s-flower-co.png"
+  },
+  {
+   "name": "Old Delina Country Store",
+   "category": "Restaurant",
+   "city": "Cornersville",
+   "county": "Marshall",
+   "address": "4397 John Barnes Rd, Cornersville, TN 37047",
+   "phone": "(931) 659-6958",
+   "website": "",
+   "hours": "",
+   "description": "This family-run country store serves burgers and fried pies and stocks groceries and antiques.",
+   "claimed": false,
+   "source": "Tennessee Home and Farm and Experience Tennessee (https://tnhomeandfarm.com/food/old-delina-country-stores-charm-keeps-folks-coming-back-for-more/)"
   }
  ]
 }

@@ -4113,6 +4113,34 @@
    "description": "This family-owned cafe serves coffee and pastries and sells Bibles and gifts in downtown Murfreesboro.",
    "claimed": false,
    "source": "Business website and Rutherford County tourism (https://visitrutherfordtn.com/vendor/bibles-and-coffee3399/)"
+  },
+  {
+   "name": "Memories Bar & Grill",
+   "category": "Restaurant",
+   "city": "La Vergne",
+   "county": "Rutherford",
+   "address": "574 Waldron Rd, La Vergne, TN 37086",
+   "phone": "(877) 798-5945",
+   "website": "https://memoriesbargrill.com/",
+   "hours": "Mon-Wed 3 pm-midnight, Thu and Sun 11 am-midnight, Fri-Sat 11 am-1 am",
+   "description": "This veteran-owned La Vergne bar and grill serves food and drinks and hosts live music.",
+   "claimed": false,
+   "source": "Business website and Restaurantji (https://memoriesbargrill.com/)",
+   "logo": "assets/logos/memories-bar-grill.png"
+  },
+  {
+   "name": "Landmark Booksellers",
+   "category": "Bookstore",
+   "city": "Franklin",
+   "county": "Williamson",
+   "address": "114 E Main St, Franklin, TN 37064",
+   "phone": "(615) 791-6400",
+   "website": "https://www.landmarkbooksellers.com/",
+   "hours": "Daily 9 am-7 pm",
+   "description": "This independent Franklin bookstore sells new, used and rare books and hosts author events.",
+   "claimed": false,
+   "source": "Business website and Franklin Business Directory (https://www.landmarkbooksellers.com/)",
+   "logo": "assets/logos/landmark-booksellers.png"
   }
  ]
 }

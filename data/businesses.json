@@ -5151,6 +5151,20 @@
    "claimed": false,
    "source": "Business website and Tennessee Department of Agriculture Pick Tennessee Products (https://highlandmanorwinery.com/contact-us/)",
    "logo": "assets/logos/highland-manor-winery.png"
+  },
+  {
+   "name": "Mel's Old Times Cafe",
+   "category": "Restaurant",
+   "city": "Spencer",
+   "county": "Van Buren",
+   "address": "467 College St, Spencer, TN 38585",
+   "phone": "(931) 946-2873",
+   "website": "",
+   "hours": "",
+   "description": "This independent Spencer diner serves breakfast and Southern country cooking.",
+   "claimed": false,
+   "source": "City of Spencer, Van Buren–Spencer Chamber and Dunlap Directory (https://www.cityofspencertn.com/business/)",
+   "logo": "assets/logos/mel-s-old-times-cafe.webp"
   }
  ]
 }

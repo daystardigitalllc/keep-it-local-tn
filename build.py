@@ -914,6 +914,7 @@ def claim_page():
       <li>We check it against the listing, mark it claimed, and fix anything you flagged, usually the same day.</li>
     </ol>
     <form class="claim" id="claim-form">
+      <div aria-hidden="true" style="position:absolute;left:-9999px"><input type="text" name="website" tabindex="-1" autocomplete="off"></div>
       <label for="claim-business">Business name</label>
       <input id="claim-business" name="business_name" type="text" required>
       <label for="claim-owner">Your name</label>
@@ -978,6 +979,7 @@ def add_page():
       <li>Your listing goes live with the Owner Verified badge, usually the same day.</li>
     </ol>
     <form class="claim" id="add-form">
+      <div aria-hidden="true" style="position:absolute;left:-9999px"><input type="text" name="website" tabindex="-1" autocomplete="off"></div>
       <label for="add-business">Business name</label>
       <input id="add-business" name="business_name" type="text" required>
       <label for="add-owner">Your name</label>
@@ -1001,7 +1003,7 @@ def add_page():
 {cat_options}
       </datalist>
       <label for="add-website">Website address, if you have one</label>
-      <input id="add-website" name="website" type="text" placeholder="Example: yoursite.com">
+      <input id="add-website" name="business_website" type="text" placeholder="Example: yoursite.com">
       <label for="add-hours">Hours, if you want them shown</label>
       <input id="add-hours" name="hours" type="text" placeholder="Example: Mon-Fri 8 to 5, Sat 9 to 2">
       <label for="add-description">Anything else we should know</label>

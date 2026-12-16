@@ -5245,6 +5245,19 @@
    "claimed": false,
    "source": "Clay County Partnership Chamber of Commerce and Restaurantji (https://dalehollowtennessee.com/project/old-town-grill/)",
    "logo": "assets/logos/old-town-grill.jpg"
+  },
+  {
+   "name": "Dixie Cafe",
+   "category": "Restaurant",
+   "city": "Byrdstown",
+   "county": "Pickett",
+   "address": "31 Courthouse Sq, Byrdstown, TN 38549",
+   "phone": "(931) 864-6535",
+   "website": "http://www.dixiecafebyrdstown.com/",
+   "hours": "",
+   "description": "This owner-operated restaurant on the Byrdstown square serves home-style meals and hosts live music.",
+   "claimed": false,
+   "source": "Business website and Dale Hollow Lake tourism directory (https://dalehollow.com/display-listing/dixie-cafe/)"
   }
  ]
 }

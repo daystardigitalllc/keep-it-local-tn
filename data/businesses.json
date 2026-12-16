@@ -5434,6 +5434,19 @@
       "description": "This family-run Mountain City coffee shop roasts small batches and serves espresso drinks and tea.",
       "claimed": false,
       "source": "Business websites and High Country Food Hub (https://knowbettercoffee.square.site/)"
+    },
+    {
+      "name": "Michael's Family Diner",
+      "category": "Restaurant",
+      "city": "Sneedville",
+      "county": "Hancock",
+      "address": "135 Campbell Dr, Sneedville, TN 37869",
+      "phone": "(423) 733-4163",
+      "website": "",
+      "hours": "Mon-Thu 7 am-7 pm, Fri 7 am-8 pm",
+      "description": "This independent Sneedville diner serves sandwiches and other casual American food.",
+      "claimed": false,
+      "source": "Hancock County events and business directory and Restaurant Guru (https://www.hancockcoevents.com/directory.html)"
     }
   ]
 }

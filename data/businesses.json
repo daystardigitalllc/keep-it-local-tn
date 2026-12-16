@@ -5096,6 +5096,19 @@
    "claimed": false,
    "source": "Business website, Sequatchie County Chamber and SValleyNow (https://www.sequatchie.com/connections/51296-cookie-jar-cafe/)",
    "logo": "assets/logos/cookie-jar-cafe.jpg"
+  },
+  {
+   "name": "The Pour House Bistro",
+   "category": "Restaurant",
+   "city": "Crossville",
+   "county": "Cumberland",
+   "address": "42 North St, Crossville, TN 38555",
+   "phone": "(931) 456-0066",
+   "website": "https://www.thepourhousebistro.com/",
+   "hours": "Tue-Sat 11 am-9 pm",
+   "description": "This independent bistro serves lunch, bar bites and dinner behind Crossville’s historic train depot.",
+   "claimed": false,
+   "source": "Business website and local listings (https://www.thepourhousebistro.com/)"
   }
  ]
 }

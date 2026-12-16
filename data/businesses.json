@@ -5258,6 +5258,19 @@
    "description": "This owner-operated restaurant on the Byrdstown square serves home-style meals and hosts live music.",
    "claimed": false,
    "source": "Business website and Dale Hollow Lake tourism directory (https://dalehollow.com/display-listing/dixie-cafe/)"
+  },
+  {
+   "name": "Maple Creek Bistro",
+   "category": "Restaurant",
+   "city": "Kingston",
+   "county": "Roane",
+   "address": "1000 Ladd Landing Blvd Ste 120, Kingston, TN 37763",
+   "phone": "(865) 248-8430",
+   "website": "https://www.maplecreekbistrotn.com/",
+   "hours": "Tue-Sat 4-10 pm",
+   "description": "This locally owned dinner bistro serves seasonal desserts, weekly specials and cocktails in Kingston’s Ladd Landing area.",
+   "claimed": false,
+   "source": "Business website and Roane Chamber of Commerce (https://www.maplecreekbistrotn.com/)"
   }
  ]
 }

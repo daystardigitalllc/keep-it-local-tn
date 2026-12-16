@@ -4359,6 +4359,33 @@
    "claimed": false,
    "source": "Business website, Franklin County Chamber of Commerce and Winchester Downtown (https://www.filostavern.com/location)",
    "logo": "assets/logos/filo-s-tavern.png"
+  },
+  {
+   "name": "Sunrise The Breakfast Place",
+   "category": "Restaurant",
+   "city": "Decherd",
+   "county": "Franklin",
+   "address": "42 E Heikens Dr, Decherd, TN 37324",
+   "phone": "(931) 962-3355",
+   "website": "https://sunrisethebreakfastplace.com/",
+   "hours": "Tue-Sun 6 am-12:30 pm",
+   "description": "This family-owned breakfast restaurant serves pancakes, waffles, eggs and other Southern breakfast dishes.",
+   "claimed": false,
+   "source": "Business website and Restaurantji (https://sunrisethebreakfastplace.com/contact-us/)",
+   "logo": "assets/logos/sunrise-the-breakfast-place.png"
+  },
+  {
+   "name": "Simple Expressions",
+   "category": "Florist",
+   "city": "Decherd",
+   "county": "Franklin",
+   "address": "1212 W Main St, Decherd, TN 37324",
+   "phone": "(931) 967-0370",
+   "website": "https://www.simpleexpressionsdecherd.com/about-us",
+   "hours": "",
+   "description": "This locally owned florist makes fresh flower arrangements and sells plants and gift baskets.",
+   "claimed": false,
+   "source": "Business website and SuperPages (https://www.simpleexpressionsdecherd.com/about-us)"
   }
  ]
 }

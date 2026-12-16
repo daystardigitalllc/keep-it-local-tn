@@ -4535,6 +4535,20 @@
    "claimed": false,
    "source": "Business website and Local Coffee Shops (https://www.thelocalplacetn.com/)",
    "logo": "assets/logos/the-local-place.png"
+  },
+  {
+   "name": "House Blend",
+   "category": "Coffee Shop",
+   "city": "Dickson",
+   "county": "Dickson",
+   "address": "124 N Main St, Dickson, TN 37055",
+   "phone": "(615) 446-3311",
+   "website": "https://www.houseblendonline.com/",
+   "hours": "Mon-Fri 6 am-9 pm, Sat 8 am-6 pm",
+   "description": "This locally owned downtown coffeehouse serves sandwiches, salads and soups and carries gifts.",
+   "claimed": false,
+   "source": "Business website and Visit Dickson (https://www.houseblendonline.com/contact)",
+   "logo": "assets/logos/house-blend.png"
   }
  ]
 }

@@ -5271,6 +5271,20 @@
    "description": "This locally owned dinner bistro serves seasonal desserts, weekly specials and cocktails in Kingston’s Ladd Landing area.",
    "claimed": false,
    "source": "Business website and Roane Chamber of Commerce (https://www.maplecreekbistrotn.com/)"
+  },
+  {
+   "name": "Hoskins Drug Store & Soda Fountain",
+   "category": "Pharmacy",
+   "city": "Clinton",
+   "county": "Anderson",
+   "address": "111 N Main St, Clinton, TN 37716",
+   "phone": "(865) 457-4340",
+   "website": "https://hoskinsdrugstoreandsodafountain.com/",
+   "hours": "Soda fountain Mon-Fri 8 am-4 pm, Sat 8 am-2 pm. Ice cream and drinks until 6 pm weekdays.",
+   "description": "This family-owned downtown Clinton pharmacy has a historic soda fountain serving breakfast, burgers and ice cream.",
+   "claimed": false,
+   "source": "Business website, Adventure Anderson and Tennessee General Assembly (https://hoskinsdrugstoreandsodafountain.com/)",
+   "logo": "assets/logos/hoskins-drug-store-soda-fountain.png"
   }
  ]
 }

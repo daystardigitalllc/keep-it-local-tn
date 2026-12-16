@@ -4726,6 +4726,20 @@
    "description": "This locally owned restaurant in downtown Lexington serves meals and hosts live acoustic performances.",
    "claimed": false,
    "source": "Business website and Henderson County Chamber of Commerce (https://mainmonroelex.com/)"
+  },
+  {
+   "name": "Dumplins Bistro & Bakery",
+   "category": "Bakery",
+   "city": "Jackson",
+   "county": "Madison",
+   "address": "31 Wiley Parker Rd Ste C, Jackson, TN 38305",
+   "phone": "(731) 664-4959",
+   "website": "https://dumplinsbistro.com/",
+   "hours": "",
+   "description": "This independent Jackson bakery and bistro makes cakes, rolls and desserts and serves sandwiches, salads and casseroles.",
+   "claimed": false,
+   "source": "Business website and Visit Jackson (https://dumplinsbistro.com/)",
+   "logo": "assets/logos/dumplins-bistro-bakery.png"
   }
  ]
 }

@@ -5421,6 +5421,19 @@
       "claimed": false,
       "source": "Business website, Crockett Local and The Crockett County Times (https://harvestfarmcafe.com/)",
       "logo": "assets/logos/harvest-farmstand-cafe.jpg"
+    },
+    {
+      "name": "Know Better Coffee",
+      "category": "Coffee Shop",
+      "city": "Mountain City",
+      "county": "Johnson",
+      "address": "130 Depot St, Mountain City, TN 37683",
+      "phone": "(423) 501-1222",
+      "website": "https://knowbettercoffee.co/",
+      "hours": "",
+      "description": "This family-run Mountain City coffee shop roasts small batches and serves espresso drinks and tea.",
+      "claimed": false,
+      "source": "Business websites and High Country Food Hub (https://knowbettercoffee.square.site/)"
     }
   ]
 }

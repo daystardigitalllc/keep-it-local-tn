@@ -1,74 +1,34 @@
 {
- "Lebanon": {
-  "lat": 36.20786,
-  "lng": -86.28952
- },
- "Mt. Juliet": {
-  "lat": 36.19937,
-  "lng": -86.519
- },
- "Watertown": {
-  "lat": 36.09921,
-  "lng": -86.12333
- },
- "Norene": {
-  "lat": 36.06678,
-  "lng": -86.24465
- },
- "Statesville": {
-  "lat": 36.01997,
-  "lng": -86.12478
- },
- "Gladeville": {
-  "lat": 36.12143,
-  "lng": -86.41633
- },
- "Laguardo": {
-  "lat": 36.29311,
-  "lng": -86.44377
- },
- "Hendersonville": {
-  "lat": 36.30477,
-  "lng": -86.62
- },
- "Gallatin": {
-  "lat": 36.38838,
-  "lng": -86.44666
- },
- "Portland": {
-  "lat": 36.58171,
-  "lng": -86.51638
- },
- "White House": {
-  "lat": 36.46354,
-  "lng": -86.658
- },
- "Goodlettsville": {
-  "lat": 36.36628,
-  "lng": -86.64902
- },
- "Millersville": {
-  "lat": 36.39675,
-  "lng": -86.71083
- },
- "Westmoreland": {
-  "lat": 36.56199,
-  "lng": -86.24804
- },
- "Cottontown": {
-  "lat": 36.45139,
-  "lng": -86.53806
- },
- "Bethpage": {
-  "lat": 36.48167,
-  "lng": -86.31194
- },
- "Castalian Springs": {
-  "lat": 36.39361,
-  "lng": -86.30806
- },
- "Murfreesboro": {
-  "lat": 35.84562,
-  "lng": -86.39027
- }
+  "Lebanon": {
+    "lat": 36.20786,
+    "lng": -86.28952
+  },
+  "Mt. Juliet": {
+    "lat": 36.19937,
+    "lng": -86.519
+  },
+  "Watertown": {
+    "lat": 36.09921,
+    "lng": -86.12333
+  },
+  "Norene": {
+    "lat": 36.06678,
+    "lng": -86.24465
+  },
+  "Statesville": {
+    "lat": 36.01997,
+    "lng": -86.12478
+  },
+  "Gladeville": {
+    "lat": 36.12143,
+    "lng": -86.41633
+  },
+  "Laguardo": {
+    "lat": 36.29311,
+    "lng": -86.44377
+  },
+  "Chapel Hill": {
+    "lat": 35.62806,
+    "lng": -86.69611
+  }
 }

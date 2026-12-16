@@ -6061,6 +6061,19 @@
       "claimed": false,
       "source": "Business website, Greater Gibson County Chamber and Our Jackson Home (https://www.gibsoncountytn.com/the-chamber/business-directory/restaurant-food-and-beverages/497-a-third-place-coffee-and-books)",
       "logo": "assets/logos/a-third-place-coffee-books.png"
+    },
+    {
+      "name": "Hank's Corner Grille",
+      "category": "Restaurant",
+      "city": "Tracy City",
+      "county": "Grundy",
+      "address": "24 Main St, Tracy City, TN 37387",
+      "phone": "(931) 592-4499",
+      "website": "",
+      "hours": "",
+      "description": "This independent Tracy City restaurant serves burgers, sandwiches and other grill fare on Main Street.",
+      "claimed": false,
+      "source": "Visit Tracy City and Restaurantji (https://www.visittracycity.com/things-to-do)"
     }
   ]
 }

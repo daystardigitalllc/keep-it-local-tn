@@ -5555,6 +5555,20 @@
       "claimed": false,
       "source": "Business website and Tripadvisor (https://angelasmiamigrill.com/)",
       "logo": "assets/logos/angela-s-miami-grill.png"
+    },
+    {
+      "name": "Moody Cat Coffee Shop",
+      "category": "Coffee Shop",
+      "city": "Selmer",
+      "county": "McNairy",
+      "address": "114 Houston Ave, Selmer, TN 38375",
+      "phone": "(731) 453-0059",
+      "website": "https://moodycatcoffeeshop.com/",
+      "hours": "Mon-Fri 6:30 am-5 pm, Sat 8 am-3 pm",
+      "description": "This independent Selmer coffee shop serves specialty drinks and has a drive-through window.",
+      "claimed": false,
+      "source": "Business website and Restaurant Guru (https://moodycatcoffeeshop.com/)",
+      "logo": "assets/logos/moody-cat-coffee-shop.png"
     }
   ]
 }

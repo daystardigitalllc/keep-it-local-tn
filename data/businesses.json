@@ -5123,6 +5123,20 @@
    "claimed": false,
    "source": "City of Pikeville, Visit Pikeville and Restaurantji (https://pikevilletn.com/restaurants/)",
    "logo": "assets/logos/creek-side-cafe.png"
+  },
+  {
+   "name": "Harmony House Coffee",
+   "category": "Coffee Shop",
+   "city": "Dayton",
+   "county": "Rhea",
+   "address": "378 1st Ave Ste B, Dayton, TN 37321",
+   "phone": "(423) 570-7656",
+   "website": "",
+   "hours": "Mon-Fri 7 am-5 pm, Sat 8 am-noon",
+   "description": "This independent downtown Dayton coffeehouse roasts coffee and serves espresso drinks and tea.",
+   "claimed": false,
+   "source": "Business website and Dayton City Council records (https://harmonyhousecoffee.com/)",
+   "logo": "assets/logos/harmony-house-coffee.png"
   }
  ]
 }

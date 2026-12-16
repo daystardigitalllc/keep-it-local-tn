@@ -4223,6 +4223,60 @@
    "description": "This family-run Bell Buckle shop sells antiques and serves hand-dipped ice cream, homemade waffle cones and fried pies.",
    "claimed": false,
    "source": "Bell Buckle Chamber of Commerce and Experience Tennessee (https://bellbucklechamber.com/member/bluebird-antiques-and-ice-cream-parlor-2/)"
+  },
+  {
+   "name": "The Artist's Hoard",
+   "category": "Art Supply Store",
+   "city": "Shelbyville",
+   "county": "Bedford",
+   "address": "876 Union St, Shelbyville, TN 37160",
+   "phone": "(931) 492-4186",
+   "website": "https://theartistshoard.com/",
+   "hours": "Tue-Fri 11 am-7 pm, Sat 10 am-6 pm",
+   "description": "This independent art supply shop carries stationery and craft supplies and hosts classes and workshops.",
+   "claimed": false,
+   "source": "Business website and Honey Bee Stamps retailer directory (https://theartistshoard.com/pages/about-us)",
+   "logo": "assets/logos/the-artist-s-hoard.png"
+  },
+  {
+   "name": "Musgrave Pencil Company",
+   "category": "Manufacturer",
+   "city": "Shelbyville",
+   "county": "Bedford",
+   "address": "701 W Lane St, Shelbyville, TN 37160",
+   "phone": "(931) 684-3611",
+   "website": "https://musgravepencil.com/",
+   "hours": "",
+   "description": "This family-owned Shelbyville factory makes pencils and sells them online. The factory has no retail storefront.",
+   "claimed": false,
+   "source": "Business website and Made in Tennessee (https://madeintn.org/musgrave-pencil-company)",
+   "logo": "assets/logos/musgrave-pencil-company.png"
+  },
+  {
+   "name": "Pope's Cafe",
+   "category": "Restaurant",
+   "city": "Shelbyville",
+   "county": "Bedford",
+   "address": "120 Public Square E, Shelbyville, TN 37160",
+   "phone": "(931) 492-4028",
+   "website": "",
+   "hours": "",
+   "description": "This locally owned diner on the Shelbyville square serves Southern meals and pies.",
+   "claimed": false,
+   "source": "WKRN and Restaurantji (https://www.restaurantji.com/tn/shelbyville/popes-cafe-/)"
+  },
+  {
+   "name": "Toodlebug Boutique",
+   "category": "Boutique",
+   "city": "Shelbyville",
+   "county": "Bedford",
+   "address": "101 South Side Square, Shelbyville, TN 37160",
+   "phone": "(931) 488-4424",
+   "website": "",
+   "hours": "Mon-Fri 9 am-5 pm, Sat 9 am-4 pm",
+   "description": "This locally owned Shelbyville boutique sells clothing, accessories and gifts.",
+   "claimed": false,
+   "source": "WKRN and public business profile (https://www.fashyas.com/US/Shelbyville/106638451848130/Toodlebug-Boutique)"
   }
  ]
 }

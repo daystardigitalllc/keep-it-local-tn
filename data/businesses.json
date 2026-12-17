@@ -6351,6 +6351,20 @@
       "claimed": true,
       "source": "Owner submitted via keepitlocaltn.com form",
       "logo": ""
+    },
+    {
+      "name": "Gabriel's Christmas",
+      "category": "Gift Shop",
+      "city": "Jonesborough",
+      "county": "Washington",
+      "address": "117 E Main St Ste 101, Jonesborough, TN 37659",
+      "phone": "(423) 913-4477",
+      "website": "https://www.gabrielschristmas.com/",
+      "hours": "",
+      "description": "This locally owned Jonesborough shop sells Christmas ornaments, decorations and gifts year-round.",
+      "claimed": false,
+      "source": "Business website and Historic Jonesborough shop directory (https://www.gabrielschristmas.com/)",
+      "logo": "assets/logos/gabriel-s-christmas.png"
     }
   ]
 }

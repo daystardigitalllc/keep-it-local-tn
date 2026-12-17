@@ -6649,6 +6649,19 @@
       "description": "This independent Kingston bakery and cafe makes pastries, specialty cakes and breads and serves light lunches.",
       "claimed": false,
       "source": "Business website and Roane County tourism (https://bettyerose.com/)"
+    },
+    {
+      "name": "Simply Fresh Restaurant",
+      "category": "Restaurant",
+      "city": "Jamestown",
+      "county": "Fentress",
+      "address": "591 E Central Ave, Jamestown, TN 38556",
+      "phone": "(931) 879-3737",
+      "website": "",
+      "hours": "",
+      "description": "This independent Jamestown restaurant serves burgers, wraps and other casual lunch and dinner dishes.",
+      "claimed": false,
+      "source": "Fentress County dining guide and Cumberland River Compact (https://cumberlandriverbasin.org/place/simply-fresh-restaurant/)"
     }
   ]
 }

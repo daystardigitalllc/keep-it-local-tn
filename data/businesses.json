@@ -6847,6 +6847,19 @@
       "description": "This independently owned restaurant at a Cosby orchard serves Southern meals and apple treats.",
       "claimed": false,
       "source": "Business website, Visit Cocke County and Pick Tennessee Products (https://carverorchardapplehouserestaurant.com/)"
+    },
+    {
+      "name": "Chisholm Lake Store",
+      "category": "Restaurant",
+      "city": "Ripley",
+      "county": "Lauderdale",
+      "address": "23 Chisholm Lake Camp Rd, Ripley, TN 38063",
+      "phone": "(731) 221-5999",
+      "website": "",
+      "hours": "Fri-Sat 5-9 pm",
+      "description": "This independently owned steakhouse near Ripley serves steaks and seafood by Chisholm Lake.",
+      "claimed": false,
+      "source": "Lauderdale County tourism, local dining directory and federal trademark registration (https://lauderdalecountylocal.com/ripley/chisholm-lake-store)"
     }
   ]
 }

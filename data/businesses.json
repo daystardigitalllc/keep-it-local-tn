@@ -6873,6 +6873,20 @@
       "description": "This independent South Pittsburg coffee shop serves espresso drinks, other coffees and ice cream.",
       "claimed": false,
       "source": "Visit Marion County and joe coffee independent cafe directory (https://visitmarioncountytn.com/food-and-drink/all-restaurants/)"
+    },
+    {
+      "name": "Sweet Southern Spirit",
+      "category": "General Store",
+      "city": "Lynchburg",
+      "county": "Moore",
+      "address": "197 Main St, Lynchburg, TN 37352",
+      "phone": "(931) 759-5531",
+      "website": "https://sweetsouthernspirit.com/",
+      "hours": "",
+      "description": "This independently owned Lynchburg general store sells cakes, candies and souvenirs.",
+      "claimed": false,
+      "source": "Business website and Better Business Bureau sole-proprietor profile (https://sweetsouthernspirit.com/the-general-store)",
+      "logo": "assets/logos/sweet-southern-spirit.jpg"
     }
   ]
 }

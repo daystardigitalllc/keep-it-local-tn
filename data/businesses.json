@@ -5525,7 +5525,7 @@
       "phone": "(615) 688-2739",
       "website": "https://www.shebrewscoffeetn.com/",
       "hours": "Mon-Fri 6:30 am-6 pm, Sat 7:30 am-3 pm",
-      "description": "This family-owned cafe on Lafayette’s public square serves locally roasted coffee and sells goods made by area artisans.",
+      "description": "This family-owned cafe on Lafayette\u2019s public square serves locally roasted coffee and sells goods made by area artisans.",
       "claimed": false,
       "source": "Business website and public business page (https://www.shebrewscoffeetn.com/)",
       "logo": "assets/logos/shebrews-coffee.png"
@@ -5648,7 +5648,7 @@
       "phone": "(615) 374-3506",
       "website": "https://www.mtfarmerscoop.com/locations",
       "hours": "Mon-Fri 7 am-5 pm, Sat 7 am-noon",
-      "description": "This farmer-owned cooperative’s Hartsville store sells feed, livestock supplies, equipment and home and garden goods.",
+      "description": "This farmer-owned cooperative\u2019s Hartsville store sells feed, livestock supplies, equipment and home and garden goods.",
       "claimed": false,
       "source": "Business website and GreenPoint Ag location directory (https://www.mtfarmerscoop.com/locations)",
       "logo": "assets/logos/macon-trousdale-farmers-co-op.png"
@@ -6003,7 +6003,7 @@
       "phone": "(731) 281-8000",
       "website": "https://www.blakesatsouthernmilling.com/",
       "hours": "Wed-Thu 11 am-3 pm and 4-8:30 pm, Fri 11 am-3 pm and 4-9:30 pm, Sat 10 am-3 pm and 4-9:30 pm",
-      "description": "This independently owned restaurant serves Texas-style barbecue and Southern sides in Martin’s restored milling building.",
+      "description": "This independently owned restaurant serves Texas-style barbecue and Southern sides in Martin\u2019s restored milling building.",
       "claimed": false,
       "source": "Business website, City of Martin and WBBJ (https://www.blakesatsouthernmilling.com/location/blakes-at-southern-milling/)",
       "logo": "assets/logos/blake-s-at-southern-milling.png"
@@ -6295,6 +6295,34 @@
       "claimed": false,
       "source": "Business website and MainStreet Dayton (https://screendoorkitchen.com/)",
       "logo": "assets/logos/screen-door-kitchen.png"
+    },
+    {
+      "name": "Sea Spray Getaways",
+      "category": "Travel Agency",
+      "city": "Watertown",
+      "county": "Wilson",
+      "address": "",
+      "phone": "(615) 549-8747",
+      "website": "https://www.seaspraygetaways.com",
+      "hours": "",
+      "description": "Full service luxury travel agency. Destination weddings, honeymoons, family vacations, and cruises.",
+      "claimed": true,
+      "source": "Owner submitted via keepitlocaltn.com form",
+      "logo": "assets/logos/sea-spray-getaways.png"
+    },
+    {
+      "name": "LevelUp Auto Glass",
+      "category": "Auto Glass",
+      "city": "Murfreesboro",
+      "county": "Rutherford",
+      "address": "",
+      "phone": "(615) 410-8555",
+      "website": "https://levelupautoglass.com",
+      "hours": "7 am-8 pm Mon-Sun",
+      "description": "Same-day mobile auto glass service throughout Middle Tennessee.",
+      "claimed": true,
+      "source": "Owner submitted via keepitlocaltn.com form",
+      "logo": "assets/logos/levelup-auto-glass.webp"
     }
   ]
 }

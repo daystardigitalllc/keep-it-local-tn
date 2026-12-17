@@ -6984,6 +6984,20 @@
       "claimed": true,
       "source": "Owner submitted via keepitlocaltn.com form",
       "logo": "assets/logos/volunteer-state-kitchen-and-bath.png"
+    },
+    {
+      "name": "The Bee Guys LLC",
+      "category": "Honey Bee Removal",
+      "city": "Goodlettsville",
+      "county": "Davidson",
+      "address": "2028 Tinnin Rd, Goodlettsville, TN 37072",
+      "phone": "(629) 777-6849",
+      "website": "https://thebeeguys.buzz/",
+      "hours": "",
+      "description": "Tennessee live honey bee removal and relocation company based in Goodlettsville, serving homeowners, schools, property managers, and businesses across the state. Experienced beekeepers remove bees safely and relocate them alive to local apiaries, remove the honeycomb, clean up, and seal entry points so bees do not return, with no sprays or poisons.",
+      "claimed": true,
+      "source": "Owner submitted via keepitlocaltn.com form",
+      "logo": "assets/logos/the-bee-guys-llc.webp"
     }
   ]
 }

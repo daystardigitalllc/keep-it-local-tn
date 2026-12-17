@@ -6807,6 +6807,20 @@
       "description": "This family-owned Sneedville florist designs arrangements for weddings, funerals and everyday occasions.",
       "claimed": false,
       "source": "Business website and Loc8NearMe (https://www.overhomeflorist.com/about_us.php)"
+    },
+    {
+      "name": "Cottonport Marina & RV Resort",
+      "category": "Marina",
+      "city": "Decatur",
+      "county": "Meigs",
+      "address": "797 Cottonport Ferry Rd, Decatur, TN 37322",
+      "phone": "(423) 454-4110",
+      "website": "https://cottonport.wixsite.com/marinarvresort",
+      "hours": "Posted operating hours Wed-Sat 11 am-8 pm",
+      "description": "This family-owned Decatur marina offers RV and tent camping, boat access, a convenience store and casual dining.",
+      "claimed": false,
+      "source": "Business website, campground directory and regional tourism guide (https://cottonport.wixsite.com/marinarvresort)",
+      "logo": "assets/logos/cottonport-marina-rv-resort.jpg"
     }
   ]
 }

@@ -6569,6 +6569,19 @@
       "claimed": false,
       "source": "Business website and Restaurantji (https://www.lillypadhopyardbrewery.com/)",
       "logo": "assets/logos/lilly-pad-hopyard-brewery.png"
+    },
+    {
+      "name": "Small Town Sweets Restaurant & Coffee Shop",
+      "category": "Cafe",
+      "city": "Waynesboro",
+      "county": "Wayne",
+      "address": "116 Public Square East, Waynesboro, TN 38485",
+      "phone": "(931) 332-0756",
+      "website": "",
+      "hours": "",
+      "description": "This locally owned cafe on the Waynesboro square serves coffee, breakfast, lunch and sweets.",
+      "claimed": false,
+      "source": "Wayne County News and Restaurantji (https://www.restaurantji.com/tn/waynesboro/small-town-sweets-restaurant-and-coffee-shop-/)"
     }
   ]
 }

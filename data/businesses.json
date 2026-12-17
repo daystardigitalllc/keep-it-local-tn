@@ -6740,6 +6740,19 @@
       "description": "This independent Erin flower shop sells arrangements and gifts for local delivery and special occasions.",
       "claimed": false,
       "source": "Houston County Chamber of Commerce and Yellow Pages (https://www.houstoncochamber.com/members)"
+    },
+    {
+      "name": "Boyette's Dining Room",
+      "category": "Restaurant",
+      "city": "Tiptonville",
+      "county": "Lake",
+      "address": "10 Boyette Rd, Tiptonville, TN 38079",
+      "phone": "(731) 253-7307",
+      "website": "",
+      "hours": "",
+      "description": "This family-run dining room near Reelfoot Lake serves fried catfish and Southern sides.",
+      "claimed": false,
+      "source": "Take Me to Tennessee, Tennessee Vacation and Small Town Pages (https://smalltownpages.com/tiptonville-tn/restaurants/boyette-s-dining-room)"
     }
   ]
 }

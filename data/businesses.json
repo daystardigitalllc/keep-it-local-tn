@@ -6474,6 +6474,19 @@
       "claimed": false,
       "source": "Business website and The Courier News (https://coalcreekcoffeetn.com/)",
       "logo": "assets/logos/coal-creek-coffee.png"
+    },
+    {
+      "name": "The Board Room Steakhouse",
+      "category": "Restaurant",
+      "city": "Gainesboro",
+      "county": "Jackson",
+      "address": "102 S Main St, Gainesboro, TN 38562",
+      "phone": "(931) 268-6595",
+      "website": "",
+      "hours": "",
+      "description": "This locally owned Gainesboro steakhouse serves steaks and classic sides on the courthouse square.",
+      "claimed": false,
+      "source": "Upper Cumberland Business Journal and restaurant directory (https://www.ucbjournal.com/the-board-room-hosts-official-gainesboro-grand-opening/)"
     }
   ]
 }

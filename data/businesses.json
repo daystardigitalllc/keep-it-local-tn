@@ -6582,6 +6582,19 @@
       "description": "This locally owned cafe on the Waynesboro square serves coffee, breakfast, lunch and sweets.",
       "claimed": false,
       "source": "Wayne County News and Restaurantji (https://www.restaurantji.com/tn/waynesboro/small-town-sweets-restaurant-and-coffee-shop-/)"
+    },
+    {
+      "name": "Rustic Roots Boutique",
+      "category": "Boutique",
+      "city": "Byrdstown",
+      "county": "Pickett",
+      "address": "106 W Main St, Byrdstown, TN 38549",
+      "phone": "(606) 306-4103",
+      "website": "",
+      "hours": "",
+      "description": "This family-owned Byrdstown shop carries clothing, accessories, jewelry and gifts.",
+      "claimed": false,
+      "source": "Byrdstown-Pickett County Chamber of Commerce and 2026 Dale Hollow Lake Explorer (https://dalehollow.com/display-listing/rustic-roots-boutique/)"
     }
   ]
 }

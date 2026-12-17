@@ -6727,6 +6727,19 @@
       "description": "This family-run Maynardville farm raises beef and grows produce for its farm store and seasonal subscriptions.",
       "claimed": false,
       "source": "Business website and state producer directory (https://www.sevenspringsfarmtn.com/about-us/)"
+    },
+    {
+      "name": "Price Florist",
+      "category": "Florist",
+      "city": "Erin",
+      "county": "Houston",
+      "address": "17 E Market St, Erin, TN 37061",
+      "phone": "(931) 289-3347",
+      "website": "",
+      "hours": "",
+      "description": "This independent Erin flower shop sells arrangements and gifts for local delivery and special occasions.",
+      "claimed": false,
+      "source": "Houston County Chamber of Commerce and Yellow Pages (https://www.houstoncochamber.com/members)"
     }
   ]
 }

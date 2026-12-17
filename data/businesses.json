@@ -6514,6 +6514,20 @@
       "claimed": false,
       "source": "Business website and Local Flower Shop directory (https://www.essarys.com/)",
       "logo": "assets/logos/essary-s-flowers-gifts.png"
+    },
+    {
+      "name": "The Flower and Gift Shoppe",
+      "category": "Florist",
+      "city": "Lafayette",
+      "county": "Macon",
+      "address": "800 Highway 52 E, Lafayette, TN 37083",
+      "phone": "(615) 666-4567",
+      "website": "https://www.theflowerandgiftshoppelafayette.com/",
+      "hours": "Mon-Fri 8 am-5 pm, Sat 8 am-noon",
+      "description": "This locally operated Lafayette flower shop designs arrangements and delivers them around Macon County.",
+      "claimed": false,
+      "source": "Business website and florist directory (https://www.theflowerandgiftshoppelafayette.com/)",
+      "logo": "assets/logos/the-flower-and-gift-shoppe.png"
     }
   ]
 }

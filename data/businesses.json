@@ -6998,6 +6998,20 @@
       "claimed": true,
       "source": "Owner submitted via keepitlocaltn.com form",
       "logo": "assets/logos/the-bee-guys-llc.webp"
+    },
+    {
+      "name": "Main Street Home Repairs",
+      "category": "Handyman",
+      "city": "Goodlettsville",
+      "county": "Davidson",
+      "address": "501 S Main Street, Goodlettsville, TN 37072",
+      "phone": "(615) 756-4353",
+      "website": "https://www.goodlettsvillehomerepairs.com/",
+      "hours": "Mon-Fri 9am-5pm",
+      "description": "Main Street Home Repairs provides all aspects of home repairs in Goodlettsville, including drywall, decks, painting, gutters, roof repair, siding, fences and doors.",
+      "claimed": true,
+      "source": "Owner submitted via keepitlocaltn.com form",
+      "logo": "assets/logos/main-street-home-repairs.png"
     }
   ]
 }

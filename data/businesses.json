@@ -6636,6 +6636,19 @@
       "claimed": false,
       "source": "Business website, Tennessee Vacation and Rutherford Source (https://www.shortmountaindistillery.com/)",
       "logo": "assets/logos/short-mountain-distillery.png"
+    },
+    {
+      "name": "Bettye Rose Bakery",
+      "category": "Bakery",
+      "city": "Kingston",
+      "county": "Roane",
+      "address": "105 E Race St, Kingston, TN 37763",
+      "phone": "(865) 603-1337",
+      "website": "https://bettyerose.com/",
+      "hours": "Mon-Fri 8:30 am-5 pm, Sat brunch 10 am-2 pm",
+      "description": "This independent Kingston bakery and cafe makes pastries, specialty cakes and breads and serves light lunches.",
+      "claimed": false,
+      "source": "Business website and Roane County tourism (https://bettyerose.com/)"
     }
   ]
 }

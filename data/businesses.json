@@ -6460,6 +6460,20 @@
       "description": "This independent Mountain City cafe serves breakfast, sandwiches and coffee.",
       "claimed": false,
       "source": "Johnson County Chamber of Commerce and Restaurantji (https://www.johnsoncountytnchamber.org/members/coffee-house-cafe/)"
+    },
+    {
+      "name": "Coal Creek Coffee",
+      "category": "Coffee Shop",
+      "city": "Rocky Top",
+      "county": "Anderson",
+      "address": "224 S Main St Ste 2, Rocky Top, TN 37769",
+      "phone": "(865) 440-9593",
+      "website": "https://coalcreekcoffeetn.com/",
+      "hours": "Tue-Sat 6:30 am-6:30 pm, Sun 6:30-10:30 am",
+      "description": "This independently owned Rocky Top coffee shop serves espresso drinks, brewed coffee, teas and pastries.",
+      "claimed": false,
+      "source": "Business website and The Courier News (https://coalcreekcoffeetn.com/)",
+      "logo": "assets/logos/coal-creek-coffee.png"
     }
   ]
 }

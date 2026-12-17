@@ -6555,6 +6555,20 @@
       "description": "This family-run Oneida shop offers baked goods, jams and gifts in a barn storefront.",
       "claimed": false,
       "source": "Scott County Chamber of Commerce and Restaurantji (https://www.scottcountychamber.com/tdcpt_directories/the-oneida-primitive-barn/)"
+    },
+    {
+      "name": "Lilly Pad Hopyard Brewery",
+      "category": "Brewery",
+      "city": "Lancing",
+      "county": "Morgan",
+      "address": "920 Ridge Rd, Lancing, TN 37770",
+      "phone": "(423) 346-2267",
+      "website": "https://www.lillypadhopyardbrewery.com/",
+      "hours": "",
+      "description": "This family-run brewery in Lancing serves its own small-batch beers near the Obed Wild and Scenic River.",
+      "claimed": false,
+      "source": "Business website and Restaurantji (https://www.lillypadhopyardbrewery.com/)",
+      "logo": "assets/logos/lilly-pad-hopyard-brewery.png"
     }
   ]
 }

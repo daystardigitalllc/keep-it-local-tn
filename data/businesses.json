@@ -6753,6 +6753,19 @@
       "description": "This family-run dining room near Reelfoot Lake serves fried catfish and Southern sides.",
       "claimed": false,
       "source": "Take Me to Tennessee, Tennessee Vacation and Small Town Pages (https://smalltownpages.com/tiptonville-tn/restaurants/boyette-s-dining-room)"
+    },
+    {
+      "name": "The Way Inn",
+      "category": "Lodging",
+      "city": "Spencer",
+      "county": "Van Buren",
+      "address": "1989 Archie Rhinehart Pkwy, Spencer, TN 38585",
+      "phone": "(931) 946-2800",
+      "website": "",
+      "hours": "",
+      "description": "This family-owned inn and general store is near Fall Creek Falls State Park.",
+      "claimed": false,
+      "source": "Van Buren County visitor map and WPLN (https://vanburencountytn.com/maps/map_insert.html)"
     }
   ]
 }

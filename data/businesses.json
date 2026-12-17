@@ -6608,6 +6608,20 @@
       "description": "This family-run Rutledge produce market sells seasonal fruits and vegetables, including Grainger County tomatoes.",
       "claimed": false,
       "source": "University of Tennessee Extension and Pick Tennessee Products (https://grainger.tennessee.edu/grainger-county-farmers-page/)"
+    },
+    {
+      "name": "1806 BBQ",
+      "category": "Barbecue Restaurant",
+      "city": "Livingston",
+      "county": "Overton",
+      "address": "114 N Court Sq, Livingston, TN 38570",
+      "phone": "(931) 823-1806",
+      "website": "https://1806bbq.com/",
+      "hours": "Mon-Wed 10 am-5 pm, Thu-Fri 10 am-7:30 pm, Sat 11 am-5 pm",
+      "description": "This independently owned Livingston barbecue restaurant serves smoked meats, sandwiches and Southern sides on the courthouse square.",
+      "claimed": false,
+      "source": "Business website and Livingston Enterprise public notice (https://1806bbq.com/)",
+      "logo": "assets/logos/1806-bbq.svg"
     }
   ]
 }

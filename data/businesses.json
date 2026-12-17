@@ -6928,6 +6928,34 @@
       "claimed": true,
       "source": "Owner submitted via keepitlocaltn.com form",
       "logo": "assets/logos/greenbrier-handyman-services.png"
+    },
+    {
+      "name": "Nashville Paint Protection Film",
+      "category": "Auto Detailing",
+      "city": "Lebanon",
+      "county": "Wilson",
+      "address": "10692 TN-109 Ste 7, Lebanon, TN 37087",
+      "phone": "(928) 271-1762",
+      "website": "https://www.nashville-ppf.com",
+      "hours": "Mon-Sat 8 am-7 pm",
+      "description": "Premium car care in Lebanon since July 2024: paint protection film and clear bra, ceramic coating, ceramic window tint, vinyl wrap, paint correction, luxury detailing, and wheel powder coating. Free quotes by phone.",
+      "claimed": true,
+      "source": "Owner submitted via keepitlocaltn.com form",
+      "logo": "assets/logos/nashville-paint-protection-film.png"
+    },
+    {
+      "name": "Over the Moon Financials",
+      "category": "Bookkeeping",
+      "city": "Greenbrier",
+      "county": "Robertson",
+      "address": "1013 Sunday Silence Drive, Greenbrier, TN",
+      "phone": "(629) 234-7428",
+      "website": "",
+      "hours": "Any time",
+      "description": "Bookkeeping for small-business owners, independent contractors, and sole proprietors, taking the paperwork off their plates without the cost of an in-house hire. Straightforward, affordable, and personal service based in Greenbrier.",
+      "claimed": true,
+      "source": "Owner submitted via keepitlocaltn.com form",
+      "logo": ""
     }
   ]
 }

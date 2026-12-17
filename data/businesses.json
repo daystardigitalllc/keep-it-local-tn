@@ -6528,6 +6528,20 @@
       "claimed": false,
       "source": "Business website and florist directory (https://www.theflowerandgiftshoppelafayette.com/)",
       "logo": "assets/logos/the-flower-and-gift-shoppe.png"
+    },
+    {
+      "name": "Valley Bloom Shop",
+      "category": "Florist",
+      "city": "Athens",
+      "county": "McMinn",
+      "address": "8 N White St, Athens, TN 37303",
+      "phone": "(423) 827-8378",
+      "website": "https://valleybloomshop.com/",
+      "hours": "Daily 9 am-7 pm. Local pickup by appointment.",
+      "description": "This independent Athens florist makes garden-style arrangements for weddings, showers and everyday occasions.",
+      "claimed": false,
+      "source": "Business website and The Knot (https://valleybloomshop.com/contact/)",
+      "logo": "assets/logos/valley-bloom-shop.png"
     }
   ]
 }

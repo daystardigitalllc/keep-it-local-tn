@@ -6393,6 +6393,20 @@
       "claimed": false,
       "source": "Business website and Tri-Cities Daily (https://www.villavinowine.com/)",
       "logo": "assets/logos/villa-vino.png"
+    },
+    {
+      "name": "Main Street Eatery",
+      "category": "Cafe",
+      "city": "Somerville",
+      "county": "Fayette",
+      "address": "13075 N Main St, Somerville, TN 38068",
+      "phone": "(901) 465-0065",
+      "website": "https://www.mseatery.com/",
+      "hours": "Mon-Fri 7 am-2 pm, Sat 7 am-1 pm",
+      "description": "This locally owned Somerville cafe serves breakfast, sandwiches and lunch specials.",
+      "claimed": false,
+      "source": "Business website and Tennessee Home & Farm (https://www.mseatery.com/)",
+      "logo": "assets/logos/main-street-eatery.png"
     }
   ]
 }

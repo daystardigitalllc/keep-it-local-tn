@@ -6434,6 +6434,19 @@
       "description": "This independent Dandridge bookstore and cafe serves coffee, pastries and lunch alongside its book selection.",
       "claimed": false,
       "source": "Discover Jefferson County and TheSmokyMountains.com (https://www.discoverjeffersoncountytn.com/team-2-2)"
+    },
+    {
+      "name": "Hatchie River Soapworks",
+      "category": "Gift Shop",
+      "city": "Bolivar",
+      "county": "Hardeman",
+      "address": "113 S Main St, Bolivar, TN 38008",
+      "phone": "(731) 607-7627",
+      "website": "",
+      "hours": "",
+      "description": "This independently owned Bolivar storefront sells handmade soaps, lotions, balms and goods from local artisans.",
+      "claimed": false,
+      "source": "Hardeman County Chamber and Pick Tennessee Products (https://hardemancountychamberofcommerce.growthzoneapp.com/list/Details/hatchie-river-soapworks-1266548)"
     }
   ]
 }

@@ -6766,6 +6766,20 @@
       "description": "This family-owned inn and general store is near Fall Creek Falls State Park.",
       "claimed": false,
       "source": "Van Buren County visitor map and WPLN (https://vanburencountytn.com/maps/map_insert.html)"
+    },
+    {
+      "name": "Paty's Pops",
+      "category": "Ice Cream Shop",
+      "city": "Alamo",
+      "county": "Crockett",
+      "address": "43 N Bells St, Alamo, TN 38001",
+      "phone": "(731) 501-9913",
+      "website": "",
+      "hours": "",
+      "description": "This independent Alamo ice cream shop serves popsicles, banana splits and Mexican snacks.",
+      "claimed": false,
+      "source": "Crockett Local business listing and WBBJ chamber opening coverage (https://crockettlocal.com/alamo/patys-pops)",
+      "logo": "assets/logos/paty-s-pops.jpg"
     }
   ]
 }

@@ -6701,6 +6701,19 @@
       "description": "This independent Cumberland Gap cafe serves coffee, paninis and ice cream in a cottage by the creek.",
       "claimed": false,
       "source": "Town of Cumberland Gap and Claiborne County business directory (https://www.townofcumberlandgap.com/gap-creek-coffee-house/)"
+    },
+    {
+      "name": "Solid Grounds",
+      "category": "Coffee Shop",
+      "city": "Savannah",
+      "county": "Hardin",
+      "address": "785 Clay Loop, Savannah, TN 38372",
+      "phone": "(731) 412-8543",
+      "website": "",
+      "hours": "",
+      "description": "This locally owned Savannah shop serves coffee and espresso drinks and sells houseplants.",
+      "claimed": false,
+      "source": "Hardin County Chamber of Commerce and We Are Savannah business spotlight (https://www.hardincochamber.com/business-directory/1587/solid-grounds/)"
     }
   ]
 }

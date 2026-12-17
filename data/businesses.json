@@ -6595,6 +6595,19 @@
       "description": "This family-owned Byrdstown shop carries clothing, accessories, jewelry and gifts.",
       "claimed": false,
       "source": "Byrdstown-Pickett County Chamber of Commerce and 2026 Dale Hollow Lake Explorer (https://dalehollow.com/display-listing/rustic-roots-boutique/)"
+    },
+    {
+      "name": "Red Barn Produce",
+      "category": "Farm",
+      "city": "Rutledge",
+      "county": "Grainger",
+      "address": "2999 Highway 11W S, Rutledge, TN 37861",
+      "phone": "(865) 767-2222",
+      "website": "",
+      "hours": "",
+      "description": "This family-run Rutledge produce market sells seasonal fruits and vegetables, including Grainger County tomatoes.",
+      "claimed": false,
+      "source": "University of Tennessee Extension and Pick Tennessee Products (https://grainger.tennessee.edu/grainger-county-farmers-page/)"
     }
   ]
 }

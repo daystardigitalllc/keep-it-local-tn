@@ -6780,6 +6780,20 @@
       "claimed": false,
       "source": "Crockett Local business listing and WBBJ chamber opening coverage (https://crockettlocal.com/alamo/patys-pops)",
       "logo": "assets/logos/paty-s-pops.jpg"
+    },
+    {
+      "name": "Refined Boutique",
+      "category": "Boutique",
+      "city": "Smithville",
+      "county": "DeKalb",
+      "address": "105 W Main St, Smithville, TN 37166",
+      "phone": "(615) 924-7593",
+      "website": "https://www.refined-boutique.com/",
+      "hours": "Thu-Fri 11 am-4 pm, Sat 10 am-3 pm",
+      "description": "This independently owned Smithville boutique sells refurbished furniture, vintage home decor and gifts from small makers.",
+      "claimed": false,
+      "source": "Business website and current Smithville antique shop directory (https://www.refined-boutique.com/)",
+      "logo": "assets/logos/refined-boutique.jpg"
     }
   ]
 }

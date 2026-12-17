@@ -6688,6 +6688,19 @@
       "description": "This independent LaFollette restaurant serves Southern home cooking and offers takeout and catering.",
       "claimed": false,
       "source": "Restaurantji and Tripadvisor listing managed by the business (https://www.restaurantji.com/tn/lafollette/katies-carry-out-and-catering-/)"
+    },
+    {
+      "name": "Gap Creek Coffee House",
+      "category": "Coffee Shop",
+      "city": "Cumberland Gap",
+      "county": "Claiborne",
+      "address": "710 Pinnacle Alley, Cumberland Gap, TN 37724",
+      "phone": "(423) 801-3100",
+      "website": "",
+      "hours": "Daily 8 am-9 pm",
+      "description": "This independent Cumberland Gap cafe serves coffee, paninis and ice cream in a cottage by the creek.",
+      "claimed": false,
+      "source": "Town of Cumberland Gap and Claiborne County business directory (https://www.townofcumberlandgap.com/gap-creek-coffee-house/)"
     }
   ]
 }

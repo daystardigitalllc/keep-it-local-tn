@@ -6887,6 +6887,19 @@
       "claimed": false,
       "source": "Business website and Better Business Bureau sole-proprietor profile (https://sweetsouthernspirit.com/the-general-store)",
       "logo": "assets/logos/sweet-southern-spirit.jpg"
+    },
+    {
+      "name": "Crafted Coffee",
+      "category": "Coffee Shop",
+      "city": "Covington",
+      "county": "Tipton",
+      "address": "110 W Liberty Ave, Covington, TN 38019",
+      "phone": "(901) 297-2680",
+      "website": "",
+      "hours": "Mon 6:30-11 am, Tue-Fri 6:30 am-5 pm, Sat 9 am-5 pm",
+      "description": "This locally owned Covington coffee shop serves espresso drinks, brewed coffee and baked treats.",
+      "claimed": false,
+      "source": "Main Street Covington, city business permit and Tennessee Home & Farm (https://www.mainstreetcovington.org/dining/)"
     }
   ]
 }

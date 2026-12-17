@@ -6379,6 +6379,20 @@
       "claimed": false,
       "source": "Business website and Unicoi County tourism (https://www.clinchfieldsubstation.net/)",
       "logo": "assets/logos/clinchfield-sub-station.webp"
+    },
+    {
+      "name": "Villa Vino",
+      "category": "Restaurant",
+      "city": "Rogersville",
+      "county": "Hawkins",
+      "address": "201 E Main St, Rogersville, TN 37857",
+      "phone": "(423) 500-5044",
+      "website": "https://www.villavinowine.com/",
+      "hours": "Mon and Thu 4-8 pm, Fri-Sat 4-11 pm, Sun noon-7 pm",
+      "description": "This independently owned Rogersville wine bar offers small plates, flatbreads and wine in its downtown dining room.",
+      "claimed": false,
+      "source": "Business website and Tri-Cities Daily (https://www.villavinowine.com/)",
+      "logo": "assets/logos/villa-vino.png"
     }
   ]
 }

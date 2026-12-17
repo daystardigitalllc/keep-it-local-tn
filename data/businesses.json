@@ -6675,6 +6675,19 @@
       "description": "This family-owned Sparta brewery makes small-batch beer and roasts coffee.",
       "claimed": false,
       "source": "Pick Tennessee Products, Brewery.fyi and Brewbound (https://www.picktnproducts.org/picktn-producers/picktn-listing.3487.html)"
+    },
+    {
+      "name": "Katie's Carry Out & Catering",
+      "category": "Restaurant",
+      "city": "LaFollette",
+      "county": "Campbell",
+      "address": "155 N Tennessee Ave, LaFollette, TN 37766",
+      "phone": "(423) 563-9799",
+      "website": "",
+      "hours": "",
+      "description": "This independent LaFollette restaurant serves Southern home cooking and offers takeout and catering.",
+      "claimed": false,
+      "source": "Restaurantji and Tripadvisor listing managed by the business (https://www.restaurantji.com/tn/lafollette/katies-carry-out-and-catering-/)"
     }
   ]
 }

@@ -6821,6 +6821,19 @@
       "claimed": false,
       "source": "Business website, campground directory and regional tourism guide (https://cottonport.wixsite.com/marinarvresort)",
       "logo": "assets/logos/cottonport-marina-rv-resort.jpg"
+    },
+    {
+      "name": "Redbud Deli",
+      "category": "Restaurant",
+      "city": "Morristown",
+      "county": "Hamblen",
+      "address": "345 E Economy Rd, Morristown, TN 37814",
+      "phone": "(423) 353-1100",
+      "website": "https://redbuddeli.com/",
+      "hours": "",
+      "description": "This family-owned Morristown deli serves sandwiches, wraps, salads and desserts and offers catering.",
+      "claimed": false,
+      "source": "Business website, Visit Morristown and Tripadvisor (https://redbuddeli.com/our-story)"
     }
   ]
 }

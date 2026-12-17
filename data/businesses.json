@@ -6542,6 +6542,19 @@
       "claimed": false,
       "source": "Business website and The Knot (https://valleybloomshop.com/contact/)",
       "logo": "assets/logos/valley-bloom-shop.png"
+    },
+    {
+      "name": "The Oneida Primitive Barn",
+      "category": "Bakery",
+      "city": "Oneida",
+      "county": "Scott",
+      "address": "1296 Niggs Creek Rd, Oneida, TN 37841",
+      "phone": "(423) 569-8710",
+      "website": "",
+      "hours": "Seasonal. Sat 9 am-5 pm, April through mid-December.",
+      "description": "This family-run Oneida shop offers baked goods, jams and gifts in a barn storefront.",
+      "claimed": false,
+      "source": "Scott County Chamber of Commerce and Restaurantji (https://www.scottcountychamber.com/tdcpt_directories/the-oneida-primitive-barn/)"
     }
   ]
 }

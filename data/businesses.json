@@ -6900,6 +6900,20 @@
       "description": "This locally owned Covington coffee shop serves espresso drinks, brewed coffee and baked treats.",
       "claimed": false,
       "source": "Main Street Covington, city business permit and Tennessee Home & Farm (https://www.mainstreetcovington.org/dining/)"
+    },
+    {
+      "name": "La Quesadilla Mexican Restaurant",
+      "category": "Mexican Restaurant",
+      "city": "Hartsville",
+      "county": "Trousdale",
+      "address": "257 W McMurry Blvd, Hartsville, TN 37074",
+      "phone": "(615) 680-3484",
+      "website": "https://laquesadillamexicanrestaurant.com/",
+      "hours": "Sun-Thu 10:30 am-9 pm, Fri-Sat 10:30 am-10 pm",
+      "description": "This locally owned Hartsville restaurant serves Mexican dishes, lunch specials and margaritas.",
+      "claimed": false,
+      "source": "Business website and Hartsville-Trousdale County Chamber of Commerce (https://laquesadillamexicanrestaurant.com/contact-us/)",
+      "logo": "assets/logos/la-quesadilla-mexican-restaurant.png"
     }
   ]
 }

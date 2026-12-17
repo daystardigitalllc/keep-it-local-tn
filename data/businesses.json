@@ -6365,6 +6365,20 @@
       "claimed": false,
       "source": "Business website and Historic Jonesborough shop directory (https://www.gabrielschristmas.com/)",
       "logo": "assets/logos/gabriel-s-christmas.png"
+    },
+    {
+      "name": "Clinchfield Sub Station",
+      "category": "Restaurant",
+      "city": "Erwin",
+      "county": "Unicoi",
+      "address": "105 Rock Creek Rd Ste 1, Erwin, TN 37650",
+      "phone": "(423) 735-3261",
+      "website": "https://www.clinchfieldsubstation.net/",
+      "hours": "Mon-Fri 11 am-7 pm",
+      "description": "This family-owned Erwin sandwich shop serves hot and cold subs on freshly baked bread, burgers and all-day breakfast.",
+      "claimed": false,
+      "source": "Business website and Unicoi County tourism (https://www.clinchfieldsubstation.net/)",
+      "logo": "assets/logos/clinchfield-sub-station.webp"
     }
   ]
 }

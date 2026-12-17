@@ -6714,6 +6714,19 @@
       "description": "This locally owned Savannah shop serves coffee and espresso drinks and sells houseplants.",
       "claimed": false,
       "source": "Hardin County Chamber of Commerce and We Are Savannah business spotlight (https://www.hardincochamber.com/business-directory/1587/solid-grounds/)"
+    },
+    {
+      "name": "Seven Springs Farm to Table",
+      "category": "Farm",
+      "city": "Maynardville",
+      "county": "Union",
+      "address": "1472 Highway 61 E, Maynardville, TN 37807",
+      "phone": "(865) 745-2902",
+      "website": "https://www.sevenspringsfarmtn.com/",
+      "hours": "",
+      "description": "This family-run Maynardville farm raises beef and grows produce for its farm store and seasonal subscriptions.",
+      "claimed": false,
+      "source": "Business website and state producer directory (https://www.sevenspringsfarmtn.com/about-us/)"
     }
   ]
 }

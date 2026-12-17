@@ -6487,6 +6487,19 @@
       "description": "This locally owned Gainesboro steakhouse serves steaks and classic sides on the courthouse square.",
       "claimed": false,
       "source": "Upper Cumberland Business Journal and restaurant directory (https://www.ucbjournal.com/the-board-room-hosts-official-gainesboro-grand-opening/)"
+    },
+    {
+      "name": "Nana's Taste & See Restaurant",
+      "category": "Restaurant",
+      "city": "Selmer",
+      "county": "McNairy",
+      "address": "103 S Front St, Selmer, TN 38375",
+      "phone": "(731) 434-0233",
+      "website": "https://nanastasteandsee.com/",
+      "hours": "Mon and Wed 11 am-7 pm, Thu 6:30 am-7 pm, Fri 6:30 am-8 pm, Sat 7 am-8 pm, Sun 11 am-2:30 pm",
+      "description": "This family-owned Selmer restaurant serves fried catfish, wings, burgers and homemade desserts.",
+      "claimed": false,
+      "source": "Business website and McNairy County tourism (https://nanastasteandsee.com/)"
     }
   ]
 }

@@ -6500,6 +6500,20 @@
       "description": "This family-owned Selmer restaurant serves fried catfish, wings, burgers and homemade desserts.",
       "claimed": false,
       "source": "Business website and McNairy County tourism (https://nanastasteandsee.com/)"
+    },
+    {
+      "name": "Essary's Flowers & Gifts",
+      "category": "Florist",
+      "city": "Henderson",
+      "county": "Chester",
+      "address": "629 E Main St, Henderson, TN 38340",
+      "phone": "(731) 989-5716",
+      "website": "https://www.essarys.com/",
+      "hours": "Mon-Fri 9 am-4 pm, Sat 9 am-noon",
+      "description": "This second-generation Henderson florist makes arrangements for everyday occasions, funerals and other events.",
+      "claimed": false,
+      "source": "Business website and Local Flower Shop directory (https://www.essarys.com/)",
+      "logo": "assets/logos/essary-s-flowers-gifts.png"
     }
   ]
 }

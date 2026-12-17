@@ -6860,6 +6860,19 @@
       "description": "This independently owned steakhouse near Ripley serves steaks and seafood by Chisholm Lake.",
       "claimed": false,
       "source": "Lauderdale County tourism, local dining directory and federal trademark registration (https://lauderdalecountylocal.com/ripley/chisholm-lake-store)"
+    },
+    {
+      "name": "Spill Coffee & Creamery Co.",
+      "category": "Coffee Shop",
+      "city": "South Pittsburg",
+      "county": "Marion",
+      "address": "108 3rd St, South Pittsburg, TN 37380",
+      "phone": "(423) 240-8813",
+      "website": "",
+      "hours": "",
+      "description": "This independent South Pittsburg coffee shop serves espresso drinks, other coffees and ice cream.",
+      "claimed": false,
+      "source": "Visit Marion County and joe coffee independent cafe directory (https://visitmarioncountytn.com/food-and-drink/all-restaurants/)"
     }
   ]
 }

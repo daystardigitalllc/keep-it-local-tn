@@ -6622,6 +6622,20 @@
       "claimed": false,
       "source": "Business website and Livingston Enterprise public notice (https://1806bbq.com/)",
       "logo": "assets/logos/1806-bbq.svg"
+    },
+    {
+      "name": "Short Mountain Distillery",
+      "category": "Distillery",
+      "city": "Woodbury",
+      "county": "Cannon",
+      "address": "8280 Short Mountain Rd, Woodbury, TN 37190",
+      "phone": "(615) 216-0830",
+      "website": "https://www.shortmountaindistillery.com/",
+      "hours": "",
+      "description": "This locally owned craft distillery outside Woodbury makes Tennessee whiskey and moonshine and offers tours and tastings.",
+      "claimed": false,
+      "source": "Business website, Tennessee Vacation and Rutherford Source (https://www.shortmountaindistillery.com/)",
+      "logo": "assets/logos/short-mountain-distillery.png"
     }
   ]
 }

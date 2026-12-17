@@ -6914,6 +6914,20 @@
       "claimed": false,
       "source": "Business website and Hartsville-Trousdale County Chamber of Commerce (https://laquesadillamexicanrestaurant.com/contact-us/)",
       "logo": "assets/logos/la-quesadilla-mexican-restaurant.png"
+    },
+    {
+      "name": "Greenbrier Handyman Services",
+      "category": "Handyman",
+      "city": "Greenbrier",
+      "county": "Robertson",
+      "address": "",
+      "phone": "(865) 409-7887",
+      "website": "https://greenbrierhandyman.com",
+      "hours": "Mon-Sun 6 am-6 pm",
+      "description": "Local, owner-operated home repair business serving Greenbrier and Robertson County: brick repair and tuckpointing, small roof and gutter repairs, deck and fence repairs, drywall patching, painting, door repairs, and home inspection punch lists. Free estimates and a one-year workmanship warranty.",
+      "claimed": true,
+      "source": "Owner submitted via keepitlocaltn.com form",
+      "logo": "assets/logos/greenbrier-handyman-services.png"
     }
   ]
 }

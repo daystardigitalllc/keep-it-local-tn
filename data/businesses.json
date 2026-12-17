@@ -6323,6 +6323,34 @@
       "claimed": true,
       "source": "Owner submitted via keepitlocaltn.com form",
       "logo": "assets/logos/levelup-auto-glass.webp"
+    },
+    {
+      "name": "TN Adventure Travel",
+      "category": "Travel Agency",
+      "city": "Nashville",
+      "county": "Davidson",
+      "address": "5008 Crosby Lane, Nashville, TN",
+      "phone": "(615) 707-5911",
+      "website": "https://tnadventuretravel.com",
+      "hours": "Mon-Fri 8 am-8 pm",
+      "description": "A veteran-owned full service travel advisor. We build custom itineraries to your specifications, include additional perks on most bookings and provide full support throughout the trip, all at the same rate as if you booked direct.",
+      "claimed": true,
+      "source": "Owner submitted via keepitlocaltn.com form",
+      "logo": "assets/logos/tn-adventure-travel.png"
+    },
+    {
+      "name": "Osborne Property Cleaning",
+      "category": "Exterior Cleaning",
+      "city": "Piney Flats",
+      "county": "Sullivan",
+      "address": "339 Hideaway Farm Road, Piney Flats, TN",
+      "phone": "(276) 285-8930",
+      "website": "",
+      "hours": "",
+      "description": "Exterior cleaning services for homes and properties in the Piney Flats area.",
+      "claimed": true,
+      "source": "Owner submitted via keepitlocaltn.com form",
+      "logo": ""
     }
   ]
 }

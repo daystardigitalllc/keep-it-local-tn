@@ -6794,6 +6794,19 @@
       "claimed": false,
       "source": "Business website and current Smithville antique shop directory (https://www.refined-boutique.com/)",
       "logo": "assets/logos/refined-boutique.jpg"
+    },
+    {
+      "name": "OverHome Florist & Gifts",
+      "category": "Florist",
+      "city": "Sneedville",
+      "county": "Hancock",
+      "address": "148 Church St, Sneedville, TN 37869",
+      "phone": "(423) 973-9008",
+      "website": "https://www.overhomeflorist.com/",
+      "hours": "Tue-Fri 10 am-5 pm, Sat 10 am-noon",
+      "description": "This family-owned Sneedville florist designs arrangements for weddings, funerals and everyday occasions.",
+      "claimed": false,
+      "source": "Business website and Loc8NearMe (https://www.overhomeflorist.com/about_us.php)"
     }
   ]
 }

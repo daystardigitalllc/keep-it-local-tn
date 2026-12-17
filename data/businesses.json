@@ -6834,6 +6834,19 @@
       "description": "This family-owned Morristown deli serves sandwiches, wraps, salads and desserts and offers catering.",
       "claimed": false,
       "source": "Business website, Visit Morristown and Tripadvisor (https://redbuddeli.com/our-story)"
+    },
+    {
+      "name": "Carver's Applehouse Restaurant",
+      "category": "Restaurant",
+      "city": "Cosby",
+      "county": "Cocke",
+      "address": "3460 Cosby Hwy, Cosby, TN 37722",
+      "phone": "(423) 487-2710",
+      "website": "https://carverorchardapplehouserestaurant.com/",
+      "hours": "",
+      "description": "This independently owned restaurant at a Cosby orchard serves Southern meals and apple treats.",
+      "claimed": false,
+      "source": "Business website, Visit Cocke County and Pick Tennessee Products (https://carverorchardapplehouserestaurant.com/)"
     }
   ]
 }

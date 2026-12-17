@@ -6662,6 +6662,19 @@
       "description": "This independent Jamestown restaurant serves burgers, wraps and other casual lunch and dinner dishes.",
       "claimed": false,
       "source": "Fentress County dining guide and Cumberland River Compact (https://cumberlandriverbasin.org/place/simply-fresh-restaurant/)"
+    },
+    {
+      "name": "Calfkiller Brewing Company",
+      "category": "Brewery",
+      "city": "Sparta",
+      "county": "White",
+      "address": "1839 Blue Springs Rd, Sparta, TN 38583",
+      "phone": "(931) 739-2337",
+      "website": "",
+      "hours": "Mon-Sat 10 am-4 pm",
+      "description": "This family-owned Sparta brewery makes small-batch beer and roasts coffee.",
+      "claimed": false,
+      "source": "Pick Tennessee Products, Brewery.fyi and Brewbound (https://www.picktnproducts.org/picktn-producers/picktn-listing.3487.html)"
     }
   ]
 }

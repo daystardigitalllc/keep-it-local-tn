@@ -6421,6 +6421,19 @@
       "claimed": false,
       "source": "Business website and Pick Tennessee Products (https://www.danddmeats.net/)",
       "logo": "assets/logos/d-d-meats.png"
+    },
+    {
+      "name": "Meeting Street Books & Cafe",
+      "category": "Bookstore",
+      "city": "Dandridge",
+      "county": "Jefferson",
+      "address": "106 W Meeting St, Dandridge, TN 37725",
+      "phone": "(865) 940-1044",
+      "website": "",
+      "hours": "",
+      "description": "This independent Dandridge bookstore and cafe serves coffee, pastries and lunch alongside its book selection.",
+      "claimed": false,
+      "source": "Discover Jefferson County and TheSmokyMountains.com (https://www.discoverjeffersoncountytn.com/team-2-2)"
     }
   ]
 }

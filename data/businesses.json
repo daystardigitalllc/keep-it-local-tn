@@ -6447,6 +6447,19 @@
       "description": "This independently owned Bolivar storefront sells handmade soaps, lotions, balms and goods from local artisans.",
       "claimed": false,
       "source": "Hardeman County Chamber and Pick Tennessee Products (https://hardemancountychamberofcommerce.growthzoneapp.com/list/Details/hatchie-river-soapworks-1266548)"
+    },
+    {
+      "name": "Coffee House Cafe",
+      "category": "Cafe",
+      "city": "Mountain City",
+      "county": "Johnson",
+      "address": "122 S Murphey St, Mountain City, TN 37683",
+      "phone": "(423) 727-0317",
+      "website": "",
+      "hours": "Mon-Fri 7 am-3 pm",
+      "description": "This independent Mountain City cafe serves breakfast, sandwiches and coffee.",
+      "claimed": false,
+      "source": "Johnson County Chamber of Commerce and Restaurantji (https://www.johnsoncountytnchamber.org/members/coffee-house-cafe/)"
     }
   ]
 }

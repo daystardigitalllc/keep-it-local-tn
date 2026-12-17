@@ -6407,6 +6407,20 @@
       "claimed": false,
       "source": "Business website and Tennessee Home & Farm (https://www.mseatery.com/)",
       "logo": "assets/logos/main-street-eatery.png"
+    },
+    {
+      "name": "D&D Meats",
+      "category": "Meat Market",
+      "city": "Celina",
+      "county": "Clay",
+      "address": "729 Peterman Bend Rd, Celina, TN 38551",
+      "phone": "(931) 243-6328",
+      "website": "https://www.danddmeats.net/",
+      "hours": "",
+      "description": "This family-owned Celina butcher shop and processor sells meat and offers custom processing.",
+      "claimed": false,
+      "source": "Business website and Pick Tennessee Products (https://www.danddmeats.net/)",
+      "logo": "assets/logos/d-d-meats.png"
     }
   ]
 }

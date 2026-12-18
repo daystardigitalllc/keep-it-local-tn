@@ -49,11 +49,22 @@ export async function onRequestPost({ request, env }) {
   const fields = { name, email, ...(phone ? { phone } : {}) };
   let extra = 0;
   for (const [k, v] of Object.entries(d)) {
-    if (k in fields || ["first_name", "last_name", "message", ...TRAPS].includes(k) || SKIP.test(k) || extra >= 20) continue;
+    if (k in fields || ["first_name", "last_name", "message", "logo_data", "logo_name", "logo_type", ...TRAPS].includes(k) || SKIP.test(k) || extra >= 20) continue;
     const value = line(v, 500);
     if (value && /^[a-z0-9_\-]{1,40}$/i.test(k)) { fields[k] = value; extra++; }
   }
   if (message) fields.message = message;
+
+  // Optional logo upload from the claim / add-business forms: the browser
+  // shrinks the image and sends it as base64. Pass it through untouched
+  // (the 500-char field cap above would corrupt it); the submission
+  // processor extracts and decodes it from the email.
+  if (typeof d.logo_data === "string" && /^[A-Za-z0-9+/]+={0,2}$/.test(d.logo_data) && d.logo_data.length <= 400000) {
+    fields.logo = "attached (base64 in logo_data)";
+    fields.logo_name = line(d.logo_name, 80);
+    fields.logo_type = line(d.logo_type, 40);
+    fields.logo_data = d.logo_data;
+  }
 
   const ds = await sendForm(env, request, SITE, line(d.form, 80) || FORM, fields);
   if (ds.delivered) return json({ ok: true });

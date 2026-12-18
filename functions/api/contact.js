@@ -17,6 +17,31 @@ const line = (s, max) => String(s ?? "").replace(/[\r\n]+/g, " ").trim().slice(0
 // 500 on failure, never 502/504/520-527: Cloudflare swaps those for its own error page.
 const json = (obj, status = 200) => Response.json(obj, { status, headers: { "Cache-Control": "no-store" } });
 
+const REPO = "daystardigitalllc/keep-it-local-tn";
+const LOGO_EXT = { "image/png": "png", "image/jpeg": "jpg", "image/webp": "webp", "image/gif": "gif", "image/svg+xml": "svg" };
+
+// Commit the uploaded logo into the repo (assets/logos/uploads/) through the GitHub API.
+// Needs the KILT_GITHUB_TOKEN secret (fine-grained, this repo only, Contents read/write).
+// Returns the repo path, or "" when the token is missing or GitHub refuses, so the caller
+// falls back to the small-file / note behavior. Never throws.
+async function saveLogo(env, b64, fileName, mime, label) {
+  const token = env.KILT_GITHUB_TOKEN || "";
+  const ext = LOGO_EXT[String(mime).toLowerCase()] || String(fileName).split(".").pop().toLowerCase();
+  if (!token || !Object.values(LOGO_EXT).includes(ext)) return "";
+  const slug = String(label).toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-+|-+$/g, "").slice(0, 40) || "logo";
+  const path = `assets/logos/uploads/${slug}-${Date.now().toString(36)}.${ext}`;
+  try {
+    const r = await fetch(`https://api.github.com/repos/${REPO}/contents/${path}`, {
+      method: "PUT",
+      headers: { Authorization: `Bearer ${token}`, Accept: "application/vnd.github+json", "User-Agent": "kilt-form-uploads", "Content-Type": "application/json" },
+      body: JSON.stringify({ message: `Form logo upload: ${slug}`, content: b64, branch: "main" }),
+    });
+    if (r.ok) return path;
+    console.error("GitHub logo save failed:", r.status);
+  } catch (e) { console.error("GitHub logo save error:", String(e)); }
+  return "";
+}
+
 async function keyid(secret) {
   const d = await crypto.subtle.digest("SHA-256", new TextEncoder().encode("dsform-keyid|" + secret));
   return [...new Uint8Array(d)].map((b) => b.toString(16).padStart(2, "0")).join("").slice(0, 12);
@@ -64,7 +89,11 @@ export async function onRequestPost({ request, env }) {
   if (typeof d.logo_data === "string" && /^[A-Za-z0-9+/]+={0,2}$/.test(d.logo_data) && d.logo_data.length <= 400000) {
     fields.logo_name = line(d.logo_name, 80);
     fields.logo_type = line(d.logo_type, 40);
-    if (d.logo_data.length <= 490) {
+    const saved = await saveLogo(env, d.logo_data, fields.logo_name, fields.logo_type, line(d.business || d.business_name || name, 60));
+    if (saved) {
+      fields.logo = `saved to the repo at ${saved}`;
+      fields.logo_path = saved;
+    } else if (d.logo_data.length <= 490) {
       fields.logo = "attached (base64 in logo_data)";
       fields.logo_data = d.logo_data;
     } else {

@@ -56,14 +56,20 @@ export async function onRequestPost({ request, env }) {
   if (message) fields.message = message;
 
   // Optional logo upload from the claim / add-business forms: the browser
-  // shrinks the image and sends it as base64. Pass it through untouched
-  // (the 500-char field cap above would corrupt it); the submission
-  // processor extracts and decodes it from the email.
+  // shrinks the image and sends it as base64. The mail service cuts every
+  // field at 500 chars when it renders the email (verified Dec 18, 2026:
+  // a PNG arrived truncated at exactly 500 base64 chars), so only a tiny
+  // file can ride in logo_data. Anything bigger becomes a plain note in
+  // the email instead of a silently corrupted file.
   if (typeof d.logo_data === "string" && /^[A-Za-z0-9+/]+={0,2}$/.test(d.logo_data) && d.logo_data.length <= 400000) {
-    fields.logo = "attached (base64 in logo_data)";
     fields.logo_name = line(d.logo_name, 80);
     fields.logo_type = line(d.logo_type, 40);
-    fields.logo_data = d.logo_data;
+    if (d.logo_data.length <= 490) {
+      fields.logo = "attached (base64 in logo_data)";
+      fields.logo_data = d.logo_data;
+    } else {
+      fields.logo = "Owner attached a logo file with the form, but it is too large to travel through the form email. Ask them to email the file to claims@keepitlocaltn.com.";
+    }
   }
 
   const ds = await sendForm(env, request, SITE, line(d.form, 80) || FORM, fields);

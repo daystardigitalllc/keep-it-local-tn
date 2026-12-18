@@ -330,7 +330,7 @@ def footer(prefix):
     </div>
   </div>
 </footer>
-<script src="{prefix}assets/app.js?v=20261216-3"></script>
+<script src="{prefix}assets/app.js?v=20261215-6"></script>
 </body>
 </html>
 """
@@ -552,29 +552,6 @@ def county_page(county, businesses):
     )
 
 
-def verified_first(items):
-    """Owner-verified listings first; otherwise keep the order given."""
-    return sorted(items, key=lambda b: not b.get("claimed"))
-
-
-def nearby_index(businesses):
-    """dist/nearby.json: what the homepage needs to swap its first row
-    for listings near the visitor (see assets/app.js)."""
-    coords = city_coords()
-    items = [{
-        "city": b["city"],
-        "county": b.get("county") or "Wilson",
-        "claimed": bool(b.get("claimed")),
-        "service": b["category"] in CAT_COLORS,
-        "html": business_card(b, ""),
-    } for b in businesses]
-    used = {b["city"] for b in businesses}
-    return {
-        "cities": {c: list(ll) for c, ll in coords.items() if c in used},
-        "businesses": items,
-    }
-
-
 def home_page(businesses):
     prefix = rel_prefix(0)
     cat_cards = []
@@ -603,9 +580,7 @@ def home_page(businesses):
         )
     county_counts = Counter((b.get("county") or "Wilson") for b in businesses)
     county_map = state_map_svg(county_counts)
-    showcase = verified_first(
-        [b for b in businesses if b["city"] == "Lebanon" and b["category"] in CAT_COLORS]
-    )[:12]
+    showcase = businesses[:12]
     showcase_html = "\n".join(business_card(b, prefix) for b in showcase)
     short_labels = {"Landscaping and Lawn Care": "Lawn Care", "Cleaning Services": "Cleaning"}
     top_cats = [c for c, _ in Counter(b["category"] for b in businesses).most_common(6)]
@@ -618,7 +593,7 @@ def home_page(businesses):
     home_icon = icon("home")
     users_icon = icon("users")
     tag_icon = icon("tag")
-    featured = verified_first(businesses)[:6]
+    featured = businesses[12:18]
     featured_html = "\n".join(business_card(b, prefix) for b in featured)
     return (
         header(prefix, f"{SITE_NAME} - {TAGLINE}")
@@ -661,8 +636,8 @@ def home_page(businesses):
 <main class="home">
   <section class="section">
     <div class="wrap">
-      <h2 class="section-title" id="near-title">Lebanon home services</h2>
-      <div class="scroller" id="near-list">
+      <h2 class="section-title">Lebanon home services</h2>
+      <div class="scroller">
 {showcase_html}
       </div>
     </div>
@@ -730,7 +705,7 @@ def home_page(businesses):
 
 def category_page(cat, businesses):
     prefix = rel_prefix(2)
-    in_cat = verified_first(b for b in businesses if b["category"] == cat)
+    in_cat = [b for b in businesses if b["category"] == cat]
     if in_cat:
         listing = '<div class="grid">\n' + "\n".join(
             business_card(b, prefix) for b in in_cat
@@ -829,7 +804,7 @@ def towns_page(businesses):
 
 def city_page(city, businesses):
     prefix = rel_prefix(2)
-    in_city = verified_first(b for b in businesses if b["city"] == city)
+    in_city = [b for b in businesses if b["city"] == city]
     if in_city:
         listing = '<div class="grid">\n' + "\n".join(
             business_card(b, prefix) for b in in_city
@@ -950,8 +925,12 @@ def claim_page():
       <input id="claim-phone" name="phone" type="tel" required>
       <label for="claim-corrections">Corrections, or your website address</label>
       <textarea id="claim-corrections" name="corrections" placeholder="Example: our website is yoursite.com, and Saturday hours are 9 to 2."></textarea>
+      <label for="claim-logo">Your logo (optional)</label>
+      <input id="claim-logo" name="logo" type="file" accept="image/png,image/jpeg,image/webp,image/svg+xml">
+      <p class="form-note">PNG or JPG works best. If your logo is white or light colored, a version on a dark background shows up best in the directory.</p>
       <button class="btn" type="submit">Send claim</button>
     </form>
+    <p class="form-note">The form sends straight to the directory team through this site. If it ever gives you trouble, email <a href="mailto:{CLAIMS_EMAIL}">{CLAIMS_EMAIL}</a> with your business name and corrections instead.</p>
   </div>
 </main>
 """
@@ -1032,8 +1011,12 @@ def add_page():
       <input id="add-hours" name="hours" type="text" placeholder="Example: Mon-Fri 8 to 5, Sat 9 to 2">
       <label for="add-description">Anything else we should know</label>
       <textarea id="add-description" name="description" placeholder="A sentence about what your business does."></textarea>
+      <label for="add-logo">Your logo (optional)</label>
+      <input id="add-logo" name="logo" type="file" accept="image/png,image/jpeg,image/webp,image/svg+xml">
+      <p class="form-note">PNG or JPG works best. If your logo is white or light colored, a version on a dark background shows up best in the directory.</p>
       <button class="btn" type="submit">Send</button>
     </form>
+    <p class="form-note">Prefer plain email? Send the same details to <a href="mailto:{CLAIMS_EMAIL}">{CLAIMS_EMAIL}</a>.</p>
   </div>
 </main>
 """
@@ -1091,28 +1074,6 @@ def write_admin(auth_url):
   <p><a href="/">Return to the directory</a></p>
 </main>"""
     write_page(DIST / "admin" / "index.html", page.replace("<!-- CMS_CONTENT -->", content))
-
-
-def not_found_page():
-    # Served for every unknown URL. Without a 404.html, Cloudflare Pages answers
-    # any made-up path with the homepage, whose relative links then spawn endless
-    # new URLs for crawlers. Links here are root-relative on purpose.
-    prefix = "/"
-    return (
-        header(prefix, f"Page not found - {SITE_NAME}")
-        + """
-<main>
-  <div class="wrap">
-    <div class="page-head">
-      <h1>That page isn't here.</h1>
-      <p>The link may be old or mistyped.</p>
-    </div>
-    <p><a class="btn secondary" href="/">Back to the directory</a></p>
-  </div>
-</main>
-"""
-        + footer(prefix)
-    ).replace("</head>", '<meta name="robots" content="noindex">\n</head>', 1)
 
 
 def main():
@@ -1217,22 +1178,6 @@ def main():
     write_page(DIST / "add-your-business" / "index.html", add_page())
     write_page(DIST / "add-your-business" / "thanks" / "index.html", add_thanks_page())
 
-    # Unknown URLs get a real 404.
-    write_page(DIST / "404.html", not_found_page())
-
-    # Only the form and the near-you lookup run code. Every page and file is
-    # served static, so it doesn't count against Cloudflare's daily request limit.
-    (DIST / "_routes.json").write_text(json.dumps({
-        "version": 1, "include": ["/api/*"], "exclude": [],
-    }, indent=2) + "\n", encoding="utf-8")
-
-    # Keep the *.pages.dev copies out of Google.
-    (DIST / "_headers").write_text(
-        "https://:project.pages.dev/*\n  X-Robots-Tag: noindex\n\n"
-        "https://:version.:project.pages.dev/*\n  X-Robots-Tag: noindex\n",
-        encoding="utf-8",
-    )
-
     # Client side search index.
     index = [
         {
@@ -1242,13 +1187,9 @@ def main():
             "zip": (re.search(r"\b(\d{5})\b", b.get("address") or "") or [None, None])[1],
             "description": b["description"],
             "slug": b["slug"],
-            "claimed": bool(b.get("claimed")),
         }
         for b in businesses
     ]
-    (DIST / "nearby.json").write_text(
-        json.dumps(nearby_index(businesses), separators=(",", ":")), encoding="utf-8"
-    )
     (DIST / "search-index.json").write_text(
         json.dumps(index, indent=2), encoding="utf-8"
     )

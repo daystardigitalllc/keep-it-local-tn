@@ -207,6 +207,78 @@
     }).catch(function () { fail(); });
   }
 
+  /* Optional logo upload: shrink the image in the browser and send it as
+     base64 fields with the form. PNG/WebP keep transparency; SVG passes
+     through as text. Calls back with {name, type, data}, null when no file
+     was picked, or false when the file cannot be used. */
+  function readLogo(input, cb) {
+    var file = input && input.files && input.files[0];
+    if (!file) { cb(null); return; }
+    if (file.size > 3 * 1024 * 1024) {
+      alert("That logo file is over 3 MB. Please pick a smaller one.");
+      cb(false); return;
+    }
+    if (file.type === "image/svg+xml") {
+      var reader = new FileReader();
+      reader.onload = function () {
+        var b64 = btoa(unescape(encodeURIComponent(String(reader.result))));
+        if (b64.length > 120000) {
+          alert("That SVG logo is too large. Please send a PNG or JPG instead.");
+          cb(false); return;
+        }
+        cb({ name: file.name, type: "image/svg+xml", data: b64 });
+      };
+      reader.onerror = function () { cb(false); };
+      reader.readAsText(file);
+      return;
+    }
+    var url = URL.createObjectURL(file);
+    var img = new Image();
+    img.onload = function () {
+      var maxDim = 700;
+      function render(dim) {
+        var scale = Math.min(1, dim / Math.max(img.naturalWidth, img.naturalHeight));
+        var w = Math.max(1, Math.round(img.naturalWidth * scale));
+        var h = Math.max(1, Math.round(img.naturalHeight * scale));
+        var c = document.createElement("canvas");
+        c.width = w; c.height = h;
+        c.getContext("2d").drawImage(img, 0, 0, w, h);
+        return (file.type === "image/png" || file.type === "image/webp")
+          ? c.toDataURL("image/png") : c.toDataURL("image/jpeg", 0.92);
+      }
+      var out = render(maxDim);
+      var tries = 0;
+      while (out.length > 400000 && tries < 3) {
+        maxDim = Math.round(maxDim * 0.7);
+        out = render(maxDim);
+        tries++;
+      }
+      URL.revokeObjectURL(url);
+      if (out.length > 400000) {
+        alert("That logo is still too large after shrinking. Please try a smaller file.");
+        cb(false); return;
+      }
+      cb({ name: file.name, type: out.indexOf("image/png") > -1 ? "image/png" : "image/jpeg", data: out.split(",")[1] || "" });
+    };
+    img.onerror = function () {
+      URL.revokeObjectURL(url);
+      alert("That file does not look like an image we can use. Please try a PNG or JPG.");
+      cb(false);
+    };
+    img.src = url;
+  }
+  function attachLogo(payload, input, send) {
+    readLogo(input, function (logo) {
+      if (logo === false) return;
+      if (logo) {
+        payload.logo_name = logo.name;
+        payload.logo_type = logo.type;
+        payload.logo_data = logo.data;
+      }
+      send();
+    });
+  }
+
   var claimForm = document.getElementById("claim-form");
   if (claimForm) {
     /* Prefill the business name when arriving from a listing page. */
@@ -219,7 +291,7 @@
     claimForm.addEventListener("submit", function (e) {
       e.preventDefault();
       var email = val("claim-email");
-      sendForm({
+      var payload = {
         form: "Claim a listing",
         request: "KILT claim: " + val("claim-business"),
         business_name: val("claim-business"),
@@ -227,7 +299,10 @@
         email: email,
         phone: val("claim-phone"),
         message: val("claim-corrections")
-      }, "thanks/", claimForm);
+      };
+      attachLogo(payload, document.getElementById("claim-logo"), function () {
+        sendForm(payload, "thanks/", claimForm);
+      });
     });
   }
 
@@ -236,7 +311,7 @@
     addForm.addEventListener("submit", function (e) {
       e.preventDefault();
       var email = val("add-email");
-      sendForm({
+      var payload = {
         form: "Add a business",
         request: "KILT new business: " + val("add-business"),
         business_name: val("add-business"),
@@ -250,7 +325,10 @@
         business_website: val("add-website"),
         hours: val("add-hours"),
         message: val("add-description")
-      }, "thanks/", addForm);
+      };
+      attachLogo(payload, document.getElementById("add-logo"), function () {
+        sendForm(payload, "thanks/", addForm);
+      });
     });
   }
 })();

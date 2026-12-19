@@ -7026,6 +7026,20 @@
    "claimed": true,
    "source": "Owner submitted via keepitlocaltn.com form",
    "logo": "assets/logos/ag-construction.png"
+  },
+  {
+   "name": "Castle Painters LLC",
+   "category": "Painting",
+   "city": "Knoxville",
+   "county": "Knox",
+   "address": "10420 Harrison Springs Ln, Knoxville, TN 37932",
+   "phone": "(865) 606-6999",
+   "website": "https://castlepainters.com/",
+   "hours": "Mon-Fri 7am-8pm, Sat 9am-5pm, Sun closed",
+   "description": "Castle Painters LLC is a family-owned Knoxville painting company offering interior and exterior painting, deck and fence staining, brick painting and whitewashing, siding painting, cabinet painting, and Painter for a Day services.",
+   "claimed": true,
+   "source": "Owner submitted via keepitlocaltn.com form",
+   "logo": "assets/logos/castle-painters-llc.png"
   }
  ]
 }

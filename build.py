@@ -580,7 +580,7 @@ def home_page(businesses):
         )
     county_counts = Counter((b.get("county") or "Wilson") for b in businesses)
     county_map = state_map_svg(county_counts)
-    showcase = businesses[:12]
+    showcase = sorted(businesses[:12], key=lambda b: 0 if b.get("claimed") else 1)
     showcase_html = "\n".join(business_card(b, prefix) for b in showcase)
     short_labels = {"Landscaping and Lawn Care": "Lawn Care", "Cleaning Services": "Cleaning"}
     top_cats = [c for c, _ in Counter(b["category"] for b in businesses).most_common(6)]

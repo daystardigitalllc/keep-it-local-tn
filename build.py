@@ -929,6 +929,7 @@ def claim_page():
       <input id="claim-logo" name="logo" type="file" accept="image/png,image/jpeg,image/webp,image/svg+xml">
       <p class="form-note">PNG or JPG works best. If your logo is white or light colored, a version on a dark background shows up best in the directory.</p>
       <button class="btn" type="submit">Send claim</button>
+      <p style="font-size:0.85em;opacity:0.85;margin-top:10px">By sending this form, you agree that Keep It Local TN and its owner, DayStar Digital, may email or call you about your listing and about services that may help your business. You can opt out at any time.</p>
     </form>
     <p class="form-note">The form sends straight to the directory team through this site. If it ever gives you trouble, email <a href="mailto:{CLAIMS_EMAIL}">{CLAIMS_EMAIL}</a> with your business name and corrections instead.</p>
   </div>
@@ -1015,6 +1016,7 @@ def add_page():
       <input id="add-logo" name="logo" type="file" accept="image/png,image/jpeg,image/webp,image/svg+xml">
       <p class="form-note">PNG or JPG works best. If your logo is white or light colored, a version on a dark background shows up best in the directory.</p>
       <button class="btn" type="submit">Send</button>
+      <p style="font-size:0.85em;opacity:0.85;margin-top:10px">By sending this form, you agree that Keep It Local TN and its owner, DayStar Digital, may email or call you about your listing and about services that may help your business. You can opt out at any time.</p>
     </form>
     <p class="form-note">Prefer plain email? Send the same details to <a href="mailto:{CLAIMS_EMAIL}">{CLAIMS_EMAIL}</a>.</p>
   </div>

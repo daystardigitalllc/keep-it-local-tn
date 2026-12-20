@@ -7095,6 +7095,20 @@
       "claimed": true,
       "source": "Owner submitted via keepitlocaltn.com form",
       "logo": "assets/logos/corn-crib-health-store.png"
+    },
+    {
+      "name": "Giddy Goose Cafe",
+      "category": "Cafe",
+      "city": "Lebanon",
+      "county": "Wilson",
+      "address": "106 Winwood Dr, Lebanon, TN 37087",
+      "phone": "(615) 588-8955",
+      "website": "https://giddygoosecafe.com/",
+      "hours": "",
+      "description": "We do breakfast, lunch, coffee, and catering.",
+      "claimed": true,
+      "source": "Owner submitted via keepitlocaltn.com form",
+      "logo": "assets/logos/giddy-goose-cafe.jpg"
     }
   ]
 }

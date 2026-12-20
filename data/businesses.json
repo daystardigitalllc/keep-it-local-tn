@@ -7053,6 +7053,20 @@
       "description": "Family owned and operated auto repair shop on Hwy 109 in Lebanon, next door to the Dollar General. ASE Master Certified with a 2 yr/24K mile nationwide warranty on all work, and every 5th oil change is free.",
       "claimed": true,
       "source": "Owner submitted via keepitlocaltn.com form"
+    },
+    {
+      "name": "Hoyt's Pressure Washing",
+      "category": "Pressure Washing",
+      "city": "Clarksville",
+      "county": "Montgomery",
+      "address": "",
+      "phone": "(931) 237-3248",
+      "website": "https://hoytspressurewashing.com/",
+      "hours": "Mon-Sun 9am-5pm",
+      "description": "Hoyt's Pressure Washing LLC is a locally owned, family-run company in Clarksville offering house washing, soft washing, roof cleaning, gutter cleaning and commercial pressure washing. Licensed and insured, with free estimates.",
+      "claimed": false,
+      "source": "Added 2026-12-19 at Austin's direction (Daystar client); info and logo from the business website hoytspressurewashing.com",
+      "logo": "assets/logos/hoyts-pressure-washing.webp"
     }
   ]
 }

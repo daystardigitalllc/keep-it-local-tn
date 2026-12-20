@@ -2384,9 +2384,9 @@
    "address": "320 W Main St, Lebanon, TN 37087",
    "phone": "(615) 784-4620",
    "website": "https://www.libellebeech.salon/",
-   "hours": "",
+   "hours": "Mon-Fri 9am-6pm, Sat 8am-3pm, Sun closed",
    "description": "Libelle Beech Salon is a hair salon in Lebanon, Tennessee.",
-   "claimed": false,
+   "claimed": true,
    "source": "Google Places listing; business website",
    "logo": "assets/logos/libelle-beech-salon.png"
   },

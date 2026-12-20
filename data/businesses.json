@@ -1739,8 +1739,8 @@
    "phone": "(615) 547-4444",
    "website": "https://myjewelerrocks.com/",
    "hours": "",
-   "description": "The Jewelers is a jewelry in Lebanon, Tennessee.",
-   "claimed": false,
+   "description": "We are the premier jeweler in Wilson County with over 39 years of experience and offer amazing jewelry and award winning custom design as well as on site repairs.",
+   "claimed": true,
    "source": "Places (Google) listing; website fetched and verified 2026-12-15",
    "logo": "assets/logos/the-jewelers.jpg"
   },
@@ -7040,6 +7040,19 @@
    "claimed": true,
    "source": "Owner submitted via keepitlocaltn.com form",
    "logo": "assets/logos/castle-painters-llc.png"
+  },
+  {
+   "name": "Absolute Auto Repair, Inc",
+   "category": "Auto Repair",
+   "city": "Lebanon",
+   "county": "Wilson",
+   "address": "3695 Hwy. 109N, Lebanon, TN 37087",
+   "phone": "(615) 453-8500",
+   "website": "",
+   "hours": "Mon-Fri 8am-5pm",
+   "description": "Family owned and operated auto repair shop on Hwy 109 in Lebanon, next door to the Dollar General. ASE Master Certified with a 2 yr/24K mile nationwide warranty on all work, and every 5th oil change is free.",
+   "claimed": true,
+   "source": "Owner submitted via keepitlocaltn.com form"
   }
  ]
 }

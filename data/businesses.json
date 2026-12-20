@@ -7081,6 +7081,20 @@
       "claimed": true,
       "source": "Owner submitted via keepitlocaltn.com form; published 2026-12-19 on Austin's vouch (ownership proof not on public record)",
       "logo": "assets/logos/latte-da.jpg"
+    },
+    {
+      "name": "Corn Crib Health Store",
+      "category": "Health Food Store",
+      "city": "Lebanon",
+      "county": "Wilson",
+      "address": "1645 West Main St, Lebanon, TN 37087",
+      "phone": "(615) 444-1143",
+      "website": "https://corncribhealth.com/",
+      "hours": "Mon 9am-6pm, Tue-Fri 9am-5pm, Sat 9am-3pm",
+      "description": "Health food store offering health food, supplements, vitamins, essential oils, pet nutrition, fresh juice, smoothies and sports nutrition.",
+      "claimed": true,
+      "source": "Owner submitted via keepitlocaltn.com form",
+      "logo": "assets/logos/corn-crib-health-store.png"
     }
   ]
 }

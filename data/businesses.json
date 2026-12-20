@@ -7059,14 +7059,14 @@
       "category": "Pressure Washing",
       "city": "Clarksville",
       "county": "Montgomery",
-      "address": "",
+      "address": "773 Dover Rd, Clarksville, TN",
       "phone": "(931) 237-3248",
       "website": "https://hoytspressurewashing.com/",
-      "hours": "Mon-Sun 9am-5pm",
-      "description": "Hoyt's Pressure Washing LLC is a locally owned, family-run company in Clarksville offering house washing, soft washing, roof cleaning, gutter cleaning and commercial pressure washing. Licensed and insured, with free estimates.",
-      "claimed": false,
+      "hours": "24 hrs",
+      "description": "We are an exterior cleaning business. We clean out gutters, pressure wash and soft wash, and clean windows.",
+      "claimed": true,
       "source": "Added 2026-12-19 at Austin's direction (Daystar client); info and logo from the business website hoytspressurewashing.com",
-      "logo": "assets/logos/hoyts-pressure-washing.webp"
+      "logo": "assets/logos/hoyt-s-pressure-washing.png"
     }
   ]
 }

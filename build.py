@@ -654,7 +654,6 @@ def home_page(businesses):
   <section class="section county-search" id="search-by-county">
     <div class="wrap">
       <h2 class="section-title">Search by county</h2>
-      <p class="map-intro">We are rolling out county by county across Tennessee. {live_sentence}</p>
       {county_map}
       <p class="map-readout" id="map-readout">White counties are live now. Hover or tap any county to see its name.</p>
       <script>

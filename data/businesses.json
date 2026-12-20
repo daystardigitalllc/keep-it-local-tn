@@ -7067,6 +7067,20 @@
       "claimed": true,
       "source": "Added 2026-12-19 at Austin's direction (Daystar client); info and logo from the business website hoytspressurewashing.com",
       "logo": "assets/logos/hoyt-s-pressure-washing.png"
+    },
+    {
+      "name": "Latte Da",
+      "category": "Mobile Coffee Cart Catering",
+      "city": "Mt. Juliet",
+      "county": "Wilson",
+      "address": "545 Amber Drive, Mt. Juliet, TN 37122",
+      "phone": "(615) 483-5424",
+      "website": "https://www.lattedacoffeecart.com/",
+      "hours": "",
+      "description": "Latte Da is a family-owned mobile coffee cart in Mt. Juliet serving weddings and events.",
+      "claimed": true,
+      "source": "Owner submitted via keepitlocaltn.com form; published 2026-12-19 on Austin's vouch (ownership proof not on public record)",
+      "logo": "assets/logos/latte-da.jpg"
     }
   ]
 }

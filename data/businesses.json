@@ -7413,6 +7413,20 @@
    "claimed": true,
    "source": "Added 2026-12-20 at Austin's direction (Daystar client); info from the business website ricescountryhams.com (logo from the same site)",
    "logo": "assets/logos/rice-s-country-hams.png"
+  },
+  {
+   "name": "Middle Tennessee Insulation",
+   "category": "Insulation",
+   "city": "Nashville",
+   "county": "Davidson",
+   "address": "",
+   "phone": "(615) 239-9829",
+   "website": "https://middletninsulation.com/",
+   "hours": "",
+   "description": "Spray foam, fiberglass and attic insulation and crawlspace encapsulation for residential, commercial and pole barn projects across Middle Tennessee, with free estimates.",
+   "claimed": true,
+   "source": "Added 2026-12-20 at Austin's direction (Daystar client); info and logo from the business website middletninsulation.com. Listed under Nashville because the site gives no home city.",
+   "logo": "assets/logos/middle-tennessee-insulation.png"
   }
  ]
 }

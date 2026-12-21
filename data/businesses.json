@@ -7303,7 +7303,8 @@
    "hours": "",
    "description": "Firefighter owned pressure washing, roof cleaning and gutter cleaning in Hohenwald and Middle Tennessee.",
    "claimed": true,
-   "source": "Added 2026-12-20 at Austin's direction (Daystar client); info from the business website trl-spw.com"
+   "source": "Added 2026-12-20 at Austin's direction (Daystar client); info from the business website trl-spw.com",
+   "logo": "assets/logos/trl-soft-pressure-washing.png"
   },
   {
    "name": "Freedom Farm Hay",
@@ -7343,7 +7344,8 @@
    "hours": "",
    "description": "Boutique clothing and gifts in Livingston, with shipping across the U.S. and local pickup.",
    "claimed": true,
-   "source": "Added 2026-12-20 at Austin's direction (Daystar client); info from the business website theclaireeditlivingston.com"
+   "source": "Added 2026-12-20 at Austin's direction (Daystar client); info from the business website theclaireeditlivingston.com",
+   "logo": "assets/logos/the-claire-edit.png"
   },
   {
    "name": "Mirewood",
@@ -7427,6 +7429,34 @@
    "claimed": true,
    "source": "Added 2026-12-20 at Austin's direction (Daystar client); info and logo from the business website middletninsulation.com. Listed under Nashville because the site gives no home city.",
    "logo": "assets/logos/middle-tennessee-insulation.png"
+  },
+  {
+   "name": "War Barracks Gaming",
+   "category": "Game Store",
+   "city": "Clarksville",
+   "county": "Montgomery",
+   "address": "",
+   "phone": "",
+   "website": "https://warbarracksgaming.com/",
+   "hours": "",
+   "description": "Veteran-owned gaming and PC gear store: PC parts, accessories, collectibles, trading card and tabletop gear, and War Barracks apparel.",
+   "claimed": true,
+   "source": "Added 2026-12-20 at Austin's direction (Daystar client); info and logo from the business website warbarracksgaming.com",
+   "logo": "assets/logos/war-barracks-gaming.png"
+  },
+  {
+   "name": "Purpose Social Work Prep",
+   "category": "Test Prep & Tutoring",
+   "city": "Franklin",
+   "county": "Williamson",
+   "address": "",
+   "phone": "",
+   "website": "https://purposesocialworkprep.com/",
+   "hours": "",
+   "description": "ASWB social work exam prep for LBSW/LSW, LMSW and LCSW: full-length practice exams, flash cards, lessons, free practice questions and 1-on-1 tutoring.",
+   "claimed": true,
+   "source": "Added 2026-12-20 at Austin's direction (Daystar client); info and logo from the business website purposesocialworkprep.com",
+   "logo": "assets/logos/purpose-social-work-prep.png"
   }
  ]
 }

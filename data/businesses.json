@@ -7527,6 +7527,20 @@
       "claimed": true,
       "source": "Owner submitted via keepitlocaltn.com form",
       "logo": "assets/logos/soul-to-soul-aesthetics.jpg"
+    },
+    {
+      "name": "Lilly Realty",
+      "category": "Real Estate",
+      "city": "Jackson",
+      "county": "Madison",
+      "address": "208 Cheyenne Dr Ste B, Jackson, TN 38305",
+      "phone": "(731) 432-0769",
+      "website": "https://www.nathanlillyhomes.com",
+      "hours": "",
+      "description": "Nathan Lilly is a Realtor and founder of Lilly Realty in Jackson, TN. Born and raised in West Tennessee, he helps buyers and sellers across Jackson, Medina, Humboldt, Brownsville, and surrounding communities.",
+      "claimed": true,
+      "source": "Owner submitted via keepitlocaltn.com form",
+      "logo": "assets/logos/lilly-realty.png"
     }
   ]
 }

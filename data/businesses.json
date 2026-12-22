@@ -1571,13 +1571,13 @@
       "city": "Lebanon",
       "county": "Wilson",
       "address": "1600 Callis Rd, Lebanon, TN 37090",
-      "phone": "",
+      "phone": "(503) 828-8225",
       "website": "https://thetrailerparktn.com/",
-      "hours": "",
-      "description": "The Trailer Park is a food truck park in Lebanon, Tennessee.",
-      "claimed": false,
+      "hours": "Mon-Thu 11am-8pm, Fri-Sat 11am-10pm, Sun 11am-7pm",
+      "description": "18 food trucks, a huge indoor beer barn with 15 beers on draft and plenty of other beverage options, outdoor seating, firepits, a playground, a pebble pit for digging and playing, and weekly events.",
+      "claimed": true,
       "source": "Places listing; business website (fetched and verified Dec 15, 2026)",
-      "logo": "assets/logos/the-trailer-park.png"
+      "logo": "assets/logos/the-trailer-park.jpg"
     },
     {
       "name": "Urban Mills Promotions & Boutique",

@@ -398,14 +398,14 @@
    "category": "Fencing",
    "city": "Lebanon",
    "county": "Wilson",
-   "address": "",
+   "address": "1001 Overlook Ln, Lebanon, TN",
    "phone": "(615) 706-5725",
    "website": "https://www.wilsoncountyfence.com/",
    "hours": "",
-   "description": "Wilson County Fence Co provides fencing services in Lebanon, Tennessee.",
-   "claimed": false,
+   "description": "Wilson County Fence Co is a locally owned fence company that builds every job right, with quality materials and careful workmanship for homes and businesses in the Lebanon, TN area.",
+   "claimed": true,
    "source": "Wilson County Pros listing page",
-   "logo": "assets/logos/wilson-county-fence-co.webp"
+   "logo": "assets/logos/wilson-county-fence-co.png"
   },
   {
    "name": "Adam Akins Overhead Doors",

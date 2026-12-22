@@ -7499,6 +7499,20 @@
       "claimed": true,
       "source": "Owner submitted via keepitlocaltn.com form",
       "logo": "assets/logos/lil-sista-s-soul-food.jpg"
+    },
+    {
+      "name": "Mighty Fine Cleaning",
+      "category": "Cleaning Services",
+      "city": "Mt. Juliet",
+      "county": "Wilson",
+      "address": "",
+      "phone": "(615) 576-3555",
+      "website": "https://mightyfinecleaning.com",
+      "hours": "Mon-Sat 8am-7pm",
+      "description": "Home-based house cleaning service in Mt. Juliet offering standard, deep, move-in/move-out, apartment, Airbnb, and post-construction cleaning.",
+      "claimed": true,
+      "source": "Owner submitted via keepitlocaltn.com form",
+      "logo": "assets/logos/mighty-fine-cleaning.jpg"
     }
   ]
 }

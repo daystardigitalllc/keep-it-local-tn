@@ -7485,6 +7485,20 @@
       "claimed": true,
       "source": "Owner submitted via keepitlocaltn.com form",
       "logo": "assets/logos/hair-du-jour-boutique.jpg"
+    },
+    {
+      "name": "Lil Sista’s Soul Food",
+      "category": "Food Truck",
+      "city": "Lebanon",
+      "county": "Wilson",
+      "address": "634 S Cumberland St, Lebanon, TN 37087",
+      "phone": "(629) 271-9579",
+      "website": "",
+      "hours": "",
+      "description": "Lebanon's premier soul food truck for meat and threes.",
+      "claimed": true,
+      "source": "Owner submitted via keepitlocaltn.com form",
+      "logo": "assets/logos/lil-sista-s-soul-food.jpg"
     }
   ]
 }

@@ -7541,6 +7541,20 @@
       "claimed": true,
       "source": "Owner submitted via keepitlocaltn.com form",
       "logo": "assets/logos/lilly-realty.png"
+    },
+    {
+      "name": "Load-N-Go Junk Removal & Hauling",
+      "category": "Junk Removal & Dumpsters",
+      "city": "Lebanon",
+      "county": "Wilson",
+      "address": "122 Geri's Way, Lebanon, TN 37087",
+      "phone": "(615) 549-8850",
+      "website": "https://loadngojunk.com/",
+      "hours": "Mon-Sat 6am-6pm, Sun 10am-6pm",
+      "description": "Junk removal, house cleanouts, 15 yard dumpsters, and site clean-up.",
+      "claimed": true,
+      "source": "Owner submitted via keepitlocaltn.com form",
+      "logo": "assets/logos/load-n-go-junk-removal-hauling.jpg"
     }
   ]
 }

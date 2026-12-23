@@ -12,6 +12,7 @@ import re
 import shutil
 from collections import Counter
 from pathlib import Path
+from urllib.parse import urlencode
 from urllib.parse import urlsplit
 
 ROOT = Path(__file__).resolve().parent
@@ -53,6 +54,7 @@ CITIES = [
 # Full category and city lists (launch lists plus anything found in the
 # data). Filled in by main() before any page is written; the footer uses
 # them for its Explore and Towns link columns.
+BUSINESS_COUNT = 0
 PAGE_CATS = list(CATEGORIES)
 PAGE_CITIES = list(CITIES)
 # Listing count per city, filled in by main(); the footer shows only
@@ -240,7 +242,7 @@ def rel_prefix(depth):
     return "../" * depth
 
 
-def header(prefix, title, description=""):
+def header(prefix, title, description="", *, path="/"):
     desc = esc(description or TAGLINE)
     return f"""<!DOCTYPE html>
 <html lang="en">
@@ -253,7 +255,7 @@ def header(prefix, title, description=""):
 <meta property="og:site_name" content="{esc(SITE_NAME)}">
 <meta property="og:title" content="{esc(title)}">
 <meta property="og:description" content="{desc}">
-<meta property="og:url" content="https://keepitlocaltn.com/">
+<meta property="og:url" content="https://{DOMAIN}{esc(path)}">
 <meta property="og:image" content="https://keepitlocaltn.com/assets/og-image-v2.png">
 <meta property="og:image:type" content="image/png">
 <meta property="og:image:width" content="1200">
@@ -265,15 +267,33 @@ def header(prefix, title, description=""):
 <link rel="icon" type="image/png" sizes="512x512" href="{prefix}assets/kilt-icon-512.png">
 <link rel="icon" type="image/png" sizes="32x32" href="{prefix}assets/favicon-32.png">
 <link rel="apple-touch-icon" sizes="180x180" href="{prefix}assets/apple-touch-icon.png">
-<link rel="stylesheet" href="{prefix}assets/style.css?v=20261216-1">
+<link rel="stylesheet" href="{prefix}assets/style.css?v=directory-search-1">
 </head>
 <body>
 <header class="site-header">
   <div class="wrap">
     <a class="brand" href="{prefix}"><img class="brand-logo-img" src="{prefix}assets/logo.png" alt="{esc(SITE_NAME)}"></a>
-    <nav class="main-nav">
-      <a href="{prefix}">Explore</a>
-      <a href="{prefix}add-your-business/">Join free</a>
+    <span class="nav-count">{BUSINESS_COUNT:,} businesses listed</span>
+    <nav class="main-nav" aria-label="Main navigation">
+      <a class="nav-find" href="{prefix}find-a-business/"{(' aria-current="page"' if path == "/find-a-business/" else "")}>Find a Business</a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav-links" hidden>Menu</button>
+      <div class="nav-links" id="nav-links">
+        <a href="{prefix}categories/">Browse by Category</a>
+        <details class="nav-menu">
+          <summary>Browse by Location</summary>
+          <div class="nav-panel">
+            <a href="{prefix}towns/">Cities and towns</a>
+            <a href="{prefix}#search-by-county">County map</a>
+          </div>
+        </details>
+        <details class="nav-menu">
+          <summary>For Business Owners</summary>
+          <div class="nav-panel">
+            <a href="{prefix}add-your-business/">Add your business</a>
+            <a href="{prefix}claim/">Claim your listing</a>
+          </div>
+        </details>
+      </div>
     </nav>
   </div>
 </header>
@@ -307,6 +327,7 @@ def footer(prefix):
         <h3>Explore</h3>
         <ul>
 {explore}
+          <li><a href="{prefix}find-a-business/">Find a Business</a></li>
           <li><a href="{prefix}#search-by-county">Browse by county</a></li>
         </ul>
       </nav>
@@ -330,7 +351,7 @@ def footer(prefix):
     </div>
   </div>
 </footer>
-<script src="{prefix}assets/app.js?v=20261220-1"></script>
+<script src="{prefix}assets/app.js?v=directory-search-1"></script>
 </body>
 </html>
 """
@@ -575,6 +596,11 @@ def nearby_index(businesses):
     }
 
 
+def search_suggestions(businesses):
+    terms = {b[field] for b in businesses for field in ("name", "category")}
+    return "".join(f'<option value="{esc(term)}"></option>' for term in sorted(terms, key=str.casefold))
+
+
 def home_page(businesses):
     prefix = rel_prefix(0)
     cat_cards = []
@@ -610,7 +636,7 @@ def home_page(businesses):
     short_labels = {"Landscaping and Lawn Care": "Lawn Care", "Cleaning Services": "Cleaning"}
     top_cats = [c for c, _ in Counter(b["category"] for b in businesses).most_common(6)]
     chips_html = "\n        ".join(
-        f'<button type="button" class="pop-chip" data-q="{esc(c)}">{esc(short_labels.get(c, c))}</button>'
+        f'<a class="pop-chip" href="find-a-business/?{esc(urlencode({"category": c}))}">{esc(short_labels.get(c, c))}</a>'
         for c in top_cats
     )
     search_icon = icon("search")
@@ -632,23 +658,22 @@ def home_page(businesses):
     <img class="hero-logo" src="assets/kilt-badge.png" alt="Keep It Local TN">
     <h1>Find your next favorite local business.</h1>
     <p>Every listing is a real, locally owned Tennessee business, not a national chain. Owners can claim their listing for free.</p>
-    <form class="search-card" id="search-form" role="search" autocomplete="off">
+    <form class="search-card" action="find-a-business/" method="get" role="search">
       <div class="field field-service">
         <span class="field-icon">{search_icon}</span>
-        <input type="search" id="site-search" data-prefix="" placeholder="What service do you need?" aria-label="Service or business" role="combobox" aria-expanded="false" aria-controls="ac-list">
-        <div class="ac-list" id="ac-list" role="listbox" hidden></div>
+        <input type="search" name="q" list="home-search-suggestions" placeholder="What service do you need?" aria-label="Service or business" autocomplete="off">
       </div>
       <div class="field field-city">
         <span class="field-icon">{pin_icon}</span>
-        <input type="text" id="site-town" placeholder="City or ZIP" aria-label="City or ZIP code" inputmode="text">
+        <input type="text" name="place" placeholder="City or ZIP" aria-label="City or ZIP code">
       </div>
       <button class="find-btn" type="submit">Find local</button>
     </form>
+    <datalist id="home-search-suggestions">{search_suggestions(businesses)}</datalist>
     <div class="popular">
       <span class="pop-label">Popular:</span>
         {chips_html}
     </div>
-    <div class="search-results" id="search-results" aria-live="polite"></div>
   </div>
 </section>
 <section class="trust-strip">
@@ -722,6 +747,64 @@ def home_page(businesses):
     </div>
   </section>
 </main>
+"""
+        + footer(prefix)
+    )
+
+
+def find_business_page(businesses):
+    prefix = rel_prefix(1)
+    options = {
+        field: "".join(f'<option value="{esc(value)}">{esc(value)}</option>'
+                       for value in sorted(values, key=str.casefold))
+        for field, values in {
+            "category": {b["category"] for b in businesses},
+            "city": {b["city"] for b in businesses},
+            "county": {b.get("county") or "Wilson" for b in businesses},
+        }.items()
+    }
+    return (
+        header(prefix, f"Find a Business - {SITE_NAME}",
+               "Search locally owned Tennessee businesses by service, city, county or ZIP code.",
+               path="/find-a-business/")
+        + f"""
+<main class="wrap directory-page">
+  <div class="page-head directory-heading">
+    <h1>Find a Business</h1>
+    <p>Search locally owned Tennessee businesses by name or service.</p>
+  </div>
+  <form class="directory-form" id="directory-form" role="search" method="get">
+    <div class="directory-query">
+      <label>Business or service
+        <input type="search" name="q" list="directory-suggestions" placeholder="Plumber, HVAC, coffee…" autocomplete="off">
+      </label>
+      <button class="directory-submit" type="submit">Search</button>
+    </div>
+    <datalist id="directory-suggestions">{search_suggestions(businesses)}</datalist>
+    <datalist id="directory-cities">{options["city"]}</datalist>
+    <div class="directory-filters">
+      <label>Category <select name="category"><option value="">All categories</option>{options["category"]}</select></label>
+      <label>City <input type="text" name="city" list="directory-cities" placeholder="Any city" autocomplete="off"></label>
+      <label>County <select name="county"><option value="">All counties</option>{options["county"]}</select></label>
+      <label>ZIP code <input type="text" name="zip" inputmode="numeric" maxlength="5" pattern="[0-9]{{5}}" placeholder="Any ZIP"></label>
+    </div>
+    <div class="directory-location" hidden>
+      <button type="button" class="directory-secondary" id="use-location">Use my location</button>
+      <button type="button" class="directory-secondary" id="clear-location" hidden>Turn off nearby sorting</button>
+      <a class="directory-clear" href="./" id="clear-filters">Clear filters</a>
+      <p id="directory-location-status" role="status"></p>
+    </div>
+  </form>
+  <noscript><p>Search needs JavaScript. Browse <a href="{prefix}categories/">categories</a>,
+    <a href="{prefix}towns/">cities</a>, or the <a href="{prefix}#search-by-county">county map</a>.</p></noscript>
+  <section class="directory-results" aria-labelledby="directory-results-title">
+    <h2 id="directory-results-title">Businesses</h2>
+    <p id="directory-results-status" role="status"></p>
+    <ul class="directory-results-list" id="directory-results"></ul>
+    <button type="button" class="directory-secondary" id="more-results" hidden>Show more businesses</button>
+  </section>
+</main>
+<script src="{prefix}assets/directory-search.js?v=1" defer></script>
 """
         + footer(prefix)
     )
@@ -1125,6 +1208,8 @@ def not_found_page():
 def main():
     data = json.loads(DATA_FILE.read_text(encoding="utf-8"))
     businesses = data["businesses"]
+    global BUSINESS_COUNT
+    BUSINESS_COUNT = len(businesses)
 
     # Unique slugs per business.
     seen = {}
@@ -1193,6 +1278,8 @@ def main():
     # Home.
     write_page(DIST / "index.html", home_page(businesses))
 
+    write_page(DIST / "find-a-business" / "index.html", find_business_page(businesses))
+
     # All-categories index.
     write_page(DIST / "categories" / "index.html", categories_page(businesses))
 
@@ -1240,13 +1327,18 @@ def main():
         encoding="utf-8",
     )
 
-    # Client side search index.
+    # Client side search index. Coordinates represent listing cities.
+    coords = city_coords()
     index = [
         {
             "name": b["name"],
             "category": b["category"],
             "city": b["city"],
-            "zip": (re.search(r"\b(\d{5})\b", b.get("address") or "") or [None, None])[1],
+            "county": b.get("county") or "Wilson",
+            "zip": (re.search(r"\b(\d{5})\b\s*$", b.get("address") or "") or [None, None])[1],
+            "coords": coords.get(b["city"]),
+            "phone": b.get("phone") or "",
+            "address": b.get("address") or "",
             "description": b["description"],
             "slug": b["slug"],
             "claimed": bool(b.get("claimed")),
@@ -1265,7 +1357,7 @@ def main():
         f"User-agent: *\nAllow: /\nSitemap: https://{DOMAIN}/sitemap.xml\n",
         encoding="utf-8",
     )
-    urls = ["/", "/categories/", "/towns/", "/claim/", "/add-your-business/"]
+    urls = ["/", "/find-a-business/", "/categories/", "/towns/", "/claim/", "/add-your-business/"]
     urls += [f"/category/{slugify(c)}/" for c in cats]
     urls += [f"/city/{slugify(c)}/" for c in cities]
     urls += [f"/county/{slugify(c)}/" for c in LIVE_COUNTIES]

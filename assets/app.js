@@ -1,5 +1,5 @@
 /* Keep It Local TN - plain JS, no dependencies.
-   Jobs: home page search, the claim form, and the add-your-business form.
+   Jobs: navigation, nearby homepage listings, and business forms.
    Both forms POST JSON to /api/contact (functions/api/contact.js), which
    emails the submission through DayStar's Amazon SES mail service. The
    "request" field carries "KILT claim: ..." or "KILT new business: ...",
@@ -8,127 +8,42 @@
 (function () {
   "use strict";
 
-  /* ---------- Search (home page) ---------- */
-  var input = document.getElementById("site-search");
-  var townInput = document.getElementById("site-town");
-  var results = document.getElementById("search-results");
-  var acList = document.getElementById("ac-list");
-  if (input && results) {
-    var index = null;
-    var categories = [];
-    var prefix = input.getAttribute("data-prefix") || "";
-    var acItems = [];
-    var acActive = -1;
-
-    function render(list, query) {
-      if (!query) { results.innerHTML = ""; return; }
-      if (!list.length) {
-        results.innerHTML = '<p class="none">No matches for "' + query + '". Try a business name, a trade, or a town.</p>';
-        return;
-      }
-      results.innerHTML = list.slice(0, 8).map(function (b) {
-        return '<a href="' + prefix + "business/" + b.slug + '/">' +
-          "<strong>" + b.name + "</strong>" +
-          "<small>" + b.category + " - " + b.city + "</small></a>";
-      }).join("");
+  var nav = document.querySelector(".main-nav");
+  if (nav) {
+    var toggle = nav.querySelector(".nav-toggle");
+    var menus = Array.from(nav.querySelectorAll(".nav-menu"));
+    function closeMenus() {
+      menus.forEach(function (menu) { menu.open = false; });
     }
-    function townMatches(b, town) {
-      if (!town) return true;
-      if (/^\d{5}$/.test(town)) return b.zip === town;
-      return b.city.toLowerCase().indexOf(town) !== -1;
-    }
-    function run() {
-      var q = input.value.trim().toLowerCase();
-      var town = townInput ? townInput.value.trim().toLowerCase() : "";
-      if (!q && !town) { render([], ""); return; }
-      if (!index) return;
-      var hits = index.filter(function (b) {
-        var matchesQuery = !q || (b.name + " " + b.category + " " + b.city + " " + b.description)
-          .toLowerCase().indexOf(q) !== -1;
-        return matchesQuery && townMatches(b, town);
-      });
-      render(hits, input.value.trim() || (townInput ? townInput.value.trim() : ""));
-    }
-
-    /* ----- Autocomplete on the service field: categories first, then names ----- */
-    function hideAc() {
-      if (acList) { acList.hidden = true; acList.innerHTML = ""; }
-      acItems = []; acActive = -1;
-      input.setAttribute("aria-expanded", "false");
-    }
-    function showAc() {
-      if (!acList || !index) return;
-      var q = input.value.trim().toLowerCase();
-      if (!q) { hideAc(); return; }
-      var cats = categories.filter(function (c) {
-        return c.toLowerCase().indexOf(q) !== -1;
-      }).map(function (c) { return { label: c, hint: "Category", value: c }; });
-      var names = index.filter(function (b) {
-        return b.name.toLowerCase().indexOf(q) !== -1;
-      }).slice(0, 5).map(function (b) {
-        return { label: b.name, hint: b.category + " - " + b.city, value: b.name };
-      });
-      acItems = cats.concat(names).slice(0, 8);
-      if (!acItems.length) { hideAc(); return; }
-      acList.innerHTML = acItems.map(function (it, i) {
-        return '<button type="button" class="ac-item" role="option" data-i="' + i + '">' +
-          "<span>" + it.label + "</span><small>" + it.hint + "</small></button>";
-      }).join("");
-      acList.hidden = false;
-      input.setAttribute("aria-expanded", "true");
-      Array.prototype.forEach.call(acList.querySelectorAll(".ac-item"), function (el) {
-        el.addEventListener("mousedown", function (e) {
-          e.preventDefault();
-          pickAc(parseInt(el.getAttribute("data-i"), 10));
-        });
-      });
-    }
-    function pickAc(i) {
-      if (i < 0 || i >= acItems.length) return;
-      input.value = acItems[i].value;
-      hideAc();
-      run();
-    }
-    function markActive() {
-      Array.prototype.forEach.call(acList.querySelectorAll(".ac-item"), function (el, i) {
-        if (i === acActive) el.classList.add("active"); else el.classList.remove("active");
-      });
-    }
-    input.addEventListener("input", function () { run(); showAc(); });
-    input.addEventListener("focus", showAc);
-    input.addEventListener("blur", function () { setTimeout(hideAc, 120); });
-    input.addEventListener("keydown", function (e) {
-      if (!acItems.length) return;
-      if (e.key === "ArrowDown") { e.preventDefault(); acActive = Math.min(acActive + 1, acItems.length - 1); markActive(); }
-      else if (e.key === "ArrowUp") { e.preventDefault(); acActive = Math.max(acActive - 1, 0); markActive(); }
-      else if (e.key === "Enter" && acActive >= 0) { e.preventDefault(); pickAc(acActive); }
-      else if (e.key === "Escape") { hideAc(); }
+    nav.classList.add("nav-enhanced");
+    toggle.hidden = false;
+    toggle.addEventListener("click", function () {
+      var open = toggle.getAttribute("aria-expanded") === "true";
+      toggle.setAttribute("aria-expanded", String(!open));
+      if (open) closeMenus();
     });
-
-    fetch(prefix + "search-index.json")
-      .then(function (r) { return r.json(); })
-      .then(function (data) {
-        /* Owner-verified listings first; sort is stable otherwise. */
-        data.sort(function (a, b) { return (b.claimed ? 1 : 0) - (a.claimed ? 1 : 0); });
-        index = data;
-        var seen = {};
-        data.forEach(function (b) { seen[b.category] = true; });
-        categories = Object.keys(seen).sort();
-        run();
-      })
-      .catch(function () { /* search stays quiet if the index fails to load */ });
-    if (townInput) townInput.addEventListener("input", run);
-    var form = document.getElementById("search-form");
-    if (form) form.addEventListener("submit", function (e) { e.preventDefault(); hideAc(); run(); });
-
-    /* ----- Popular category chips ----- */
-    Array.prototype.forEach.call(document.querySelectorAll(".pop-chip"), function (chip) {
-      chip.addEventListener("click", function () {
-        input.value = chip.getAttribute("data-q") || chip.textContent.trim();
-        hideAc();
-        run();
-        results.scrollIntoView({ behavior: "smooth", block: "nearest" });
+    menus.forEach(function (menu) {
+      menu.addEventListener("toggle", function () {
+        if (menu.open) menus.filter(function (other) { return other !== menu; })
+          .forEach(function (other) { other.open = false; });
       });
+    });
+    document.addEventListener("click", function (event) {
+      if (!nav.contains(event.target)) {
+        closeMenus();
+        toggle.setAttribute("aria-expanded", "false");
+      }
+    });
+    nav.addEventListener("keydown", function (event) {
+      if (event.key !== "Escape") return;
+      var openMenu = menus.find(function (menu) { return menu.open; });
+      if (openMenu) {
+        openMenu.open = false;
+        openMenu.querySelector("summary").focus();
+      } else if (toggle.getAttribute("aria-expanded") === "true") {
+        toggle.setAttribute("aria-expanded", "false");
+        toggle.focus();
+      }
     });
   }
 
@@ -145,7 +60,7 @@
       return r.ok ? r.json() : Promise.reject();
     });
     where.then(function (loc) {
-      if (!asked && (!loc || loc.region !== "TN" || !isFinite(loc.lat) || !isFinite(loc.lng))) return;
+      if (!asked && (!loc || loc.region !== "TN" || !Number.isFinite(loc.lat) || !Number.isFinite(loc.lng))) return;
       return fetch("nearby.json").then(function (r) { return r.json(); }).then(function (data) {
         var names = Object.keys(data.cities);
         var wanted = String(asked || loc.city || "").toLowerCase();

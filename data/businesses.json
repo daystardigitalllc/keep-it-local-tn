@@ -7555,6 +7555,20 @@
       "claimed": true,
       "source": "Owner submitted via keepitlocaltn.com form",
       "logo": "assets/logos/load-n-go-junk-removal-hauling.jpg"
+    },
+    {
+      "name": "Music City Toys & Collectibles",
+      "category": "Collectibles",
+      "city": "Watertown",
+      "county": "Wilson",
+      "address": "101 W. Main Street, Watertown, TN 37184",
+      "phone": "(931) 260-6578",
+      "website": "https://musiccitytoys.biz/",
+      "hours": "Mon-Tue closed, Wed-Fri 11am-7pm, Sat 10am-6pm, Sun 12pm-6pm",
+      "description": "We sell memories. Stop by and rediscover your childhood.",
+      "claimed": true,
+      "source": "Owner submitted via keepitlocaltn.com form",
+      "logo": "assets/logos/music-city-toys-collectibles.jpg"
     }
   ]
 }

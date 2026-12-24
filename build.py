@@ -7,6 +7,7 @@ No em dashes are used in any site copy, per the project style rule.
 """
 import html
 import json
+from urllib.parse import quote_plus
 import os
 import re
 import shutil
@@ -242,8 +243,10 @@ def rel_prefix(depth):
     return "../" * depth
 
 
-def header(prefix, title, description="", *, path="/"):
+def header(prefix, title, description="", *, path="/", image=None):
     desc = esc(description or TAGLINE)
+    img = f"https://{DOMAIN}/{image or 'assets/og-image-v2.png'}"
+    kind, wide, high = ("image/jpeg", 1080, 1080) if image else ("image/png", 1200, 630)
     return f"""<!DOCTYPE html>
 <html lang="en">
 <head>
@@ -256,14 +259,14 @@ def header(prefix, title, description="", *, path="/"):
 <meta property="og:title" content="{esc(title)}">
 <meta property="og:description" content="{desc}">
 <meta property="og:url" content="https://{DOMAIN}{esc(path)}">
-<meta property="og:image" content="https://keepitlocaltn.com/assets/og-image-v2.png">
-<meta property="og:image:type" content="image/png">
-<meta property="og:image:width" content="1200">
-<meta property="og:image:height" content="630">
+<meta property="og:image" content="{img}">
+<meta property="og:image:type" content="{kind}">
+<meta property="og:image:width" content="{wide}">
+<meta property="og:image:height" content="{high}">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="{esc(title)}">
 <meta name="twitter:description" content="{desc}">
-<meta name="twitter:image" content="https://keepitlocaltn.com/assets/og-image-v2.png">
+<meta name="twitter:image" content="{img}">
 <link rel="icon" type="image/png" sizes="512x512" href="{prefix}assets/kilt-icon-512.png">
 <link rel="icon" type="image/png" sizes="32x32" href="{prefix}assets/favicon-32.png">
 <link rel="apple-touch-icon" sizes="180x180" href="{prefix}assets/apple-touch-icon.png">
@@ -291,6 +294,7 @@ def header(prefix, title, description="", *, path="/"):
           <div class="nav-panel">
             <a href="{prefix}add-your-business/">Add your business</a>
             <a href="{prefix}claim/">Claim your listing</a>
+            <a href="{prefix}get-spotlighted/">Get spotlighted</a>
           </div>
         </details>
       </div>
@@ -342,6 +346,7 @@ def footer(prefix):
         <ul>
           <li><a href="{prefix}claim/">Claim your listing</a></li>
           <li><a href="{prefix}add-your-business/">Add your business</a></li>
+          <li><a href="{prefix}get-spotlighted/">Get spotlighted</a></li>
         </ul>
       </nav>
     </div>
@@ -351,7 +356,7 @@ def footer(prefix):
     </div>
   </div>
 </footer>
-<script src="{prefix}assets/app.js?v=directory-search-1"></script>
+<script src="{prefix}assets/app.js?v=spotlight-1"></script>
 </body>
 </html>
 """
@@ -981,7 +986,9 @@ def business_page(b):
       <p><a class="btn secondary" href="{prefix}claim/?business={esc(b['name'])}">Claim this listing</a></p>
     </div>"""
     return (
-        header(prefix, f"{b['name']} - {b['city']}, TN - {SITE_NAME}", b["description"])
+        header(prefix, f"{b['name']} - {b['city']}, TN - {SITE_NAME}", b["description"],
+               path=f"/business/{b['slug']}/",
+               image=f"assets/spotlight/{b['slug']}.jpg" if (ASSETS_DIR / "spotlight" / f"{b['slug']}.jpg").exists() else None)
         + f"""
 <main>
   <div class="wrap">
@@ -995,6 +1002,7 @@ def business_page(b):
 {chr(10).join(rows)}
     </div>
 {claim_cta}
+    <p><a class="btn secondary" href="{prefix}get-spotlighted/?business={quote_plus(b['name'])}">Own this business? Get spotlighted free</a></p>
   </div>
 </main>
 """
@@ -1124,6 +1132,64 @@ def add_page():
       <button class="btn" type="submit">Send</button>
       <p style="font-size:0.85em;opacity:0.85;margin-top:10px">By sending this form, you agree that Keep It Local TN and its owner, DayStar Digital, may email or call you about your listing and about services that may help your business. You can opt out at any time.</p>
     </form>
+  </div>
+</main>
+"""
+        + footer(prefix)
+    )
+
+
+def spotlight_page():
+    prefix = rel_prefix(1)
+    return (
+        header(prefix, f"Get Spotlighted - {SITE_NAME}",
+               "Ask for a free Local TN Business Spotlight on our Facebook page.", path="/get-spotlighted/")
+        + f"""
+<main>
+  <div class="wrap">
+    <p class="crumb"><a href="{prefix}">Home</a> / Get Spotlighted</p>
+    <div class="page-head">
+      <h1>Get your business spotlighted</h1>
+      <p>We feature locally owned Tennessee businesses on our Facebook page, free. Tell us about yours and we will put the post together.</p>
+    </div>
+    <form class="claim" id="spotlight-form">
+      <div aria-hidden="true" style="position:absolute;left:-9999px"><input type="text" name="website" tabindex="-1" autocomplete="off"></div>
+      <label for="spot-business">Business name</label>
+      <input id="spot-business" name="business_name" type="text" required>
+      <label for="spot-owner">Your name</label>
+      <input id="spot-owner" name="owner_name" type="text" required>
+      <label for="spot-email">Your email</label>
+      <input id="spot-email" name="email" type="email" required>
+      <label for="spot-phone">Business phone</label>
+      <input id="spot-phone" name="phone" type="tel" required>
+      <label for="spot-city">City</label>
+      <input id="spot-city" name="city" type="text" required>
+      <label for="spot-facebook">Your Facebook page, so we can tag you</label>
+      <input id="spot-facebook" name="facebook" type="text" placeholder="facebook.com/yourbusiness">
+      <label for="spot-about">What should we highlight?</label>
+      <textarea id="spot-about" name="highlight" placeholder="What you do, the areas you serve, anything you are proud of."></textarea>
+      <button class="btn" type="submit">Send</button>
+      <p style="font-size:0.85em;opacity:0.85;margin-top:10px">By sending this form, you agree that Keep It Local TN and its owner, DayStar Digital, may email or call you about your listing and about services that may help your business. You can opt out at any time.</p>
+    </form>
+  </div>
+</main>
+"""
+        + footer(prefix)
+    )
+
+
+def spotlight_thanks_page():
+    prefix = rel_prefix(2)
+    return (
+        header(prefix, f"Request Received - {SITE_NAME}")
+        + f"""
+<main>
+  <div class="wrap">
+    <div class="page-head">
+      <h1>Thanks, we have your request.</h1>
+      <p>We will be in touch and get your spotlight together.</p>
+    </div>
+    <p><a class="btn secondary" href="{prefix}">Back to the directory</a></p>
   </div>
 </main>
 """
@@ -1311,6 +1377,9 @@ def main():
     write_page(DIST / "add-your-business" / "index.html", add_page())
     write_page(DIST / "add-your-business" / "thanks" / "index.html", add_thanks_page())
 
+    write_page(DIST / "get-spotlighted" / "index.html", spotlight_page())
+    write_page(DIST / "get-spotlighted" / "thanks" / "index.html", spotlight_thanks_page())
+
     # Unknown URLs get a real 404.
     write_page(DIST / "404.html", not_found_page())
 
@@ -1357,7 +1426,7 @@ def main():
         f"User-agent: *\nAllow: /\nSitemap: https://{DOMAIN}/sitemap.xml\n",
         encoding="utf-8",
     )
-    urls = ["/", "/find-a-business/", "/categories/", "/towns/", "/claim/", "/add-your-business/"]
+    urls = ["/", "/find-a-business/", "/categories/", "/towns/", "/claim/", "/add-your-business/", "/get-spotlighted/"]
     urls += [f"/category/{slugify(c)}/" for c in cats]
     urls += [f"/city/{slugify(c)}/" for c in cities]
     urls += [f"/county/{slugify(c)}/" for c in LIVE_COUNTIES]

@@ -246,4 +246,24 @@
       });
     });
   }
+
+  var spotForm = document.getElementById("spotlight-form");
+  if (spotForm) {
+    var spotBiz = new URLSearchParams(window.location.search).get("business");
+    if (spotBiz) document.getElementById("spot-business").value = spotBiz;
+    spotForm.addEventListener("submit", function (e) {
+      e.preventDefault();
+      sendForm({
+        form: "Get spotlighted",
+        request: "KILT spotlight request: " + val("spot-business"),
+        business_name: val("spot-business"),
+        name: val("spot-owner"),
+        email: val("spot-email"),
+        phone: val("spot-phone"),
+        city: val("spot-city"),
+        facebook: val("spot-facebook"),
+        message: val("spot-about")
+      }, "thanks/", spotForm);
+    });
+  }
 })();

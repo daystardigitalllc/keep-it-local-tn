@@ -7637,6 +7637,20 @@
       "claimed": true,
       "logo": "assets/logos/the-garden-skin-sanctuary.png",
       "source": "Owner submitted via keepitlocaltn.com form"
+    },
+    {
+      "name": "Notaries by Deb, LLC",
+      "category": "Notary Services",
+      "city": "Portland",
+      "county": "Sumner",
+      "address": "",
+      "phone": "(615) 285-9302",
+      "website": "https://www.notariesbydeb.com/",
+      "hours": "By appointment",
+      "description": "Notarizes documents, wedding officiant services, fingerprinting on FD-258 cards, loan signings, and Remote Online Notary.",
+      "claimed": true,
+      "source": "Owner submitted via keepitlocaltn.com form",
+      "logo": "assets/logos/notaries-by-deb-llc.png"
     }
   ]
 }

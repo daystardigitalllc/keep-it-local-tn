@@ -270,17 +270,16 @@ def header(prefix, title, description="", *, path="/", image=None):
 <link rel="icon" type="image/png" sizes="512x512" href="{prefix}assets/kilt-icon-512.png">
 <link rel="icon" type="image/png" sizes="32x32" href="{prefix}assets/favicon-32.png">
 <link rel="apple-touch-icon" sizes="180x180" href="{prefix}assets/apple-touch-icon.png">
-<link rel="stylesheet" href="{prefix}assets/style.css?v=directory-search-1">
+<link rel="stylesheet" href="{prefix}assets/style.css?v=nav-cta-1">
 </head>
 <body>
 <header class="site-header">
   <div class="wrap">
     <a class="brand" href="{prefix}"><img class="brand-logo-img" src="{prefix}assets/logo.png" alt="{esc(SITE_NAME)}"></a>
-    <span class="nav-count">{BUSINESS_COUNT:,} businesses listed</span>
     <nav class="main-nav" aria-label="Main navigation">
-      <a class="nav-find" href="{prefix}find-a-business/"{(' aria-current="page"' if path == "/find-a-business/" else "")}>Find a Business</a>
       <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav-links" hidden>Menu</button>
       <div class="nav-links" id="nav-links">
+        <a href="{prefix}find-a-business/"{(' aria-current="page"' if path == "/find-a-business/" else "")}>Find a Business</a>
         <a href="{prefix}categories/">Browse by Category</a>
         <details class="nav-menu">
           <summary>Browse by Location</summary>
@@ -294,10 +293,10 @@ def header(prefix, title, description="", *, path="/", image=None):
           <div class="nav-panel">
             <a href="{prefix}add-your-business/">Add your business</a>
             <a href="{prefix}claim/">Claim your listing</a>
-            <a href="{prefix}get-spotlighted/">Get spotlighted</a>
           </div>
         </details>
       </div>
+      <a class="nav-cta" href="{prefix}get-spotlighted/"{(' aria-current="page"' if path == "/get-spotlighted/" else "")}>Get Featured Free</a>
     </nav>
   </div>
 </header>
@@ -662,7 +661,7 @@ def home_page(businesses):
   <div class="wrap hero-inner">
     <img class="hero-logo" src="assets/kilt-badge.png" alt="Keep It Local TN">
     <h1>Find your next favorite local business.</h1>
-    <p>Every listing is a real, locally owned Tennessee business, not a national chain. Owners can claim their listing for free.</p>
+    <p>Tennessee’s directory of locally owned businesses, not national chains. Owners can <a href="{prefix}claim/">claim their listing for free</a>.</p>
     <form class="search-card" action="find-a-business/" method="get" role="search">
       <div class="field field-service">
         <span class="field-icon">{search_icon}</span>
@@ -683,7 +682,7 @@ def home_page(businesses):
 </section>
 <section class="trust-strip">
   <div class="wrap trust-inner">
-    <span class="trust-item">{home_icon} 100% locally owned businesses</span>
+    <span class="trust-item">{home_icon} {BUSINESS_COUNT:,} businesses listed</span>
     <span class="trust-item">{users_icon} Rooted in Tennessee communities</span>
     <span class="trust-item">{tag_icon} Free listings for business owners</span>
   </div>

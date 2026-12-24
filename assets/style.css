@@ -49,24 +49,20 @@ a { color: var(--navy); }
 .brand { display: inline-flex; align-items: center; text-decoration: none; }
 .brand-logo-img { height: 50px; width: auto; display: block; }
 @media (max-width: 480px) { .brand-logo-img { height: 44px; } }
-.nav-count {
-  color: #e3eaf4; font-size: .83rem; font-weight: 600;
-  font-variant-numeric: tabular-nums; white-space: nowrap;
-}
 .main-nav { margin-left: auto; display: flex; align-items: center; gap: 8px 14px; }
 .nav-links { display: flex; align-items: center; gap: 8px 18px; }
 .main-nav a, .nav-menu summary, .nav-toggle {
   color: #e3eaf4; text-decoration: none; font-size: .94rem; font-weight: 650;
 }
 .main-nav a:hover, .nav-menu summary:hover { color: #fff; text-decoration: underline; }
-.nav-find, .nav-toggle, .nav-menu summary, .nav-links > a {
+.nav-cta, .nav-toggle, .nav-menu summary, .nav-links > a {
   display: inline-flex; align-items: center; min-height: 44px;
 }
-.main-nav .nav-find {
+.main-nav .nav-cta {
   background: var(--red); color: #fff; border-radius: 999px; padding: 0 14px;
   white-space: nowrap; font-weight: 750;
 }
-.main-nav .nav-find:hover { background: var(--red-dark); }
+.main-nav .nav-cta:hover { background: var(--red-dark); }
 .nav-toggle { border: 1px solid #7890ab; border-radius: 9px; background: transparent; font-family: inherit; padding: 0 11px; cursor: pointer; }
 .nav-toggle[hidden] { display: none; }
 .nav-menu { position: relative; }
@@ -88,11 +84,12 @@ a { color: var(--navy); }
 }
 .main-nav .nav-panel a:hover { color: var(--navy); background: var(--bg-alt); }
 
-@media (max-width: 940px) {
+@media (max-width: 1080px) {
   .site-header .wrap { column-gap: 12px; }
   .main-nav { gap: 8px; }
   .main-nav .nav-toggle:not([hidden]) { display: inline-flex; }
   .nav-links { flex-wrap: wrap; }
+  .main-nav .nav-cta { order: -1; }
   .nav-enhanced .nav-links {
     display: grid; gap: 0; position: absolute; top: 100%; right: 20px;
     width: min(330px, calc(100vw - 40px)); max-height: min(70vh, 550px); overflow: auto;
@@ -102,14 +99,13 @@ a { color: var(--navy); }
   .nav-enhanced .nav-toggle[aria-expanded="false"] + .nav-links { display: none; }
   .nav-panel { position: static; box-shadow: none; }
 }
-@media (min-width: 941px) {
+@media (min-width: 1081px) {
   .main-nav .nav-toggle { display: none; }
 }
 @media (max-width: 620px) {
   .site-header .wrap { padding: 7px 12px; column-gap: 8px; }
   .brand-logo-img { height: 38px; }
-  .nav-count { order: 2; width: 100%; font-size: .78rem; line-height: 1.2; }
-  .main-nav .nav-find, .nav-toggle { padding-inline: 10px; font-size: .85rem; }
+  .main-nav .nav-cta, .nav-toggle { padding-inline: 10px; font-size: .85rem; }
   .nav-links { right: 12px; }
 }
 
@@ -571,3 +567,5 @@ form.claim button { margin-top: 22px; }
 .pin-link:hover .pin-num, .pin-link:focus .pin-num { fill: #ffffff; }
 .pin-link:hover .pin-name, .pin-link:focus .pin-name { fill: #ffffff; }
 .pin-link:hover .pin-count, .pin-link:focus .pin-count { fill: #ffffff; }
+
+.hero p a { color: inherit; text-decoration: underline; }

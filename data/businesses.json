@@ -7583,6 +7583,34 @@
       "claimed": true,
       "source": "Owner submitted via keepitlocaltn.com form",
       "logo": "assets/logos/threadz-embroidery.png"
+    },
+    {
+      "name": "McNabb Improvements & Design",
+      "category": "Kitchen & Bath Remodeling",
+      "city": "Joelton",
+      "county": "Davidson",
+      "address": "",
+      "phone": "(629) 249-9870",
+      "website": "https://mcnabbimprovementsdesign.com/",
+      "hours": "Mon-Sat 7am-6pm",
+      "description": "Contractor and handyman services for Joelton and Greater Nashville: kitchen, bathroom and basement remodeling, interior painting, drywall and tile.",
+      "claimed": true,
+      "source": "Added 2026-12-23 at Austin's direction (Daystar client); info from the client site build",
+      "logo": "assets/logos/mcnabb-improvements-design.webp"
+    },
+    {
+      "name": "Blushed Crumbs Bakehouse",
+      "category": "Bakery",
+      "city": "Murfreesboro",
+      "county": "Rutherford",
+      "address": "",
+      "phone": "(931) 639-3500",
+      "website": "https://blushedcrumbsbakehouse.com/",
+      "hours": "",
+      "description": "Custom artisanal cakes, gourmet treats and desserts in Murfreesboro.",
+      "claimed": true,
+      "source": "Added 2026-12-23 at Austin's direction (Daystar client); info and logo from blushedcrumbsbakehouse.com",
+      "logo": "assets/logos/blushed-crumbs-bakehouse.png"
     }
   ]
 }

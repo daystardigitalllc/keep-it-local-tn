@@ -6565,10 +6565,10 @@
       "address": "116 Public Square East, Waynesboro, TN 38485",
       "phone": "(931) 332-0756",
       "website": "",
-      "hours": "",
-      "description": "This locally owned cafe on the Waynesboro square serves coffee, breakfast, lunch and sweets.",
-      "claimed": false,
-      "source": "Wayne County News and Restaurantji (https://www.restaurantji.com/tn/waynesboro/small-town-sweets-restaurant-and-coffee-shop-/)"
+      "hours": "Mon-Fri 6:30am-7pm, Sat 7am-2pm",
+      "description": "Fresh cooked food, delicious desserts and fresh roasted coffee on the Waynesboro square.",
+      "claimed": true,
+      "source": "Owner submitted via keepitlocaltn.com form"
     },
     {
       "name": "Rustic Roots Boutique",

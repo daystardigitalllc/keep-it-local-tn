@@ -7693,6 +7693,19 @@
       "claimed": true,
       "logo": "assets/logos/phil-s-moving-service.jpg",
       "source": "Owner submitted via keepitlocaltn.com form; published Owner Verified on Austin vouch Dec 24, 2026"
+    },
+    {
+      "name": "Precision Locksmith Service",
+      "category": "Locksmith",
+      "city": "Mt. Juliet",
+      "county": "Wilson",
+      "address": "",
+      "phone": "(615) 268-4774",
+      "website": "https://www.precisionlocksmith.biz/",
+      "hours": "Mon-Fri 8am-5pm",
+      "description": "Car and motorcycle keys copied or made on site for lost keys. Home or business rekeying, new lock installs, keypad and electronic deadbolts, and safe servicing.",
+      "claimed": true,
+      "source": "Owner submitted via keepitlocaltn.com form"
     }
   ]
 }

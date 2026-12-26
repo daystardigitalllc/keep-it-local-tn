@@ -7817,6 +7817,20 @@
       "claimed": true,
       "logo": "assets/logos/busy-moms-cleaning-co.jpg",
       "source": "Owner submitted via keepitlocaltn.com form"
+    },
+    {
+      "name": "Sproutin' In The South",
+      "category": "Health Food Store",
+      "city": "Murfreesboro",
+      "county": "Rutherford",
+      "address": "",
+      "phone": "(615) 200-7801",
+      "website": "https://www.sproutininthesouth.com/",
+      "hours": "",
+      "description": "Local producer of fresh microgreens, microgreens powders, herb salts and organic produce.",
+      "claimed": true,
+      "logo": "assets/logos/sproutin-in-the-south.png",
+      "source": "Owner submitted via keepitlocaltn.com form"
     }
   ]
 }

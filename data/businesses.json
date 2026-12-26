@@ -7721,6 +7721,19 @@
       "claimed": true,
       "logo": "assets/logos/lyons-pump-llc.png",
       "source": "Owner submitted via keepitlocaltn.com form"
+    },
+    {
+      "name": "Chef and Seed",
+      "category": "Farm",
+      "city": "Mt. Juliet",
+      "county": "Wilson",
+      "address": "504 Camden Ct, Mt. Juliet, TN",
+      "phone": "(502) 645-3994",
+      "website": "https://chefandseed.com/",
+      "description": "We grow microgreens such as spicy salad mix, super foods mix, arugula, and broccoli.",
+      "claimed": true,
+      "logo": "assets/logos/chef-and-seed.png",
+      "source": "Owner submitted via keepitlocaltn.com form"
     }
   ]
 }

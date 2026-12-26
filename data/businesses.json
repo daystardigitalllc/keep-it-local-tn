@@ -1433,7 +1433,7 @@
       "logo": "assets/logos/tennessee-cheesecake.png"
     },
     {
-      "name": "Durći Chocolate",
+      "name": "Dur\u0107i Chocolate",
       "category": "Chocolate Shop",
       "city": "Lebanon",
       "county": "Wilson",
@@ -1441,7 +1441,7 @@
       "phone": "",
       "website": "https://durcichocolate.com/",
       "hours": "",
-      "description": "Durći Chocolate is a chocolate shop in Lebanon, Tennessee.",
+      "description": "Dur\u0107i Chocolate is a chocolate shop in Lebanon, Tennessee.",
       "claimed": false,
       "source": "Places listing"
     },
@@ -5093,7 +5093,7 @@
       "phone": "(931) 456-0066",
       "website": "https://www.thepourhousebistro.com/",
       "hours": "Tue-Sat 11 am-9 pm",
-      "description": "This independent bistro serves lunch, bar bites and dinner behind Crossville’s historic train depot.",
+      "description": "This independent bistro serves lunch, bar bites and dinner behind Crossville\u2019s historic train depot.",
       "claimed": false,
       "source": "Business website and local listings (https://www.thepourhousebistro.com/)"
     },
@@ -5150,7 +5150,7 @@
       "hours": "",
       "description": "This independent Spencer diner serves breakfast and Southern country cooking.",
       "claimed": false,
-      "source": "City of Spencer, Van Buren–Spencer Chamber and Dunlap Directory (https://www.cityofspencertn.com/business/)",
+      "source": "City of Spencer, Van Buren\u2013Spencer Chamber and Dunlap Directory (https://www.cityofspencertn.com/business/)",
       "logo": "assets/logos/mel-s-old-times-cafe.webp"
     },
     {
@@ -5255,7 +5255,7 @@
       "phone": "(865) 248-8430",
       "website": "https://www.maplecreekbistrotn.com/",
       "hours": "Tue-Sat 4-10 pm",
-      "description": "This locally owned dinner bistro serves seasonal desserts, weekly specials and cocktails in Kingston’s Ladd Landing area.",
+      "description": "This locally owned dinner bistro serves seasonal desserts, weekly specials and cocktails in Kingston\u2019s Ladd Landing area.",
       "claimed": false,
       "source": "Business website and Roane Chamber of Commerce (https://www.maplecreekbistrotn.com/)"
     },
@@ -5512,7 +5512,7 @@
       "phone": "(615) 688-2739",
       "website": "https://www.shebrewscoffeetn.com/",
       "hours": "Mon-Fri 6:30 am-6 pm, Sat 7:30 am-3 pm",
-      "description": "This family-owned cafe on Lafayette’s public square serves locally roasted coffee and sells goods made by area artisans.",
+      "description": "This family-owned cafe on Lafayette\u2019s public square serves locally roasted coffee and sells goods made by area artisans.",
       "claimed": false,
       "source": "Business website and public business page (https://www.shebrewscoffeetn.com/)",
       "logo": "assets/logos/shebrews-coffee.png"
@@ -5635,7 +5635,7 @@
       "phone": "(615) 374-3506",
       "website": "https://www.mtfarmerscoop.com/locations",
       "hours": "Mon-Fri 7 am-5 pm, Sat 7 am-noon",
-      "description": "This farmer-owned cooperative’s Hartsville store sells feed, livestock supplies, equipment and home and garden goods.",
+      "description": "This farmer-owned cooperative\u2019s Hartsville store sells feed, livestock supplies, equipment and home and garden goods.",
       "claimed": false,
       "source": "Business website and GreenPoint Ag location directory (https://www.mtfarmerscoop.com/locations)",
       "logo": "assets/logos/macon-trousdale-farmers-co-op.png"
@@ -5990,7 +5990,7 @@
       "phone": "(731) 281-8000",
       "website": "https://www.blakesatsouthernmilling.com/",
       "hours": "Wed-Thu 11 am-3 pm and 4-8:30 pm, Fri 11 am-3 pm and 4-9:30 pm, Sat 10 am-3 pm and 4-9:30 pm",
-      "description": "This independently owned restaurant serves Texas-style barbecue and Southern sides in Martin’s restored milling building.",
+      "description": "This independently owned restaurant serves Texas-style barbecue and Southern sides in Martin\u2019s restored milling building.",
       "claimed": false,
       "source": "Business website, City of Martin and WBBJ (https://www.blakesatsouthernmilling.com/location/blakes-at-southern-milling/)",
       "logo": "assets/logos/blake-s-at-southern-milling.png"
@@ -7488,7 +7488,7 @@
       "logo": "assets/logos/hair-du-jour-boutique.jpg"
     },
     {
-      "name": "Lil Sista’s Soul Food",
+      "name": "Lil Sista\u2019s Soul Food",
       "category": "Food Truck",
       "city": "Lebanon",
       "county": "Wilson",
@@ -7682,7 +7682,7 @@
       "source": "Owner spotlight request via keepitlocaltn.com form Dec 24, 2026; email matches public site email"
     },
     {
-      "name": "Phil’s Moving Service",
+      "name": "Phil\u2019s Moving Service",
       "category": "Mover",
       "city": "Pleasant Shade",
       "county": "Smith",
@@ -7761,6 +7761,34 @@
       "claimed": true,
       "source": "Owner submitted via keepitlocaltn.com form",
       "logo": "assets/logos/billy-goat-coffee-cafe.jpg"
+    },
+    {
+      "name": "InsideOut Hand Car Wash and Detail",
+      "category": "Car Wash and Detail",
+      "city": "Mt. Juliet",
+      "county": "Wilson",
+      "address": "1002 Charlie Daniels Pkwy, Mt. Juliet, TN",
+      "phone": "(629) 210-4708",
+      "website": "https://insideoutdetailingcrew.com/",
+      "hours": "Monday-Thursday 9 AM to 5 PM, Friday 8 AM to 5 PM, Saturday 8 AM to 3 PM",
+      "description": "InsideOut Hand Car Wash and Detail is a locally owned hand car wash and detailing center in Mt. Juliet.",
+      "claimed": true,
+      "logo": "assets/logos/insideout-hand-car-wash-and-detail.jpg",
+      "source": "Owner submitted via keepitlocaltn.com form; published on Austin's vouch Dec 25, 2026"
+    },
+    {
+      "name": "CourtStock Pickleball",
+      "category": "Pickleball",
+      "city": "Mt. Juliet",
+      "county": "Wilson",
+      "address": "3702 Biltmore Court, Mt. Juliet, TN",
+      "phone": "(603) 809-2249",
+      "website": "https://courtstockpickleball.com/",
+      "hours": "",
+      "description": "CourtStock Pickleball sells premium pickleball gear, paddles, and performance eyewear with local service in Mt. Juliet.",
+      "claimed": true,
+      "logo": "assets/logos/courtstock-pickleball.png",
+      "source": "Owner submitted via keepitlocaltn.com form; published on Austin's vouch Dec 25, 2026"
     }
   ]
 }

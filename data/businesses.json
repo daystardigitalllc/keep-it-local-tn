@@ -7957,6 +7957,20 @@
       "claimed": true,
       "logo": "assets/logos/the-spine-bookshop.jpg",
       "source": "Owner submitted via keepitlocaltn.com form"
+    },
+    {
+      "name": "Miami James Designs",
+      "category": "Custom Apparel",
+      "city": "Smyrna",
+      "county": "Rutherford",
+      "address": "4011 Fairway Circle, Smyrna, TN",
+      "phone": "(615) 423-5522",
+      "website": "https://www.miamijamesdesigns.com/",
+      "hours": "Mon-Fri 9am-5pm",
+      "description": "Custom apparel and accessories for schools, businesses, churches, groups, clubs, and fundraisers.",
+      "claimed": true,
+      "logo": "assets/logos/miami-james-designs.png",
+      "source": "Owner submitted via keepitlocaltn.com form"
     }
   ]
 }

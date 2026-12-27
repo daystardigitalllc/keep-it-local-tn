@@ -7971,6 +7971,20 @@
       "claimed": true,
       "logo": "assets/logos/miami-james-designs.png",
       "source": "Owner submitted via keepitlocaltn.com form"
+    },
+    {
+      "name": "A Lock and Key Center",
+      "category": "Locksmith",
+      "city": "Smyrna",
+      "county": "Rutherford",
+      "address": "21B South Lowry Street, Smyrna, TN 37167",
+      "phone": "(615) 473-6446",
+      "website": "https://lockandkeycenter.com/",
+      "hours": "24 hours",
+      "description": "Locksmith services from rekeying and making an extra set of keys to getting you into your locked car.",
+      "claimed": true,
+      "logo": "assets/logos/a-lock-and-key-center.png",
+      "source": "Owner submitted via keepitlocaltn.com form"
     }
   ]
 }

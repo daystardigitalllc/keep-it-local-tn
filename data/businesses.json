@@ -8093,6 +8093,20 @@
       "claimed": true,
       "logo": "assets/logos/priority-physical-therapy.jpg",
       "source": "Owner submitted via keepitlocaltn.com form"
+    },
+    {
+      "name": "Reading Rock Books",
+      "category": "Bookstore",
+      "city": "Dickson",
+      "county": "Dickson",
+      "address": "122 N Main St, Dickson, TN 37055",
+      "phone": "(615) 326-0401",
+      "website": "https://thereadingrock.com/",
+      "hours": "",
+      "description": "Reading Rock Books is a locally owned, independent bookstore in Historic Downtown Dickson, where neighbors of all ages find good books, meet authors, and gather as a community.",
+      "claimed": true,
+      "logo": "assets/logos/reading-rock-books.png",
+      "source": "Owner submitted via keepitlocaltn.com form"
     }
   ]
 }

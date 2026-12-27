@@ -7943,6 +7943,20 @@
       "claimed": true,
       "logo": "assets/logos/jay-s-pro-services.jpg",
       "source": "Owner submitted via keepitlocaltn.com form"
+    },
+    {
+      "name": "The Spine Bookshop",
+      "category": "Bookstore",
+      "city": "Smyrna",
+      "county": "Rutherford",
+      "address": "244 S Lowry St, Smyrna, TN 37167",
+      "phone": "(615) 768-9833",
+      "website": "https://thespinebookshop.com/",
+      "hours": "Tue-Sat 1pm-8pm",
+      "description": "Independent bookshop in Smyrna selling new, used, and hard-to-find books, with a focus on local and independent authors.",
+      "claimed": true,
+      "logo": "assets/logos/the-spine-bookshop.jpg",
+      "source": "Owner submitted via keepitlocaltn.com form"
     }
   ]
 }

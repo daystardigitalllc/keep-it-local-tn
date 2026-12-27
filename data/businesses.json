@@ -7845,6 +7845,20 @@
       "claimed": true,
       "source": "Owner submitted via keepitlocaltn.com form",
       "logo": "assets/logos/rooted-tree-care.png"
+    },
+    {
+      "name": "Mending Heart Therapy, LLC",
+      "category": "Mental Health",
+      "city": "Smyrna",
+      "county": "Rutherford",
+      "address": "617 Potomac Pl Ste 403, Smyrna, TN 37167",
+      "phone": "(615) 807-0670",
+      "website": "https://www.mendinghearttherapy.com/",
+      "hours": "Mon 8am-2pm, Tue/Thu/Fri 8-11:30am, Sat 7:30am-12pm",
+      "description": "Mental health services for ages 2+.",
+      "claimed": true,
+      "logo": "assets/logos/mending-heart-therapy-llc.jpg",
+      "source": "Owner submitted via keepitlocaltn.com form"
     }
   ]
 }

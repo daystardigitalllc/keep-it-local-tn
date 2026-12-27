@@ -7985,6 +7985,20 @@
       "claimed": true,
       "logo": "assets/logos/a-lock-and-key-center.png",
       "source": "Owner submitted via keepitlocaltn.com form"
+    },
+    {
+      "name": "Magical Vacation Planner by Josie Davis",
+      "category": "Travel Agency",
+      "city": "Smyrna",
+      "county": "Rutherford",
+      "address": "",
+      "phone": "(615) 848-8009",
+      "website": "https://www.magicalvacationplanner.com/staff/josie-davis/",
+      "hours": "",
+      "description": "Free travel agent service helping with travel plans from theme parks to international travel and everything in between.",
+      "claimed": true,
+      "logo": "assets/logos/magical-vacation-planner-by-josie-davis.png",
+      "source": "Owner submitted via keepitlocaltn.com form"
     }
   ]
 }

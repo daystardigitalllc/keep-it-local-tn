@@ -7929,6 +7929,20 @@
       "claimed": true,
       "logo": "assets/logos/entique-travel.png",
       "source": "Owner submitted via keepitlocaltn.com form"
+    },
+    {
+      "name": "Jay's Pro Services",
+      "category": "HVAC",
+      "city": "Smyrna",
+      "county": "Rutherford",
+      "address": "103 College St, Smyrna, TN 37167",
+      "phone": "(615) 625-8545",
+      "website": "https://www.jaysproservices.com/",
+      "hours": "24/7",
+      "description": "Licensed and local HVAC company for all heating and cooling needs, residential and commercial.",
+      "claimed": true,
+      "logo": "assets/logos/jay-s-pro-services.jpg",
+      "source": "Owner submitted via keepitlocaltn.com form"
     }
   ]
 }

@@ -8079,6 +8079,20 @@
       "claimed": true,
       "logo": "assets/logos/jumping-joy-inflatables.jpg",
       "source": "Owner submitted via keepitlocaltn.com form"
+    },
+    {
+      "name": "Priority Physical Therapy",
+      "category": "Physical Therapy",
+      "city": "Mt. Juliet",
+      "county": "Wilson",
+      "address": "205 N Mount Juliet Rd, Mt. Juliet, TN 37122",
+      "phone": "(615) 696-9818",
+      "website": "https://www.iamprioritypt.com",
+      "hours": "Mon-Wed & Fri 7:30am-4:30pm, Thu 7:30am-5:30pm, Sat-Sun closed",
+      "description": "We are a small, female owned practice specializing in women's health and pelvic health among all the other orthopedic issues (foot, knee, hip, back, shoulder, neck or headaches/jaw pain). We take time with our patients and create long-term results based on their needs rather than what is dictated by insurance. Big emphasis on manual therapy, dry needling and personalized care, we treat the person and collaborate with other providers to give the best care.",
+      "claimed": true,
+      "logo": "assets/logos/priority-physical-therapy.jpg",
+      "source": "Owner submitted via keepitlocaltn.com form"
     }
   ]
 }

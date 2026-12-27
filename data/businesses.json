@@ -4043,8 +4043,8 @@
       "phone": "(615) 900-3264",
       "website": "https://www.thegrumpybookpeddler.com/",
       "hours": "Tue-Fri 10 am-6 pm, Sat 10 am-4 pm",
-      "description": "This family-owned bookstore sells used books and buys books for cash or store credit.",
-      "claimed": false,
+      "description": "Family owned used bookstore with over 50k titles to browse!",
+      "claimed": true,
       "source": "Business website and Murfreesboro Pulse (https://www.thegrumpybookpeddler.com/location)",
       "logo": "assets/logos/the-grumpy-bookpeddler.png"
     },
@@ -8065,6 +8065,20 @@
       "claimed": true,
       "logo": "assets/logos/revive-it-cpr.jpg",
       "source": "Owner submitted via keepitlocaltn.com form; published 2026-12-27 on Austin's vouch (Facebook profile https://www.facebook.com/profile.php?id=61573036162397)"
+    },
+    {
+      "name": "Jumping Joy Inflatables",
+      "category": "Party Rentals",
+      "city": "Mt. Juliet",
+      "county": "Wilson",
+      "address": "629 Foster Ln, Mt. Juliet, TN 37122",
+      "phone": "(615) 813-5582",
+      "website": "https://jumpingjoyinflatables.com",
+      "hours": "",
+      "description": "We offer bounce houses, waterslides and game inflatables.",
+      "claimed": true,
+      "logo": "assets/logos/jumping-joy-inflatables.jpg",
+      "source": "Owner submitted via keepitlocaltn.com form"
     }
   ]
 }

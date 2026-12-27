@@ -7859,6 +7859,20 @@
       "claimed": true,
       "logo": "assets/logos/mending-heart-therapy-llc.jpg",
       "source": "Owner submitted via keepitlocaltn.com form"
+    },
+    {
+      "name": "Full Spectrum Aesthetics & Wellness",
+      "category": "Spa",
+      "city": "Mt. Juliet",
+      "county": "Wilson",
+      "address": "258 W Division St. Ste 103, Mt. Juliet, TN 37122",
+      "phone": "(615) 351-7042",
+      "website": "https://www.fullspectrumtn.com/",
+      "hours": "Mon, Wed-Fri 10am-6:30pm",
+      "description": "Full Spectrum Aesthetics & Wellness is a nurse-owned med spa inside Boho Beauty Co. in Mount Juliet, offering Botox, filler, microneedling, laser hair removal, IPL, medical-grade skincare, and ear piercing. Known for honest recommendations, natural-looking results, and a calm experience for people who are nervous about treatments.",
+      "claimed": true,
+      "logo": "assets/logos/full-spectrum-aesthetics-wellness.png",
+      "source": "Owner submitted via keepitlocaltn.com form"
     }
   ]
 }

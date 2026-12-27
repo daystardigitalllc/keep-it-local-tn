@@ -7901,6 +7901,34 @@
       "claimed": true,
       "logo": "assets/logos/the-scout-guide-murfreesboro-rutherford-co.png",
       "source": "Owner submitted via keepitlocaltn.com form"
+    },
+    {
+      "name": "Therapy Suites Of Smyrna, LLC",
+      "category": "Mental Health",
+      "city": "Smyrna",
+      "county": "Rutherford",
+      "address": "98 Mayfield Drive Suite C, Smyrna, TN 37167",
+      "phone": "(615) 601-1087",
+      "website": "https://www.therapysuitesofsmyrna.com/",
+      "hours": "",
+      "description": "Therapy Suites of Smyrna, LLC offers comprehensive therapy services, including cognitive-behavioral therapy, EMDR, family and couples counseling, trauma-informed care, and mental health assessments, from a team of experienced therapists in Smyrna.",
+      "claimed": true,
+      "logo": "assets/logos/therapy-suites-of-smyrna-llc.png",
+      "source": "Owner submitted via keepitlocaltn.com form"
+    },
+    {
+      "name": "Entique Travel",
+      "category": "Travel Agency",
+      "city": "Murfreesboro",
+      "county": "Rutherford",
+      "address": "",
+      "phone": "(615) 358-8861",
+      "website": "https://linktr.ee/EntiqueTravel",
+      "hours": "",
+      "description": "Entique Travel is a travel advisor offering vacation planning for flights, domestic and international getaways, staycations, rental cars, hotels, cruises, excursions, transfers, group packages, and event tickets, with full itinerary preparation and follow-through.",
+      "claimed": true,
+      "logo": "assets/logos/entique-travel.png",
+      "source": "Owner submitted via keepitlocaltn.com form"
     }
   ]
 }

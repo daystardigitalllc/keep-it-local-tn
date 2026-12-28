@@ -8121,6 +8121,60 @@
       "claimed": true,
       "logo": "assets/logos/extraordinary-inflatables-llc.png",
       "source": "Owner submitted via keepitlocaltn.com form"
+    },
+    {
+      "name": "Nipper's Embroidery",
+      "category": "Embroidery",
+      "city": "Mt. Juliet",
+      "county": "Wilson",
+      "address": "2396 N Mt Juliet Rd, Mt Juliet, TN",
+      "phone": "(615) 773-7050",
+      "website": "http://www.nippersembroidery.com/",
+      "hours": "Mon-Fri 10am-4pm",
+      "description": "Custom embroidery and printing in Mt. Juliet, including customized logos and apparel.",
+      "claimed": true,
+      "source": "Owner submitted via keepitlocaltn.com form; published 2026-12-28 on recorded vouch"
+    },
+    {
+      "name": "Smyrna Everything Sports Cards & Collectibles",
+      "category": "Collectibles",
+      "city": "Smyrna",
+      "county": "Rutherford",
+      "address": "264 S Lowry St, Smyrna, TN",
+      "phone": "(615) 267-0452",
+      "website": "http://www.smyrnasportscards.com/",
+      "hours": "Mon-Fri 10am-6pm, Sat 12pm-4pm",
+      "description": "Sports cards and collectibles store in Smyrna, including baseball cards, Pokemon, basketball cards, and Topps and Panini products.",
+      "claimed": true,
+      "source": "Owner submitted via keepitlocaltn.com form; published 2026-12-28 on recorded vouch, public phone used"
+    },
+    {
+      "name": "Epic Salon and Spa",
+      "category": "Hair Salon",
+      "city": "Smyrna",
+      "county": "Rutherford",
+      "address": "411 Hazelwood Dr, Smyrna, TN 37167",
+      "phone": "(615) 462-7073",
+      "website": "",
+      "hours": "Mon-Thu 10am-7pm, Fri 10am-5pm, Sat 9am-5pm",
+      "description": "Beauty, hair, nail, and spa salon in Smyrna offering hair extensions, highlights, lowlights, root melt, and grey blending.",
+      "claimed": true,
+      "logo": "assets/logos/epic-salon-and-spa.png",
+      "source": "Owner submitted via keepitlocaltn.com form; owner confirmed by email reply 2026-12-27, public phone used, published 2026-12-28"
+    },
+    {
+      "name": "M&E Painting",
+      "category": "Painting",
+      "city": "Smyrna",
+      "county": "Rutherford",
+      "address": "",
+      "phone": "(323) 944-5569",
+      "website": "https://monarqueescobarpainting.com/",
+      "hours": "8am-5pm",
+      "description": "M&E Painting, also Monarque Escobar Painting, provides interior and exterior residential and commercial painting in Smyrna, Nashville, and surrounding areas, licensed in Tennessee.",
+      "claimed": true,
+      "logo": "assets/logos/m-e-painting.png",
+      "source": "Owner submitted via keepitlocaltn.com form; published 2026-12-28 on recorded vouch"
     }
   ]
 }

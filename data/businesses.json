@@ -1433,7 +1433,7 @@
       "logo": "assets/logos/tennessee-cheesecake.png"
     },
     {
-      "name": "Durći Chocolate",
+      "name": "Dur\u0107i Chocolate",
       "category": "Chocolate Shop",
       "city": "Lebanon",
       "county": "Wilson",
@@ -1441,7 +1441,7 @@
       "phone": "",
       "website": "https://durcichocolate.com/",
       "hours": "",
-      "description": "Durći Chocolate is a chocolate shop in Lebanon, Tennessee.",
+      "description": "Dur\u0107i Chocolate is a chocolate shop in Lebanon, Tennessee.",
       "claimed": false,
       "source": "Places listing"
     },
@@ -5093,7 +5093,7 @@
       "phone": "(931) 456-0066",
       "website": "https://www.thepourhousebistro.com/",
       "hours": "Tue-Sat 11 am-9 pm",
-      "description": "This independent bistro serves lunch, bar bites and dinner behind Crossville’s historic train depot.",
+      "description": "This independent bistro serves lunch, bar bites and dinner behind Crossville\u2019s historic train depot.",
       "claimed": false,
       "source": "Business website and local listings (https://www.thepourhousebistro.com/)"
     },
@@ -5150,7 +5150,7 @@
       "hours": "",
       "description": "This independent Spencer diner serves breakfast and Southern country cooking.",
       "claimed": false,
-      "source": "City of Spencer, Van Buren–Spencer Chamber and Dunlap Directory (https://www.cityofspencertn.com/business/)",
+      "source": "City of Spencer, Van Buren\u2013Spencer Chamber and Dunlap Directory (https://www.cityofspencertn.com/business/)",
       "logo": "assets/logos/mel-s-old-times-cafe.webp"
     },
     {
@@ -5255,7 +5255,7 @@
       "phone": "(865) 248-8430",
       "website": "https://www.maplecreekbistrotn.com/",
       "hours": "Tue-Sat 4-10 pm",
-      "description": "This locally owned dinner bistro serves seasonal desserts, weekly specials and cocktails in Kingston’s Ladd Landing area.",
+      "description": "This locally owned dinner bistro serves seasonal desserts, weekly specials and cocktails in Kingston\u2019s Ladd Landing area.",
       "claimed": false,
       "source": "Business website and Roane Chamber of Commerce (https://www.maplecreekbistrotn.com/)"
     },
@@ -5512,7 +5512,7 @@
       "phone": "(615) 688-2739",
       "website": "https://www.shebrewscoffeetn.com/",
       "hours": "Mon-Fri 6:30 am-6 pm, Sat 7:30 am-3 pm",
-      "description": "This family-owned cafe on Lafayette’s public square serves locally roasted coffee and sells goods made by area artisans.",
+      "description": "This family-owned cafe on Lafayette\u2019s public square serves locally roasted coffee and sells goods made by area artisans.",
       "claimed": false,
       "source": "Business website and public business page (https://www.shebrewscoffeetn.com/)",
       "logo": "assets/logos/shebrews-coffee.png"
@@ -5635,7 +5635,7 @@
       "phone": "(615) 374-3506",
       "website": "https://www.mtfarmerscoop.com/locations",
       "hours": "Mon-Fri 7 am-5 pm, Sat 7 am-noon",
-      "description": "This farmer-owned cooperative’s Hartsville store sells feed, livestock supplies, equipment and home and garden goods.",
+      "description": "This farmer-owned cooperative\u2019s Hartsville store sells feed, livestock supplies, equipment and home and garden goods.",
       "claimed": false,
       "source": "Business website and GreenPoint Ag location directory (https://www.mtfarmerscoop.com/locations)",
       "logo": "assets/logos/macon-trousdale-farmers-co-op.png"
@@ -5990,7 +5990,7 @@
       "phone": "(731) 281-8000",
       "website": "https://www.blakesatsouthernmilling.com/",
       "hours": "Wed-Thu 11 am-3 pm and 4-8:30 pm, Fri 11 am-3 pm and 4-9:30 pm, Sat 10 am-3 pm and 4-9:30 pm",
-      "description": "This independently owned restaurant serves Texas-style barbecue and Southern sides in Martin’s restored milling building.",
+      "description": "This independently owned restaurant serves Texas-style barbecue and Southern sides in Martin\u2019s restored milling building.",
       "claimed": false,
       "source": "Business website, City of Martin and WBBJ (https://www.blakesatsouthernmilling.com/location/blakes-at-southern-milling/)",
       "logo": "assets/logos/blake-s-at-southern-milling.png"
@@ -7488,7 +7488,7 @@
       "logo": "assets/logos/hair-du-jour-boutique.jpg"
     },
     {
-      "name": "Lil Sista’s Soul Food",
+      "name": "Lil Sista\u2019s Soul Food",
       "category": "Food Truck",
       "city": "Lebanon",
       "county": "Wilson",
@@ -7682,7 +7682,7 @@
       "source": "Owner spotlight request via keepitlocaltn.com form Dec 24, 2026; email matches public site email"
     },
     {
-      "name": "Phil’s Moving Service",
+      "name": "Phil\u2019s Moving Service",
       "category": "Mover",
       "city": "Pleasant Shade",
       "county": "Smith",
@@ -8175,6 +8175,60 @@
       "claimed": true,
       "logo": "assets/logos/m-e-painting.png",
       "source": "Owner submitted via keepitlocaltn.com form; published 2026-12-28 on recorded vouch"
+    },
+    {
+      "name": "Poetential Technologies",
+      "category": "IT Services",
+      "city": "Murfreesboro",
+      "county": "Rutherford",
+      "address": "",
+      "phone": "(615) 434-4690",
+      "website": "https://poetentialtech.com/",
+      "hours": "",
+      "description": "With over 13 years in the IT industry, Poe Bailey helps manage and secure small businesses who don't have an IT department, and also helps residential clients. Services include network administration, computer repair, troubleshooting, IP cameras, Wi-Fi, and cybersecurity.",
+      "claimed": true,
+      "source": "Owner submitted via keepitlocaltn.com form"
+    },
+    {
+      "name": "KC Overhead Doors LLC",
+      "category": "Garage Doors",
+      "city": "Shelbyville",
+      "county": "Bedford",
+      "address": "905 Landers St, Shelbyville, TN",
+      "phone": "(615) 580-7503",
+      "website": "https://www.kcoverheaddoors.com/",
+      "hours": "24 hrs",
+      "description": "We repair and install garage doors and garage door openers.",
+      "claimed": true,
+      "logo": "assets/logos/kc-overhead-doors-llc.png",
+      "source": "Owner submitted via keepitlocaltn.com form"
+    },
+    {
+      "name": "Keeping It Local Pest Control",
+      "category": "Pest Control",
+      "city": "Auburntown",
+      "county": "Cannon",
+      "address": "517 W Main St, Auburntown, TN",
+      "phone": "(615) 964-1074",
+      "website": "",
+      "hours": "Mon-Fri 7am-5pm",
+      "description": "Locally owned, family operated small business that serves Rutherford, Cannon, Wilson and surrounding counties.",
+      "claimed": true,
+      "logo": "assets/logos/keeping-it-local-pest-control.jpg",
+      "source": "Owner submitted via keepitlocaltn.com form"
+    },
+    {
+      "name": "Nashville Mental Training, LLC",
+      "category": "Mental Health",
+      "city": "Murfreesboro",
+      "county": "Rutherford",
+      "address": "5646 Heirloom Drive, Murfreesboro, TN",
+      "phone": "(615) 477-8849",
+      "website": "https://www.nashvillementaltraining.com/",
+      "hours": "Week days/nights & weekends",
+      "description": "Providing sport psychology and mental training services to athletes, professionals, and individuals.",
+      "claimed": true,
+      "source": "Owner submitted via keepitlocaltn.com form"
     }
   ]
 }

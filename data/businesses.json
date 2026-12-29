@@ -8242,6 +8242,20 @@
       "claimed": true,
       "logo": "assets/logos/fabtax.jpg",
       "source": "Owner submitted via keepitlocaltn.com form"
+    },
+    {
+      "name": "Love Microgreens",
+      "category": "Specialty Food",
+      "city": "Smyrna",
+      "county": "Rutherford",
+      "address": "",
+      "phone": "(615) 278-4615",
+      "website": "",
+      "hours": "",
+      "description": "Fresh microgreens delivered from an urban farm in Smyrna, serving the Greater Nashville area.",
+      "claimed": true,
+      "logo": "assets/logos/love-microgreens.png",
+      "source": "Owner submitted via keepitlocaltn.com form"
     }
   ]
 }

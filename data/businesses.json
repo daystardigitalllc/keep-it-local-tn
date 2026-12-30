@@ -7131,12 +7131,13 @@
       "category": "Plumbing",
       "city": "Murfreesboro",
       "county": "Rutherford",
-      "address": "",
+      "address": "2418 Valverde Way, Murfreesboro, TN",
       "phone": "(423) 227-6947",
       "website": "https://haloplumbingtn.com/",
-      "hours": "",
+      "hours": "Mon-Fri 7am-7pm",
       "description": "Family-owned plumber serving Murfreesboro and Rutherford County: leak repair, water heaters, drain cleaning and remodel plumbing.",
       "claimed": true,
+      "logo": "assets/logos/halo-plumbing-llc.jpg",
       "source": "Added 2026-12-20 at Austin's direction (Daystar client); info from the business website haloplumbingtn.com"
     },
     {

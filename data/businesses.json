@@ -8536,6 +8536,18 @@
       "claimed": true,
       "logo": "assets/logos/jennifer-s-alabaster-box.png",
       "source": "Owner submitted via keepitlocaltn.com form"
+    },
+    {
+      "name": "Maxwell's Lawncare",
+      "category": "Landscaping and Lawn Care",
+      "city": "Lebanon",
+      "county": "Wilson",
+      "address": "210 Stroud Drive, Lebanon, TN 37087",
+      "phone": "(615) 680-4085",
+      "description": "We specialize in lawncare and landscaping. We are first responder owned and operated. We have grown with the help from our great customers and future customers!",
+      "claimed": true,
+      "logo": "assets/logos/maxwell-s-lawncare.png",
+      "source": "Owner submitted via keepitlocaltn.com form"
     }
   ]
 }

@@ -8495,6 +8495,19 @@
       "claimed": true,
       "logo": "assets/logos/unique-refined.jpg",
       "source": "Owner submitted via keepitlocaltn.com form"
+    },
+    {
+      "name": "Modern Eye Gallery",
+      "category": "Optometry",
+      "city": "Mt. Juliet",
+      "county": "Wilson",
+      "address": "12904 Lebanon Rd, Mt. Juliet, TN 37122",
+      "phone": "(615) 773-2212",
+      "website": "https://www.moderneyegallery.com/",
+      "hours": "Mon-Thu 8am-5pm, Fri 8am-2pm",
+      "description": "Full-service eyecare and optical with in-depth dry eye evaluation and treatments.",
+      "claimed": true,
+      "source": "Owner submitted via keepitlocaltn.com form"
     }
   ]
 }

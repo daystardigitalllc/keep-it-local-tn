@@ -804,13 +804,14 @@
       "category": "Plumbing",
       "city": "Lebanon",
       "county": "Wilson",
-      "address": "",
+      "address": "900 Lebanon Hwy, Lebanon, TN",
       "phone": "(615) 489-3348",
       "website": "https://www.cornerstonesplumbingllc.com/",
       "hours": "",
-      "description": "Cornerstones Plumbing, LLC provides plumbing services in Lebanon, Tennessee.",
-      "claimed": false,
-      "source": "Wilson County Pros listing page"
+      "description": "Licensed and insured, veteran-owned plumbing company with 5-star reviews on Facebook and Google.",
+      "claimed": true,
+      "source": "Wilson County Pros listing page",
+      "logo": "assets/logos/cornerstones-plumbing-llc.jpg"
     },
     {
       "name": "Hiller Plumbing, Heating, Cooling & Electrical",

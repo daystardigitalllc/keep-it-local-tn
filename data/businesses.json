@@ -8299,6 +8299,48 @@
       "claimed": true,
       "source": "Owner submitted via keepitlocaltn.com form",
       "logo": "assets/logos/moore-grading-and-excavating.jpg"
+    },
+    {
+      "name": "Renewed Consignment LLC",
+      "category": "Thrift & Consignment",
+      "city": "Lebanon",
+      "county": "Wilson",
+      "address": "1432 W Main St, Suite 200, Lebanon, TN",
+      "phone": "(615) 549-7871",
+      "website": "",
+      "hours": "Wed-Fri 10am-6pm, Sat 10am-4pm",
+      "description": "Children's consignment store that carries clothing, toys, shoes, baby gear and more.",
+      "claimed": true,
+      "logo": "assets/logos/renewed-consignment-llc.png",
+      "source": "Owner submitted via keepitlocaltn.com form"
+    },
+    {
+      "name": "MidTN Hot Dog Co",
+      "category": "Food Truck",
+      "city": "Lebanon",
+      "county": "Wilson",
+      "address": "1600 Callis Rd, Lebanon, TN",
+      "phone": "(615) 420-7077",
+      "website": "",
+      "hours": "",
+      "description": "Serving up all beef hot dogs, nachos, chili and dirty popcorn at our stationary location. Our mobile unit adds fresh squeezed lemonades and fruit tea.",
+      "claimed": true,
+      "logo": "assets/logos/midtn-hot-dog-co.jpg",
+      "source": "Owner submitted via keepitlocaltn.com form"
+    },
+    {
+      "name": "Music City Floats",
+      "category": "Food Truck",
+      "city": "Lebanon",
+      "county": "Wilson",
+      "address": "",
+      "phone": "(615) 415-0379",
+      "website": "https://www.musiccityfloats.com/",
+      "hours": "",
+      "description": "We are a local food truck based out of Lebanon, TN. We offer a variety of soda floats and ice cream.",
+      "claimed": true,
+      "logo": "assets/logos/music-city-floats.jpg",
+      "source": "Owner submitted via keepitlocaltn.com form"
     }
   ]
 }

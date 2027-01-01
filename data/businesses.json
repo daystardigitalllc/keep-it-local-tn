@@ -8424,6 +8424,20 @@
       "claimed": true,
       "logo": "assets/logos/nobility-home-renovations.png",
       "source": "Owner submitted via keepitlocaltn.com form"
+    },
+    {
+      "name": "AJ's Home Improvement",
+      "category": "Home Improvement",
+      "city": "Lebanon",
+      "county": "Wilson",
+      "address": "",
+      "phone": "(615) 318-9493",
+      "website": "",
+      "hours": "",
+      "description": "Licensed and insured, family owned and operated home improvement and remodeling company in Lebanon with over 25 years in business.",
+      "claimed": true,
+      "logo": "assets/logos/aj-s-home-improvement.jpg",
+      "source": "Owner submitted via keepitlocaltn.com form"
     }
   ]
 }

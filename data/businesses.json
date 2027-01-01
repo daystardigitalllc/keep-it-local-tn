@@ -8368,6 +8368,34 @@
       "claimed": true,
       "logo": "assets/logos/tennessee-executive-protection-llc.jpg",
       "source": "Owner submitted via keepitlocaltn.com form"
+    },
+    {
+      "name": "Sellers Lighting Company",
+      "category": "Outdoor Lighting",
+      "city": "Lebanon",
+      "county": "Wilson",
+      "address": "300 Goodwin Ln, Lebanon, TN 37087",
+      "phone": "(615) 426-0143",
+      "website": "https://sellerslightingcompany.com/",
+      "hours": "",
+      "description": "Sellers Lighting Company is based in Lebanon, TN, and specializes in permanent outdoor lighting, seasonal Christmas lighting, landscape lighting, and outdoor audio for residential and commercial properties throughout Middle Tennessee. We take pride in quality craftsmanship, personalized designs, and exceptional customer service, helping our customers enjoy their outdoor spaces year-round.",
+      "claimed": true,
+      "logo": "assets/logos/sellers-lighting-company.jpg",
+      "source": "Owner submitted via keepitlocaltn.com form"
+    },
+    {
+      "name": "Tennessee Trash Valet",
+      "category": "Waste Management",
+      "city": "Lebanon",
+      "county": "Wilson",
+      "address": "",
+      "phone": "(615) 487-7422",
+      "website": "https://tennesseetrashvalet.com/",
+      "hours": "",
+      "description": "Weekly trash valet service in Lebanon, Mt. Juliet, Hartsville, Gladeville, and Westmoreland, plus commercial cleaning and pressure and soft washing.",
+      "claimed": true,
+      "logo": "assets/logos/tennessee-trash-valet.jpg",
+      "source": "Owner submitted via keepitlocaltn.com form"
     }
   ]
 }

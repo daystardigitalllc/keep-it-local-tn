@@ -8508,6 +8508,20 @@
       "description": "Full-service eyecare and optical with in-depth dry eye evaluation and treatments.",
       "claimed": true,
       "source": "Owner submitted via keepitlocaltn.com form"
+    },
+    {
+      "name": "Pinnacle Home Inspections LLC",
+      "category": "Home Inspection",
+      "city": "Franklin",
+      "county": "Williamson",
+      "address": "1000 Beckwith St, Franklin, TN",
+      "phone": "(615) 836-7860",
+      "website": "https://pinnaclehomeinspectionstn.com/",
+      "hours": "Mon-Fri 8am-7pm, Sat 9am-2pm, Sun closed",
+      "description": "Pinnacle Home Inspections LLC provides home inspections in Franklin and Middle Tennessee, including new construction, pre-drywall, radon testing, mold and air quality testing, termite inspections, infrared thermography, sewer-line video scope, pool and spa, septic, private well and drinking water quality testing. Board Certified Master Inspector (CMI), InterNACHI-certified, FAA-licensed drone inspections, NRPP-certified radon, IACP indoor air quality.",
+      "claimed": true,
+      "logo": "assets/logos/pinnacle-home-inspections-llc.webp",
+      "source": "Owner submitted via keepitlocaltn.com form"
     }
   ]
 }

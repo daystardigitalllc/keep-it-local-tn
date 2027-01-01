@@ -8285,6 +8285,20 @@
       "claimed": true,
       "logo": "assets/logos/midstate-property-care.png",
       "source": "Owner submitted via keepitlocaltn.com form"
+    },
+    {
+      "name": "Moore Grading and Excavating",
+      "category": "Excavation",
+      "city": "Lebanon",
+      "county": "Wilson",
+      "address": "576 Bellwood Rd, Lebanon, TN",
+      "phone": "(615) 730-4192",
+      "website": "https://mooregradingandexcavating.com/",
+      "hours": "Sun-Sat 7am-7pm",
+      "description": "Excavation, grading, drainage, and gravel driveway repair.",
+      "claimed": true,
+      "source": "Owner submitted via keepitlocaltn.com form",
+      "logo": "assets/logos/moore-grading-and-excavating.jpg"
     }
   ]
 }

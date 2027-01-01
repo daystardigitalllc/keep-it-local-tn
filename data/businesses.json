@@ -8438,6 +8438,20 @@
       "claimed": true,
       "logo": "assets/logos/aj-s-home-improvement.jpg",
       "source": "Owner submitted via keepitlocaltn.com form"
+    },
+    {
+      "name": "Morrison Hair Co",
+      "category": "Hair Salon",
+      "city": "Mt. Juliet",
+      "county": "Wilson",
+      "address": "9695 Lebanon Rd, Mt. Juliet, TN",
+      "phone": "(630) 649-9133",
+      "website": "https://morrisonhairco.com",
+      "hours": "Tue 9am-5pm, Fri 9am-5pm, Sat 8am-3pm",
+      "description": "Salon suite inside Foiled Salon and Suites offering haircuts, color, and extensions, with a focus on dimensional brunettes and lived-in color.",
+      "claimed": true,
+      "logo": "assets/logos/morrison-hair-co.png",
+      "source": "Owner submitted via keepitlocaltn.com form"
     }
   ]
 }

@@ -8573,6 +8573,20 @@
       "description": "Estheticsbykayla is Kayla Carey's esthetics studio inside Anita and Co. in Lebanon, offering eyebrows, lash lifts, full body waxing, and facials.",
       "claimed": true,
       "source": "Owner submitted via keepitlocaltn.com form"
+    },
+    {
+      "name": "Light TN",
+      "category": "Outdoor Lighting",
+      "city": "Burns",
+      "county": "Dickson",
+      "address": "1982 Spencer Mill Rd, Burns, TN 37029",
+      "phone": "(615) 808-8882",
+      "website": "https://lighttn.com/",
+      "hours": "Mon-Fri 8am-5pm, Sat-Sun closed",
+      "description": "Light TN is a family-owned outdoor lighting design studio in Burns, Tennessee, serving Nashville and Middle Tennessee. Daryl Bentfield walks each property, designs the lighting around the house and landscape, and shows you a night rendering before any fixture goes in the ground. Services include landscape lighting, architectural lighting, permanent roofline lighting, outdoor audio and smart lighting controls.",
+      "claimed": true,
+      "logo": "assets/logos/light-tn.png",
+      "source": "Owner submitted via keepitlocaltn.com form"
     }
   ]
 }

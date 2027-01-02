@@ -8587,6 +8587,19 @@
       "claimed": true,
       "logo": "assets/logos/light-tn.png",
       "source": "Owner submitted via keepitlocaltn.com form"
+    },
+    {
+      "name": "Capitol Theatre",
+      "category": "Event Venue",
+      "city": "Lebanon",
+      "county": "Wilson",
+      "address": "110 West Main St, Lebanon, TN 37087",
+      "phone": "(615) 784-4014",
+      "website": "https://capitoltheatretn.com/",
+      "hours": "",
+      "description": "Historic theatre and event venue on the downtown Lebanon square, hosting concerts, classic films, weddings, receptions, and private events in its main auditorium and The Attic space.",
+      "claimed": true,
+      "source": "Owner submitted via keepitlocaltn.com form"
     }
   ]
 }

@@ -8600,6 +8600,48 @@
       "description": "Historic theatre and event venue on the downtown Lebanon square, hosting concerts, classic films, weddings, receptions, and private events in its main auditorium and The Attic space.",
       "claimed": true,
       "source": "Owner submitted via keepitlocaltn.com form"
+    },
+    {
+      "name": "JM Moving",
+      "category": "Mover",
+      "city": "Nashville",
+      "county": "Davidson",
+      "address": "6430 Charlotte Pike, Suite 107, Nashville, TN 37209",
+      "phone": "(615) 710-9990",
+      "website": "https://jmmoving.store",
+      "hours": "Open 24 hours, 7 days",
+      "description": "JM Moving, the Flat Rate King. White glove, world-class local, long-distance and commercial moving, packing and storage.",
+      "claimed": true,
+      "source": "Owner submitted via keepitlocaltn.com form",
+      "logo": "assets/logos/jm-moving.webp"
+    },
+    {
+      "name": "Joy Filled Homes",
+      "category": "Doula",
+      "city": "Pleasant Shade",
+      "county": "Smith",
+      "address": "89 Gammons Ln, Pleasant Shade, TN 37145",
+      "phone": "(615) 489-3897",
+      "website": "https://www.joyfilledhomes4life.com",
+      "hours": "",
+      "description": "Kim Rich is a Certified Doula and is also studying for her Certified Breastfeeding Specialist certification. Joy Filled Homes offers faith-centered support for marriages, parents, and growing families.",
+      "claimed": true,
+      "source": "Owner submitted via keepitlocaltn.com form",
+      "logo": "assets/logos/joy-filled-homes.png"
+    },
+    {
+      "name": "Triple C General Contracting",
+      "category": "General Contractor",
+      "city": "Pleasant Shade",
+      "county": "Smith",
+      "address": "89 Gammons Ln, Pleasant Shade, TN 37145",
+      "phone": "(615) 489-3897",
+      "website": "https://www.triplecgc.com",
+      "hours": "",
+      "description": "Local family-owned general contracting company specializing in land management, excavation, and new construction homes, serving Smith County and surrounding areas.",
+      "claimed": true,
+      "source": "Owner submitted via keepitlocaltn.com form",
+      "logo": "assets/logos/triple-c-general-contracting.png"
     }
   ]
 }

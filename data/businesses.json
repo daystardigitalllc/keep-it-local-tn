@@ -8548,6 +8548,19 @@
       "claimed": true,
       "logo": "assets/logos/maxwell-s-lawncare.png",
       "source": "Owner submitted via keepitlocaltn.com form"
+    },
+    {
+      "name": "Coopers Clothing and Hat Co",
+      "category": "Embroidery",
+      "city": "Lebanon",
+      "county": "Wilson",
+      "address": "319 Stroud Dr, Lebanon, TN",
+      "phone": "(615) 856-1024",
+      "website": "https://www.coopersclothingandhatco.com/",
+      "description": "We specialize in apparel and hats for custom embroidery and leather patches.",
+      "claimed": true,
+      "logo": "assets/logos/coopers-clothing-and-hat-co.png",
+      "source": "Owner submitted via keepitlocaltn.com form"
     }
   ]
 }
